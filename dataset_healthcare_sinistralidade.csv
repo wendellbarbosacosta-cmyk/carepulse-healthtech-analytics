@@ -1,601 +1,601 @@
 paciente_id,plano_saude,faixa_etaria,hospital_prestador,tipo_internacao,num_comorbidades,dias_internacao,dias_uti,custo_sinistro_rs,receita_anual_rs,lace_index,readmissao_30_dias,taxa_glosa_pct,sinistralidade_pct,faixa_risco_lace,valor_glosa_rs,flag_custo_catastrofico
-PAC-1000,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,3,1,0,12843.64,15973.27,6,False,23.4,80.41,Médio Risco (LACE 5-9),3005.41,False
-PAC-1001,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Oncológica,1,23,6,52556.12,12521.8,11,True,3.77,419.72,Alto Risco (LACE 10+),1981.37,True
-PAC-1002,Plano Básico Individual,18-35 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,12,1,24878.76,11317.62,12,False,7.7,219.82,Alto Risco (LACE 10+),1915.66,False
-PAC-1003,Plano Básico Individual,18-35 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,1,1,21925.37,9569.39,4,False,20.18,229.12,Baixo Risco (LACE 0-4),4424.54,False
-PAC-1004,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Clínica Geral,0,1,0,5648.55,10149.79,2,False,15.5,55.65,Baixo Risco (LACE 0-4),875.53,False
-PAC-1005,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,2,3,0,8144.77,18768.66,8,False,18.6,43.4,Médio Risco (LACE 5-9),1514.93,False
-PAC-1006,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Clínica Geral,1,1,0,8097.21,9719.79,3,True,9.8,83.31,Baixo Risco (LACE 0-4),793.53,False
-PAC-1007,Plano Executivo Premium,36-50 anos,Rede D'Or Barra,Cardiológica,1,14,6,42346.93,31884.37,12,False,1.73,132.81,Alto Risco (LACE 10+),732.6,True
-PAC-1008,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Cirúrgica Emergência,0,8,1,29968.54,20407.85,10,True,8.25,146.85,Alto Risco (LACE 10+),2472.4,True
-PAC-1009,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Cirúrgica Emergência,1,10,3,40724.27,15717.57,13,False,21.81,259.1,Alto Risco (LACE 10+),8881.96,True
-PAC-1010,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Clínica Geral,0,3,0,9053.56,10661.46,4,False,9.04,84.92,Baixo Risco (LACE 0-4),818.44,False
-PAC-1011,Plano Executivo Premium,Acima de 65 anos,Clínica Vida & Saúde,Oncológica,0,4,3,22347.45,27116.05,6,False,2.41,82.41,Médio Risco (LACE 5-9),538.57,False
-PAC-1012,Plano Executivo Premium,51-65 anos,Hospital Santa Cruz,Cardiológica,0,9,2,20154.64,32304.14,11,False,6.88,62.39,Alto Risco (LACE 10+),1386.64,False
-PAC-1013,Plano Especial Corporativo,18-35 anos,Hospital Samaritano Central,Clínica Geral,0,1,0,6410.12,16873.67,1,False,19.29,37.99,Baixo Risco (LACE 0-4),1236.51,False
-PAC-1014,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,2,11,4,30758.67,20445.72,11,False,3.43,150.44,Alto Risco (LACE 10+),1055.02,True
-PAC-1015,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,1,6,3,21652.42,20727.27,8,False,9.5,104.46,Médio Risco (LACE 5-9),2056.98,False
-PAC-1016,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Clínica Geral,2,2,1,9479.44,10295.62,6,True,20.16,92.07,Médio Risco (LACE 5-9),1911.06,False
-PAC-1017,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,4,2,25767.14,18252.58,6,False,28.05,141.17,Médio Risco (LACE 5-9),7227.68,True
-PAC-1018,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,9,3,34497.02,12855.75,9,False,9.47,268.34,Médio Risco (LACE 5-9),3266.87,True
-PAC-1019,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,4,20,4,40304.7,11063.98,12,False,10.65,364.29,Alto Risco (LACE 10+),4292.45,True
-PAC-1020,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Cirúrgica Emergência,1,10,4,37705.58,10016.04,13,True,12.44,376.45,Alto Risco (LACE 10+),4690.57,True
-PAC-1021,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Clínica Geral,1,4,0,8598.8,8529.37,7,True,10.59,100.81,Médio Risco (LACE 5-9),910.61,False
-PAC-1022,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Clínica Geral,3,1,0,3149.78,9976.3,6,False,7.16,31.57,Médio Risco (LACE 5-9),225.52,False
-PAC-1023,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,3,2,0,12467.08,8841.02,7,False,26.57,141.01,Médio Risco (LACE 5-9),3312.5,False
-PAC-1024,Plano Executivo Premium,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,3,0,19211.04,35497.42,5,False,6.5,54.12,Médio Risco (LACE 5-9),1248.72,False
-PAC-1025,Plano Especial Corporativo,36-50 anos,Hospital Sírio Metropolitano,Cardiológica,1,11,7,41801.78,19038.57,12,False,5.11,219.56,Alto Risco (LACE 10+),2136.07,True
-PAC-1026,Plano Executivo Premium,51-65 anos,Hospital Samaritano Central,Clínica Geral,2,7,1,16003.35,32777.96,11,False,21.08,48.82,Alto Risco (LACE 10+),3373.51,False
-PAC-1027,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,1,8,4,39924.27,10156.51,9,True,16.85,393.09,Médio Risco (LACE 5-9),6727.24,True
-PAC-1028,Plano Básico Individual,18-35 anos,Hospital Santa Cruz,Cirúrgica Eletiva,1,5,2,23758.97,10570.48,7,True,17.66,224.77,Médio Risco (LACE 5-9),4195.83,False
-PAC-1029,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Clínica Geral,2,5,0,9008.55,14051.03,9,False,10.03,64.11,Médio Risco (LACE 5-9),903.56,False
-PAC-1030,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,0,18,5,54210.02,12733.78,11,True,7.64,425.72,Alto Risco (LACE 10+),4141.65,True
-PAC-1031,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,2,17,8,49044.26,11017.64,11,True,7.58,445.14,Alto Risco (LACE 10+),3717.55,True
-PAC-1032,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,1,6,2,17477.25,18982.03,9,False,11.51,92.07,Médio Risco (LACE 5-9),2011.63,False
-PAC-1033,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Oncológica,1,7,3,21021.74,8854.68,9,False,12.71,237.41,Médio Risco (LACE 5-9),2671.86,False
-PAC-1034,Plano Especial Corporativo,18-35 anos,Hospital Sírio Metropolitano,Oncológica,4,18,2,32353.74,14801.96,12,False,15.0,218.58,Alto Risco (LACE 10+),4853.06,True
-PAC-1035,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Cardiológica,0,5,0,12779.47,21797.52,8,False,0.84,58.63,Médio Risco (LACE 5-9),107.35,False
-PAC-1036,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Clínica Geral,1,2,1,9979.15,8253.11,4,False,5.67,120.91,Baixo Risco (LACE 0-4),565.82,False
-PAC-1037,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Clínica Geral,1,3,0,8724.92,8056.51,7,False,12.24,108.3,Médio Risco (LACE 5-9),1067.93,False
-PAC-1038,Plano Especial Corporativo,36-50 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,0,7,3,28564.79,21790.4,10,False,14.68,131.09,Alto Risco (LACE 10+),4193.31,True
-PAC-1039,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,1,0,19304.27,16997.78,3,False,2.25,113.57,Baixo Risco (LACE 0-4),434.35,False
-PAC-1040,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Clínica Geral,2,2,1,12217.35,9121.59,6,False,18.32,133.94,Médio Risco (LACE 5-9),2238.22,False
-PAC-1041,Plano Executivo Premium,36-50 anos,Hospital Santa Cruz,Cirúrgica Eletiva,0,4,0,15281.44,28049.45,5,False,11.73,54.48,Médio Risco (LACE 5-9),1792.51,False
-PAC-1042,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Clínica Geral,1,5,1,13588.94,9672.01,7,False,2.44,140.5,Médio Risco (LACE 5-9),331.57,False
-PAC-1043,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Oncológica,4,13,5,37640.15,20081.29,12,False,5.35,187.44,Alto Risco (LACE 10+),2013.75,True
-PAC-1044,Plano Executivo Premium,18-35 anos,Hospital Sírio Metropolitano,Clínica Geral,1,3,0,7956.1,32156.37,6,False,0.18,24.74,Médio Risco (LACE 5-9),14.32,False
-PAC-1045,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Emergência,1,19,5,46613.45,12430.43,12,False,24.51,374.99,Alto Risco (LACE 10+),11424.96,True
-PAC-1046,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Clínica Geral,4,2,0,6194.77,11361.92,9,False,18.01,54.52,Médio Risco (LACE 5-9),1115.68,False
-PAC-1047,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,1,4,0,11190.27,11689.75,6,False,4.9,95.73,Médio Risco (LACE 5-9),548.32,False
-PAC-1048,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,17,2,45924.64,8781.01,11,False,13.43,523.0,Alto Risco (LACE 10+),6167.68,True
-PAC-1049,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Clínica Geral,3,4,1,12351.26,10338.41,11,False,18.61,119.47,Alto Risco (LACE 10+),2298.57,False
-PAC-1050,Plano Especial Corporativo,18-35 anos,Hospital Sírio Metropolitano,Oncológica,0,5,2,18540.67,20804.6,6,False,9.44,89.12,Médio Risco (LACE 5-9),1750.24,False
-PAC-1051,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Cardiológica,1,14,6,39201.37,12091.9,14,True,6.96,324.2,Alto Risco (LACE 10+),2728.42,True
-PAC-1052,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Oncológica,2,13,6,37945.08,15007.64,13,True,4.32,252.84,Alto Risco (LACE 10+),1639.23,True
-PAC-1053,Plano Executivo Premium,Acima de 65 anos,Hospital Samaritano Central,Cardiológica,0,8,4,28594.27,32190.39,12,False,6.64,88.83,Alto Risco (LACE 10+),1898.66,True
-PAC-1054,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,2,1,0,9051.43,19538.83,7,False,7.28,46.33,Médio Risco (LACE 5-9),658.94,False
-PAC-1055,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Oncológica,0,13,3,27585.2,15047.79,7,True,7.22,183.32,Médio Risco (LACE 5-9),1991.65,True
-PAC-1056,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Clínica Geral,1,6,1,14705.03,10392.64,9,True,11.21,141.49,Médio Risco (LACE 5-9),1648.43,False
-PAC-1057,Plano Especial Corporativo,36-50 anos,Rede D'Or Barra,Clínica Geral,2,3,0,6537.71,16068.73,7,False,18.8,40.69,Médio Risco (LACE 5-9),1229.09,False
-PAC-1058,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Clínica Geral,0,3,0,6699.09,16367.46,4,False,2.4,40.93,Baixo Risco (LACE 0-4),160.78,False
-PAC-1059,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,3,3,1,12230.64,10819.6,8,False,22.15,113.04,Médio Risco (LACE 5-9),2709.09,False
-PAC-1060,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,2,0,11355.54,12586.34,6,True,6.99,90.22,Médio Risco (LACE 5-9),793.75,False
-PAC-1061,Plano Executivo Premium,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,2,6,2,18720.62,32373.99,11,False,10.17,57.83,Alto Risco (LACE 10+),1903.89,False
-PAC-1062,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Cardiológica,0,10,5,35779.78,9479.12,12,False,3.45,377.46,Alto Risco (LACE 10+),1234.4,True
-PAC-1063,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Cirúrgica Eletiva,0,4,1,11404.82,11643.89,4,False,4.06,97.95,Baixo Risco (LACE 0-4),463.04,False
-PAC-1064,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Clínica Geral,1,6,0,9701.56,8472.09,10,False,14.21,114.51,Alto Risco (LACE 10+),1378.59,False
-PAC-1065,Plano Básico Individual,18-35 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,0,2,1,21791.99,8591.09,3,False,10.92,253.66,Baixo Risco (LACE 0-4),2379.69,False
-PAC-1066,Plano Especial Corporativo,36-50 anos,Hospital Santa Cruz,Clínica Geral,2,1,0,7622.84,21661.05,6,True,17.39,35.19,Médio Risco (LACE 5-9),1325.61,False
-PAC-1067,Plano Especial Corporativo,18-35 anos,Hospital Samaritano Central,Cardiológica,1,12,5,36282.28,18857.08,15,True,19.56,192.41,Alto Risco (LACE 10+),7096.81,True
-PAC-1068,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Clínica Geral,3,1,0,3764.51,15415.18,7,True,21.93,24.42,Médio Risco (LACE 5-9),825.56,False
-PAC-1069,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Oncológica,2,9,6,38186.86,10913.57,11,True,9.72,349.9,Alto Risco (LACE 10+),3711.76,True
-PAC-1070,Plano Básico Individual,18-35 anos,Hospital Santa Cruz,Cardiológica,2,7,3,24502.9,11410.96,16,True,16.89,214.73,Alto Risco (LACE 10+),4138.54,False
-PAC-1071,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,1,6,1,15648.52,19547.38,8,False,5.53,80.05,Médio Risco (LACE 5-9),865.36,False
-PAC-1072,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Clínica Geral,0,6,1,16925.19,11095.86,8,False,10.49,152.54,Médio Risco (LACE 5-9),1775.45,False
-PAC-1073,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Cardiológica,2,8,5,28725.23,8627.75,14,True,18.9,332.94,Alto Risco (LACE 10+),5429.07,True
-PAC-1074,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Cirúrgica Emergência,2,27,2,43155.55,14843.87,17,False,8.21,290.73,Alto Risco (LACE 10+),3543.07,True
-PAC-1075,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,16,5,53232.44,8207.89,13,False,7.62,648.55,Alto Risco (LACE 10+),4056.31,True
-PAC-1076,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Cardiológica,0,22,4,45083.13,21183.48,12,False,4.33,212.82,Alto Risco (LACE 10+),1952.1,True
-PAC-1077,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Clínica Geral,1,4,0,10947.62,10330.91,7,False,16.96,105.97,Médio Risco (LACE 5-9),1856.72,False
-PAC-1078,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,2,12,4,45313.33,8104.67,12,True,30.0,559.1,Alto Risco (LACE 10+),13594.0,True
-PAC-1079,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,1,8,4,26760.81,11378.31,9,False,10.28,235.19,Médio Risco (LACE 5-9),2751.01,True
-PAC-1080,Plano Executivo Premium,Acima de 65 anos,Hospital Samaritano Central,Cardiológica,2,18,4,41728.98,27010.55,17,True,6.07,154.49,Alto Risco (LACE 10+),2532.95,True
-PAC-1081,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Cirúrgica Emergência,3,10,4,29301.06,16714.44,16,True,9.43,175.3,Alto Risco (LACE 10+),2763.09,True
-PAC-1082,Plano Executivo Premium,18-35 anos,Rede D'Or Barra,Clínica Geral,2,1,1,9157.82,28256.74,8,True,22.94,32.41,Médio Risco (LACE 5-9),2100.8,False
-PAC-1083,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Clínica Geral,1,2,0,6618.08,19277.52,5,False,12.75,34.33,Médio Risco (LACE 5-9),843.81,False
-PAC-1084,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,2,22,6,53078.9,11243.83,11,False,5.36,472.07,Alto Risco (LACE 10+),2845.03,True
-PAC-1085,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Clínica Geral,4,11,0,17041.13,15014.59,12,False,5.12,113.5,Alto Risco (LACE 10+),872.51,False
-PAC-1086,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Cirúrgica Emergência,1,5,1,13593.56,18418.93,12,False,26.7,73.8,Alto Risco (LACE 10+),3629.48,False
-PAC-1087,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Cirúrgica Emergência,1,15,4,47650.19,18322.23,12,False,7.73,260.07,Alto Risco (LACE 10+),3683.36,True
-PAC-1088,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cardiológica,2,10,4,28724.21,8717.35,15,True,9.84,329.51,Alto Risco (LACE 10+),2826.46,True
-PAC-1089,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Cirúrgica Eletiva,2,3,0,21673.35,20041.07,7,False,3.66,108.14,Médio Risco (LACE 5-9),793.24,False
-PAC-1090,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Clínica Geral,2,6,1,16203.34,12143.26,10,False,29.43,133.43,Alto Risco (LACE 10+),4768.64,False
-PAC-1091,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,1,7,2,32861.6,12854.7,12,False,13.22,255.64,Alto Risco (LACE 10+),4344.3,True
-PAC-1092,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Cardiológica,2,12,4,32259.26,18645.16,15,True,30.0,173.02,Alto Risco (LACE 10+),9677.78,True
-PAC-1093,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Cirúrgica Eletiva,2,3,1,25797.59,14176.53,8,False,6.95,181.97,Médio Risco (LACE 5-9),1792.93,True
-PAC-1094,Plano Básico Individual,18-35 anos,Hospital Santa Cruz,Cardiológica,4,7,3,24286.29,9904.76,15,False,2.68,245.2,Alto Risco (LACE 10+),650.87,False
-PAC-1095,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,3,0,10325.5,10212.89,6,True,24.43,101.1,Médio Risco (LACE 5-9),2522.52,False
-PAC-1096,Plano Especial Corporativo,36-50 anos,Hospital Santa Cruz,Cirúrgica Eletiva,0,4,1,20958.33,20607.46,4,False,2.37,101.7,Baixo Risco (LACE 0-4),496.71,False
-PAC-1097,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,4,6,0,26256.61,18328.91,12,False,2.19,143.25,Alto Risco (LACE 10+),575.02,True
-PAC-1098,Plano Executivo Premium,18-35 anos,Hospital Samaritano Central,Clínica Geral,2,1,0,4663.29,24715.05,8,False,17.13,18.87,Médio Risco (LACE 5-9),798.82,False
-PAC-1099,Plano Executivo Premium,51-65 anos,Rede D'Or Barra,Clínica Geral,2,7,0,14387.6,24961.27,11,False,29.74,57.64,Alto Risco (LACE 10+),4278.87,False
-PAC-1100,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Clínica Geral,2,1,0,5426.81,14409.2,5,True,8.72,37.66,Médio Risco (LACE 5-9),473.22,False
-PAC-1101,Plano Básico Individual,18-35 anos,Hospital Santa Cruz,Cirúrgica Emergência,1,11,4,42326.95,8726.63,12,True,30.0,485.03,Alto Risco (LACE 10+),12698.08,True
-PAC-1102,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Clínica Geral,1,2,0,7647.08,21024.27,4,True,14.03,36.37,Baixo Risco (LACE 0-4),1072.89,False
-PAC-1103,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,4,0,9032.59,8926.38,6,False,10.26,101.19,Médio Risco (LACE 5-9),926.74,False
-PAC-1104,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Oncológica,0,23,7,57617.82,9483.06,9,False,21.68,607.59,Médio Risco (LACE 5-9),12491.54,True
-PAC-1105,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,1,4,4,23906.27,21591.85,6,True,7.86,110.72,Médio Risco (LACE 5-9),1879.03,False
-PAC-1106,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Cirúrgica Eletiva,3,2,0,5562.09,11352.17,7,True,1.64,49.0,Médio Risco (LACE 5-9),91.22,False
-PAC-1107,Plano Executivo Premium,Acima de 65 anos,Clínica Vida & Saúde,Cardiológica,0,5,2,15732.89,28024.46,9,False,4.01,56.14,Médio Risco (LACE 5-9),630.89,False
-PAC-1108,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Clínica Geral,3,3,0,8147.33,15895.39,8,True,8.98,51.26,Médio Risco (LACE 5-9),731.63,False
-PAC-1109,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Clínica Geral,4,4,0,12312.73,14581.88,9,False,18.58,84.44,Médio Risco (LACE 5-9),2287.71,False
-PAC-1110,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,0,6,6,30026.61,20994.46,6,False,5.69,143.02,Médio Risco (LACE 5-9),1708.51,True
-PAC-1111,Plano Executivo Premium,51-65 anos,Rede D'Or Barra,Clínica Geral,1,2,0,10025.01,26170.7,7,False,11.93,38.31,Médio Risco (LACE 5-9),1195.98,False
-PAC-1112,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Oncológica,1,7,3,24038.63,20660.89,11,True,9.84,116.35,Alto Risco (LACE 10+),2365.4,False
-PAC-1113,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Cardiológica,0,11,5,32840.74,17326.55,10,False,10.87,189.54,Alto Risco (LACE 10+),3569.79,True
-PAC-1114,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Cirúrgica Emergência,1,3,3,19605.11,11377.28,8,False,12.61,172.32,Médio Risco (LACE 5-9),2472.2,False
-PAC-1115,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Cardiológica,2,6,5,30460.45,21256.34,14,True,30.0,143.3,Alto Risco (LACE 10+),9138.14,True
-PAC-1116,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Cardiológica,2,17,4,37293.12,10968.9,15,True,3.11,339.99,Alto Risco (LACE 10+),1159.82,True
-PAC-1117,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,0,5,2,17970.91,15680.86,6,False,3.03,114.6,Médio Risco (LACE 5-9),544.52,False
-PAC-1118,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Cardiológica,3,16,3,34764.12,18539.13,18,True,14.67,187.52,Alto Risco (LACE 10+),5099.9,True
-PAC-1119,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,0,13,4,34762.14,16090.66,10,False,4.55,216.04,Alto Risco (LACE 10+),1581.68,True
-PAC-1120,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Cardiológica,1,21,4,40143.92,10481.2,14,False,24.09,383.01,Alto Risco (LACE 10+),9670.67,True
-PAC-1121,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Cardiológica,0,15,5,41332.38,8872.05,10,True,15.59,465.87,Alto Risco (LACE 10+),6443.72,True
-PAC-1122,Plano Especial Corporativo,18-35 anos,Hospital Sírio Metropolitano,Clínica Geral,1,2,0,6793.56,18171.02,4,False,2.92,37.39,Baixo Risco (LACE 0-4),198.37,False
-PAC-1123,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,3,9,6,35920.93,12453.29,13,False,8.73,288.45,Alto Risco (LACE 10+),3135.9,True
-PAC-1124,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Clínica Geral,1,6,1,17704.48,10860.61,8,True,4.63,163.02,Médio Risco (LACE 5-9),819.72,False
-PAC-1125,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,3,7,2,23086.64,10775.67,12,True,9.28,214.25,Alto Risco (LACE 10+),2142.44,False
-PAC-1126,Plano Executivo Premium,18-35 anos,Hospital Samaritano Central,Cardiológica,1,4,0,8301.6,26061.95,12,True,11.1,31.85,Alto Risco (LACE 10+),921.48,False
-PAC-1127,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Cardiológica,2,4,2,17959.35,14110.9,11,True,12.75,127.27,Alto Risco (LACE 10+),2289.82,False
-PAC-1128,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Clínica Geral,2,7,2,17877.74,8768.92,12,False,6.88,203.88,Alto Risco (LACE 10+),1229.99,False
-PAC-1129,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,3,1,21664.83,12658.7,6,False,17.79,171.15,Médio Risco (LACE 5-9),3854.17,False
-PAC-1130,Plano Básico Individual,18-35 anos,Hospital Santa Cruz,Cirúrgica Eletiva,4,4,0,22512.6,9280.96,12,False,5.01,242.57,Alto Risco (LACE 10+),1127.88,False
-PAC-1131,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,0,7,3,23963.12,15912.53,10,True,21.64,150.59,Alto Risco (LACE 10+),5185.62,False
-PAC-1132,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,1,5,0,9704.71,21812.49,7,False,11.28,44.49,Médio Risco (LACE 5-9),1094.69,False
-PAC-1133,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,1,4,1,14457.48,11458.28,6,False,9.23,126.17,Médio Risco (LACE 5-9),1334.43,False
-PAC-1134,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Oncológica,0,9,5,33559.18,10875.3,8,False,14.19,308.58,Médio Risco (LACE 5-9),4762.05,True
-PAC-1135,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,1,10,4,30270.77,11726.07,11,True,14.59,258.15,Alto Risco (LACE 10+),4416.51,True
-PAC-1136,Plano Especial Corporativo,36-50 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,2,0,17866.97,21274.02,4,False,9.87,83.98,Baixo Risco (LACE 0-4),1763.47,False
-PAC-1137,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Emergência,0,17,6,46347.91,21650.34,10,False,19.53,214.07,Alto Risco (LACE 10+),9051.75,True
-PAC-1138,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,1,0,5981.43,9242.7,6,False,20.69,64.72,Médio Risco (LACE 5-9),1237.56,False
-PAC-1139,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Oncológica,1,15,4,37730.44,12286.15,9,False,20.4,307.1,Médio Risco (LACE 5-9),7697.01,True
-PAC-1140,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Oncológica,0,7,5,30918.5,9658.08,8,False,7.54,320.13,Médio Risco (LACE 5-9),2331.25,True
-PAC-1141,Plano Executivo Premium,36-50 anos,Rede D'Or Barra,Clínica Geral,1,10,0,15926.26,33628.75,10,False,8.07,47.36,Alto Risco (LACE 10+),1285.25,False
-PAC-1142,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,9,5,43927.4,12728.75,10,False,23.26,345.1,Alto Risco (LACE 10+),10217.51,True
-PAC-1143,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Clínica Geral,1,5,1,15287.78,19421.79,9,False,23.69,78.71,Médio Risco (LACE 5-9),3621.68,False
-PAC-1144,Plano Especial Corporativo,36-50 anos,Hospital Santa Cruz,Clínica Geral,1,4,0,10683.85,17803.81,6,False,4.23,60.01,Médio Risco (LACE 5-9),451.93,False
-PAC-1145,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,2,8,5,31674.33,8945.98,11,False,14.05,354.06,Alto Risco (LACE 10+),4450.24,True
-PAC-1146,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Cirúrgica Emergência,3,10,4,42681.96,12147.81,17,False,26.41,351.36,Alto Risco (LACE 10+),11272.31,True
-PAC-1147,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,2,0,17178.27,9814.91,4,False,2.4,175.02,Baixo Risco (LACE 0-4),412.28,False
-PAC-1148,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,2,11,4,33552.47,14377.57,11,True,6.35,233.37,Alto Risco (LACE 10+),2130.58,True
-PAC-1149,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,2,3,0,7268.64,21536.47,7,False,12.13,33.75,Médio Risco (LACE 5-9),881.69,False
-PAC-1150,Plano Especial Corporativo,18-35 anos,Rede D'Or Barra,Oncológica,0,15,3,29963.85,18354.06,9,True,23.16,163.25,Médio Risco (LACE 5-9),6939.63,True
-PAC-1151,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,4,9,3,25795.42,17525.32,13,True,16.58,147.19,Alto Risco (LACE 10+),4276.88,True
-PAC-1152,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Clínica Geral,1,3,0,11429.39,9249.86,7,True,19.27,123.56,Médio Risco (LACE 5-9),2202.44,False
-PAC-1153,Plano Executivo Premium,36-50 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,2,3,0,13630.36,33420.77,8,False,5.6,40.78,Médio Risco (LACE 5-9),763.3,False
-PAC-1154,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Oncológica,2,12,4,32087.83,16053.18,14,True,7.75,199.88,Alto Risco (LACE 10+),2486.81,True
-PAC-1155,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,1,10,5,36638.31,10176.31,9,False,3.45,360.04,Médio Risco (LACE 5-9),1264.02,True
-PAC-1156,Plano Executivo Premium,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,0,8,2,26647.05,26635.62,11,True,27.37,100.04,Alto Risco (LACE 10+),7293.3,True
-PAC-1157,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Cardiológica,1,12,3,27223.37,19792.23,14,False,4.47,137.55,Alto Risco (LACE 10+),1216.88,True
-PAC-1158,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,0,9,4,28410.09,16998.6,7,True,21.38,167.13,Médio Risco (LACE 5-9),6074.08,True
-PAC-1159,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Emergência,3,18,2,47932.27,15861.83,16,True,7.17,302.19,Alto Risco (LACE 10+),3436.74,True
-PAC-1160,Plano Especial Corporativo,18-35 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,0,3,0,14025.42,19404.69,3,False,8.12,72.28,Baixo Risco (LACE 0-4),1138.86,False
-PAC-1161,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Cirúrgica Emergência,3,16,1,38459.95,17685.87,15,False,8.43,217.46,Alto Risco (LACE 10+),3242.17,True
-PAC-1162,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Cirúrgica Emergência,2,9,5,34896.22,10691.97,15,True,13.95,326.38,Alto Risco (LACE 10+),4868.02,True
-PAC-1163,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,0,11,1,26230.62,9173.77,7,False,3.62,285.93,Médio Risco (LACE 5-9),949.55,True
-PAC-1164,Plano Executivo Premium,18-35 anos,Hospital Sírio Metropolitano,Clínica Geral,2,2,0,6712.61,26893.98,6,False,30.0,24.96,Médio Risco (LACE 5-9),2013.78,False
-PAC-1165,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Cardiológica,2,11,4,30129.39,12379.52,14,True,20.27,243.38,Alto Risco (LACE 10+),6107.23,True
-PAC-1166,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,0,9,2,25024.1,8301.13,7,True,2.88,301.45,Médio Risco (LACE 5-9),720.69,True
-PAC-1167,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,2,6,2,19749.04,8612.49,10,False,12.35,229.31,Alto Risco (LACE 10+),2439.01,False
-PAC-1168,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Clínica Geral,0,2,1,9116.52,12106.25,2,False,21.27,75.3,Baixo Risco (LACE 0-4),1939.08,False
-PAC-1169,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,0,6,2,31088.36,15350.48,8,False,8.25,202.52,Médio Risco (LACE 5-9),2564.79,True
-PAC-1170,Plano Executivo Premium,18-35 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,19,7,62541.45,34658.3,13,False,19.33,180.45,Alto Risco (LACE 10+),12089.26,True
-PAC-1171,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,1,7,3,22288.91,10722.78,9,False,11.6,207.87,Médio Risco (LACE 5-9),2585.51,False
-PAC-1172,Plano Básico Individual,18-35 anos,Hospital Santa Cruz,Cirúrgica Eletiva,1,4,0,16006.3,11982.2,6,False,28.34,133.58,Médio Risco (LACE 5-9),4536.19,False
-PAC-1173,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Clínica Geral,0,5,1,12574.93,9886.82,5,False,11.98,127.19,Médio Risco (LACE 5-9),1506.48,False
-PAC-1174,Plano Executivo Premium,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,0,7,5,43620.27,28227.92,10,True,30.0,154.53,Alto Risco (LACE 10+),13086.08,True
-PAC-1175,Plano Especial Corporativo,18-35 anos,Rede D'Or Barra,Clínica Geral,1,4,1,10911.49,21850.06,6,True,11.98,49.94,Médio Risco (LACE 5-9),1307.2,False
-PAC-1176,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,17,5,43246.05,8730.11,15,False,11.83,495.37,Alto Risco (LACE 10+),5116.01,True
-PAC-1177,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,1,11,2,29001.35,16509.62,9,False,5.4,175.66,Médio Risco (LACE 5-9),1566.07,True
-PAC-1178,Plano Executivo Premium,Acima de 65 anos,Clínica Vida & Saúde,Oncológica,2,5,3,22962.87,28585.48,9,True,13.63,80.33,Médio Risco (LACE 5-9),3129.84,False
-PAC-1179,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Clínica Geral,1,2,0,7907.66,18807.56,6,True,18.86,42.05,Médio Risco (LACE 5-9),1491.38,False
-PAC-1180,Plano Executivo Premium,51-65 anos,Hospital Santa Cruz,Clínica Geral,4,2,0,7700.99,33611.26,9,False,11.17,22.91,Médio Risco (LACE 5-9),860.2,False
-PAC-1181,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Clínica Geral,0,2,0,8608.68,9580.51,3,True,14.87,89.86,Baixo Risco (LACE 0-4),1280.11,False
-PAC-1182,Plano Especial Corporativo,36-50 anos,Hospital Santa Cruz,Oncológica,2,10,4,27687.92,15177.31,12,False,4.59,182.43,Alto Risco (LACE 10+),1270.88,True
-PAC-1183,Plano Especial Corporativo,36-50 anos,Hospital Santa Cruz,Cardiológica,1,7,0,13110.46,14985.98,12,False,14.16,87.48,Alto Risco (LACE 10+),1856.44,False
-PAC-1184,Plano Especial Corporativo,36-50 anos,Rede D'Or Barra,Clínica Geral,1,4,2,14684.74,19932.53,8,False,9.19,73.67,Médio Risco (LACE 5-9),1349.53,False
-PAC-1185,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Emergência,1,15,5,41176.05,15329.83,12,False,15.48,268.6,Alto Risco (LACE 10+),6374.05,True
-PAC-1186,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Cardiológica,1,8,5,30400.16,21616.5,12,True,24.79,140.63,Alto Risco (LACE 10+),7536.2,True
-PAC-1187,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,4,0,13016.79,17720.29,6,False,27.6,73.46,Médio Risco (LACE 5-9),3592.63,False
-PAC-1188,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,2,5,0,14641.04,12807.75,9,False,15.83,114.31,Médio Risco (LACE 5-9),2317.68,False
-PAC-1189,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,4,7,5,28998.61,20097.4,14,True,11.57,144.29,Alto Risco (LACE 10+),3355.14,True
-PAC-1190,Plano Executivo Premium,18-35 anos,Clínica Vida & Saúde,Clínica Geral,1,2,1,10315.68,33527.22,4,False,7.15,30.77,Baixo Risco (LACE 0-4),737.57,False
-PAC-1191,Plano Executivo Premium,51-65 anos,Rede D'Or Barra,Cardiológica,0,10,6,38722.77,28740.64,10,True,13.04,134.73,Alto Risco (LACE 10+),5049.45,True
-PAC-1192,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Oncológica,1,9,4,29967.0,9784.91,11,False,3.89,306.26,Alto Risco (LACE 10+),1165.72,True
-PAC-1193,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Cirúrgica Emergência,2,5,2,19560.19,9459.56,12,False,20.48,206.78,Alto Risco (LACE 10+),4005.93,False
-PAC-1194,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Clínica Geral,4,3,2,16884.57,12785.67,8,True,5.79,132.06,Médio Risco (LACE 5-9),977.62,False
-PAC-1195,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,1,6,3,22042.48,16017.38,8,True,20.85,137.62,Médio Risco (LACE 5-9),4595.86,False
-PAC-1196,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Emergência,0,6,0,11269.62,21818.27,10,False,13.87,51.65,Alto Risco (LACE 10+),1563.1,False
-PAC-1197,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cardiológica,0,13,5,34721.37,11640.58,10,True,9.22,298.28,Alto Risco (LACE 10+),3201.31,True
-PAC-1198,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Cardiológica,3,18,8,53545.89,16733.13,17,True,10.39,320.0,Alto Risco (LACE 10+),5563.42,True
-PAC-1199,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Cardiológica,2,7,2,19083.41,20525.96,15,False,11.24,92.97,Alto Risco (LACE 10+),2144.98,False
-PAC-1200,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,4,3,24242.29,20957.2,10,False,30.0,115.68,Alto Risco (LACE 10+),7272.69,False
-PAC-1201,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Clínica Geral,2,3,0,8080.09,15324.0,8,False,12.15,52.73,Médio Risco (LACE 5-9),981.73,False
-PAC-1202,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,3,4,0,8936.32,14331.98,10,False,9.25,62.35,Alto Risco (LACE 10+),826.61,False
-PAC-1203,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Cardiológica,0,13,5,35913.37,21624.96,11,False,5.56,166.07,Alto Risco (LACE 10+),1996.78,True
-PAC-1204,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Cirúrgica Emergência,0,11,3,27513.16,11630.42,10,False,24.23,236.56,Alto Risco (LACE 10+),6666.44,True
-PAC-1205,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,2,8,4,27941.1,15330.04,13,False,1.88,182.26,Alto Risco (LACE 10+),525.29,True
-PAC-1206,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,2,18,5,44599.06,20097.7,12,True,26.25,221.91,Alto Risco (LACE 10+),11707.25,True
-PAC-1207,Plano Executivo Premium,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,2,5,3,29191.33,29877.43,14,True,4.69,97.7,Alto Risco (LACE 10+),1369.07,True
-PAC-1208,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Clínica Geral,1,1,0,7829.39,15486.22,4,False,9.85,50.56,Baixo Risco (LACE 0-4),771.19,False
-PAC-1209,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Clínica Geral,2,3,0,7008.73,18465.37,8,False,11.25,37.96,Médio Risco (LACE 5-9),788.48,False
-PAC-1210,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Eletiva,0,12,4,36268.27,11685.66,8,False,23.68,310.37,Médio Risco (LACE 5-9),8588.33,True
-PAC-1211,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Emergência,0,9,6,34073.6,18422.52,11,True,7.84,184.96,Alto Risco (LACE 10+),2671.37,True
-PAC-1212,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Cirúrgica Emergência,1,9,7,46370.03,11070.93,13,True,13.03,418.84,Alto Risco (LACE 10+),6042.01,True
-PAC-1213,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,0,9,2,19613.78,12187.36,8,True,25.02,160.94,Médio Risco (LACE 5-9),4907.37,False
-PAC-1214,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,4,7,4,25847.18,18614.46,15,True,9.9,138.86,Alto Risco (LACE 10+),2558.87,True
-PAC-1215,Plano Executivo Premium,51-65 anos,Clínica Vida & Saúde,Clínica Geral,1,6,0,9622.57,29388.94,8,True,2.73,32.74,Médio Risco (LACE 5-9),262.7,False
-PAC-1216,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Clínica Geral,4,8,0,13192.0,9833.99,12,False,29.03,134.15,Alto Risco (LACE 10+),3829.64,False
-PAC-1217,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Cirúrgica Emergência,2,10,7,52310.49,11003.96,14,False,10.05,475.38,Alto Risco (LACE 10+),5257.2,True
-PAC-1218,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Cirúrgica Emergência,2,6,3,28710.36,20062.21,14,True,17.98,143.11,Alto Risco (LACE 10+),5162.12,True
-PAC-1219,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Cardiológica,4,6,1,14863.35,12564.0,14,False,21.35,118.3,Alto Risco (LACE 10+),3173.33,False
-PAC-1220,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Emergência,2,14,4,48014.47,18473.75,14,False,11.41,259.91,Alto Risco (LACE 10+),5478.45,True
-PAC-1221,Plano Especial Corporativo,18-35 anos,Rede D'Or Barra,Cirúrgica Eletiva,2,2,1,15245.63,18825.7,8,False,20.29,80.98,Médio Risco (LACE 5-9),3093.34,False
-PAC-1222,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Clínica Geral,2,3,0,6339.76,18653.77,8,True,5.03,33.99,Médio Risco (LACE 5-9),318.89,False
-PAC-1223,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,0,2,0,20858.62,11117.53,3,False,13.55,187.62,Baixo Risco (LACE 0-4),2826.34,False
-PAC-1224,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Clínica Geral,0,2,1,11647.08,11381.99,2,False,4.16,102.33,Baixo Risco (LACE 0-4),484.52,False
-PAC-1225,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,2,6,3,20343.73,18932.98,13,True,2.29,107.45,Alto Risco (LACE 10+),465.87,False
-PAC-1226,Plano Especial Corporativo,36-50 anos,Hospital Santa Cruz,Oncológica,1,9,2,24721.85,15672.78,10,False,6.49,157.74,Alto Risco (LACE 10+),1604.45,False
-PAC-1227,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Cirúrgica Eletiva,2,2,0,14802.0,8105.05,6,False,4.83,182.63,Médio Risco (LACE 5-9),714.94,False
-PAC-1228,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Cardiológica,0,9,6,33148.87,18306.9,10,True,5.67,181.07,Alto Risco (LACE 10+),1879.54,True
-PAC-1229,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,9,2,36170.44,11757.12,13,False,5.97,307.65,Alto Risco (LACE 10+),2159.38,True
-PAC-1230,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Cardiológica,2,10,7,38999.91,16657.38,17,False,30.0,234.13,Alto Risco (LACE 10+),11699.97,True
-PAC-1231,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,6,0,23776.07,11692.73,11,False,20.7,203.34,Alto Risco (LACE 10+),4921.65,False
-PAC-1232,Plano Executivo Premium,18-35 anos,Hospital Santa Cruz,Cirúrgica Eletiva,2,3,0,22577.2,31713.33,8,False,20.35,71.19,Médio Risco (LACE 5-9),4594.46,False
-PAC-1233,Plano Básico Individual,18-35 anos,Hospital Santa Cruz,Cirúrgica Eletiva,2,6,2,19993.26,12738.43,10,False,1.97,156.95,Alto Risco (LACE 10+),393.87,False
-PAC-1234,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Clínica Geral,4,2,0,7424.95,10222.87,8,False,2.39,72.63,Médio Risco (LACE 5-9),177.46,False
-PAC-1235,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,1,6,2,25188.92,8840.1,12,False,8.43,284.94,Alto Risco (LACE 10+),2123.43,True
-PAC-1236,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,1,5,2,18825.95,8758.71,7,False,20.02,214.94,Médio Risco (LACE 5-9),3768.96,False
-PAC-1237,Plano Executivo Premium,36-50 anos,Hospital Sírio Metropolitano,Clínica Geral,1,8,1,17735.81,30055.65,10,False,13.62,59.01,Alto Risco (LACE 10+),2415.62,False
-PAC-1238,Plano Executivo Premium,51-65 anos,Rede D'Or Barra,Cirúrgica Emergência,0,8,6,39671.18,30023.34,10,True,10.16,132.13,Alto Risco (LACE 10+),4030.59,True
-PAC-1239,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Clínica Geral,1,4,1,15088.08,10284.44,6,False,7.5,146.71,Médio Risco (LACE 5-9),1131.61,False
-PAC-1240,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Oncológica,1,7,1,18181.07,10748.59,9,False,5.0,169.15,Médio Risco (LACE 5-9),909.05,False
-PAC-1241,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Oncológica,0,9,6,34050.01,14436.88,8,False,12.38,235.85,Médio Risco (LACE 5-9),4215.39,True
-PAC-1242,Plano Executivo Premium,18-35 anos,Hospital Samaritano Central,Oncológica,0,16,5,39971.03,27658.84,10,False,14.85,144.51,Alto Risco (LACE 10+),5935.7,True
-PAC-1243,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,0,9,2,25604.63,15819.85,7,False,12.42,161.85,Médio Risco (LACE 5-9),3180.1,True
-PAC-1244,Plano Básico Individual,18-35 anos,Clínica Vida & Saúde,Clínica Geral,1,7,0,15055.93,12455.7,10,False,8.16,120.88,Alto Risco (LACE 10+),1228.56,False
-PAC-1245,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Oncológica,2,9,5,34326.44,8921.51,13,False,10.53,384.76,Alto Risco (LACE 10+),3614.57,True
-PAC-1246,Plano Especial Corporativo,18-35 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,2,5,0,21852.64,18847.17,11,False,6.91,115.95,Alto Risco (LACE 10+),1510.02,False
-PAC-1247,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Oncológica,1,5,0,12310.24,10677.71,7,False,26.84,115.29,Médio Risco (LACE 5-9),3304.07,False
-PAC-1248,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Oncológica,4,14,4,36792.14,18920.56,12,False,3.01,194.46,Alto Risco (LACE 10+),1107.44,True
-PAC-1249,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Cardiológica,1,13,7,42949.91,12794.36,13,False,8.25,335.69,Alto Risco (LACE 10+),3543.37,True
-PAC-1250,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Clínica Geral,1,2,0,5898.94,21990.34,4,True,2.63,26.83,Baixo Risco (LACE 0-4),155.14,False
-PAC-1251,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,2,4,2,16139.06,10552.3,8,False,16.06,152.94,Médio Risco (LACE 5-9),2591.93,False
-PAC-1252,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Cardiológica,0,5,2,15288.35,18566.83,9,False,17.93,82.34,Médio Risco (LACE 5-9),2741.2,False
-PAC-1253,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,0,11,1,22887.37,16061.06,7,True,5.88,142.5,Médio Risco (LACE 5-9),1345.78,False
-PAC-1254,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Clínica Geral,2,3,1,13807.77,17245.16,7,False,4.4,80.07,Médio Risco (LACE 5-9),607.54,False
-PAC-1255,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,2,11,3,41257.69,9136.31,11,False,10.4,451.58,Alto Risco (LACE 10+),4290.8,True
-PAC-1256,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Oncológica,3,9,5,32793.52,15363.7,13,False,5.88,213.45,Alto Risco (LACE 10+),1928.26,True
-PAC-1257,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,2,7,3,28674.99,20352.12,15,False,19.26,140.89,Alto Risco (LACE 10+),5522.8,True
-PAC-1258,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,7,0,24555.86,18036.02,11,False,9.37,136.15,Alto Risco (LACE 10+),2300.88,False
-PAC-1259,Plano Especial Corporativo,18-35 anos,Hospital Samaritano Central,Clínica Geral,0,2,0,6909.36,21735.75,3,False,8.7,31.79,Baixo Risco (LACE 0-4),601.11,False
-PAC-1260,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Emergência,1,12,6,40354.01,18664.85,12,True,30.0,216.2,Alto Risco (LACE 10+),12106.2,True
-PAC-1261,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Oncológica,1,10,4,27076.22,20936.48,9,False,29.54,129.33,Médio Risco (LACE 5-9),7998.32,True
-PAC-1262,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Clínica Geral,0,2,1,12682.17,12477.78,4,False,3.56,101.64,Baixo Risco (LACE 0-4),451.49,False
-PAC-1263,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,1,0,10616.29,16187.8,3,False,12.11,65.58,Baixo Risco (LACE 0-4),1285.63,False
-PAC-1264,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Cardiológica,1,11,2,21726.95,16525.07,13,False,19.31,131.48,Alto Risco (LACE 10+),4195.47,False
-PAC-1265,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Cirúrgica Emergência,0,5,2,18647.76,10882.72,8,False,24.28,171.35,Médio Risco (LACE 5-9),4527.68,False
-PAC-1266,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Cirúrgica Emergência,0,13,5,36573.08,11384.36,13,False,15.17,321.26,Alto Risco (LACE 10+),5548.14,True
-PAC-1267,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Cirúrgica Emergência,2,10,3,38602.84,8151.77,14,False,17.45,473.55,Alto Risco (LACE 10+),6736.2,True
-PAC-1268,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,3,9,2,36634.95,14581.32,13,False,6.23,251.25,Alto Risco (LACE 10+),2282.36,True
-PAC-1269,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,1,7,3,20805.27,16317.82,10,False,12.83,127.5,Alto Risco (LACE 10+),2669.32,False
-PAC-1270,Plano Especial Corporativo,36-50 anos,Hospital Santa Cruz,Cardiológica,2,7,4,24758.86,16933.43,14,True,21.23,146.21,Alto Risco (LACE 10+),5256.31,False
-PAC-1271,Plano Especial Corporativo,36-50 anos,Rede D'Or Barra,Cardiológica,4,11,6,36529.73,14544.3,15,True,22.97,251.16,Alto Risco (LACE 10+),8390.88,True
-PAC-1272,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Cardiológica,1,5,3,22306.15,12224.32,12,False,12.85,182.47,Alto Risco (LACE 10+),2866.34,False
-PAC-1273,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Oncológica,1,17,2,32530.05,8049.14,12,True,3.94,404.14,Alto Risco (LACE 10+),1281.68,True
-PAC-1274,Plano Básico Individual,18-35 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,2,1,0,9199.06,12058.14,5,False,21.41,76.29,Médio Risco (LACE 5-9),1969.52,False
-PAC-1275,Plano Básico Individual,18-35 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,3,2,0,20982.67,9125.81,7,False,2.74,229.93,Médio Risco (LACE 5-9),574.93,False
-PAC-1276,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Cardiológica,1,15,3,34750.99,10841.34,13,False,12.25,320.54,Alto Risco (LACE 10+),4257.0,True
-PAC-1277,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,1,9,4,41017.21,10846.52,12,False,21.08,378.16,Alto Risco (LACE 10+),8646.43,True
-PAC-1278,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,11,3,35383.32,16481.88,12,False,9.08,214.68,Alto Risco (LACE 10+),3212.81,True
-PAC-1279,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Cardiológica,2,9,3,24875.08,15066.27,16,False,18.3,165.1,Alto Risco (LACE 10+),4552.14,False
-PAC-1280,Plano Executivo Premium,36-50 anos,Hospital Samaritano Central,Cardiológica,4,7,4,28019.54,25367.59,15,False,4.62,110.45,Alto Risco (LACE 10+),1294.5,True
-PAC-1281,Plano Executivo Premium,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,4,6,1,15361.72,30344.49,11,False,3.46,50.62,Alto Risco (LACE 10+),531.52,False
-PAC-1282,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Cirúrgica Eletiva,1,3,0,11652.91,18363.42,6,True,13.65,63.46,Médio Risco (LACE 5-9),1590.62,False
-PAC-1283,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Clínica Geral,1,4,0,7333.74,8727.58,8,False,26.74,84.03,Médio Risco (LACE 5-9),1961.04,False
-PAC-1284,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,4,10,3,36214.46,20944.0,12,False,8.48,172.91,Alto Risco (LACE 10+),3070.99,True
-PAC-1285,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Clínica Geral,2,4,0,7799.62,16059.83,9,False,6.75,48.57,Médio Risco (LACE 5-9),526.47,False
-PAC-1286,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Cirúrgica Eletiva,0,2,1,18719.28,12174.87,2,False,18.32,153.75,Baixo Risco (LACE 0-4),3429.37,False
-PAC-1287,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,2,2,0,16261.08,9704.81,6,False,7.29,167.56,Médio Risco (LACE 5-9),1185.43,False
-PAC-1288,Plano Especial Corporativo,18-35 anos,Hospital Sírio Metropolitano,Clínica Geral,0,4,1,14105.87,20691.03,5,False,3.23,68.17,Médio Risco (LACE 5-9),455.62,False
-PAC-1289,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,7,1,31448.15,12559.09,9,True,11.73,250.4,Médio Risco (LACE 5-9),3688.87,True
-PAC-1290,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,3,7,4,27519.14,17674.75,13,True,10.07,155.7,Alto Risco (LACE 10+),2771.18,True
-PAC-1291,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,4,9,6,35979.75,16493.22,12,False,29.07,218.15,Alto Risco (LACE 10+),10459.31,True
-PAC-1292,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Cardiológica,3,7,3,23102.34,9776.42,17,True,12.35,236.31,Alto Risco (LACE 10+),2853.14,False
-PAC-1293,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Cirúrgica Eletiva,2,6,0,16256.87,8626.26,10,False,19.71,188.46,Alto Risco (LACE 10+),3204.23,False
-PAC-1294,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,0,2,1,12675.85,10245.19,2,False,13.11,123.72,Baixo Risco (LACE 0-4),1661.8,False
-PAC-1295,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,2,1,13083.59,10106.5,4,False,4.98,129.46,Baixo Risco (LACE 0-4),651.56,False
-PAC-1296,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Cardiológica,1,11,3,29506.36,12102.54,12,False,16.92,243.8,Alto Risco (LACE 10+),4992.48,True
-PAC-1297,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,3,9,4,27246.62,20053.17,13,False,9.69,135.87,Alto Risco (LACE 10+),2640.2,True
-PAC-1298,Plano Básico Individual,18-35 anos,Clínica Vida & Saúde,Cirúrgica Emergência,4,5,1,13846.05,10938.99,13,False,7.06,126.58,Alto Risco (LACE 10+),977.53,False
-PAC-1299,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Clínica Geral,1,3,0,7480.66,18770.77,6,False,8.19,39.85,Médio Risco (LACE 5-9),612.67,False
-PAC-1300,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Clínica Geral,1,5,1,15670.64,9029.41,7,True,5.59,173.55,Médio Risco (LACE 5-9),875.99,False
-PAC-1301,Plano Executivo Premium,18-35 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,2,0,19500.42,35552.79,4,False,12.84,54.85,Baixo Risco (LACE 0-4),2503.85,False
-PAC-1302,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Cirúrgica Eletiva,1,1,0,14146.41,11091.43,3,False,8.83,127.54,Baixo Risco (LACE 0-4),1249.13,False
-PAC-1303,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Cirúrgica Emergência,2,13,2,38052.0,12254.26,14,False,10.02,310.52,Alto Risco (LACE 10+),3812.81,True
-PAC-1304,Plano Executivo Premium,51-65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,14,7,43387.43,30957.51,14,False,10.8,140.15,Alto Risco (LACE 10+),4685.84,True
-PAC-1305,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Oncológica,2,12,3,28843.56,21318.68,13,True,17.39,135.3,Alto Risco (LACE 10+),5015.9,True
-PAC-1306,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,0,8,4,40739.19,8733.07,8,True,17.36,466.49,Médio Risco (LACE 5-9),7072.32,True
-PAC-1307,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Clínica Geral,2,1,0,6857.36,20038.62,5,False,7.92,34.22,Médio Risco (LACE 5-9),543.1,False
-PAC-1308,Plano Especial Corporativo,36-50 anos,Rede D'Or Barra,Cardiológica,2,7,6,31275.93,16358.54,14,False,7.88,191.19,Alto Risco (LACE 10+),2464.54,True
-PAC-1309,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Clínica Geral,2,5,2,15499.29,21166.53,9,False,8.58,73.23,Médio Risco (LACE 5-9),1329.84,False
-PAC-1310,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,4,0,23496.12,10264.42,7,False,5.46,228.91,Médio Risco (LACE 5-9),1282.89,False
-PAC-1311,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Clínica Geral,2,3,0,7631.54,8465.09,7,False,4.16,90.15,Médio Risco (LACE 5-9),317.47,False
-PAC-1312,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Clínica Geral,1,7,0,13904.16,15577.46,10,False,13.34,89.26,Alto Risco (LACE 10+),1854.81,False
-PAC-1313,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Oncológica,1,17,5,42245.41,19029.87,9,False,4.16,222.0,Médio Risco (LACE 5-9),1757.41,True
-PAC-1314,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Cardiológica,2,15,6,45212.23,8818.08,14,False,4.98,512.72,Alto Risco (LACE 10+),2251.57,True
-PAC-1315,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Cirúrgica Emergência,1,15,8,59366.81,15948.92,14,True,8.32,372.23,Alto Risco (LACE 10+),4939.32,True
-PAC-1316,Plano Especial Corporativo,36-50 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,3,1,16580.61,19045.08,5,False,1.86,87.06,Médio Risco (LACE 5-9),308.4,False
-PAC-1317,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,0,4,3,21094.8,12703.75,4,False,12.82,166.05,Baixo Risco (LACE 0-4),2704.35,False
-PAC-1318,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,1,10,3,24503.99,16143.98,9,False,3.48,151.78,Médio Risco (LACE 5-9),852.74,False
-PAC-1319,Plano Básico Individual,18-35 anos,Hospital Sírio Metropolitano,Clínica Geral,1,3,0,9929.13,8140.61,6,False,27.99,121.97,Médio Risco (LACE 5-9),2779.16,False
-PAC-1320,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,2,18,6,48090.05,19218.25,11,False,26.01,250.23,Alto Risco (LACE 10+),12508.22,True
-PAC-1321,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Cirúrgica Emergência,0,19,1,43509.87,16157.04,10,True,21.59,269.29,Alto Risco (LACE 10+),9393.78,True
-PAC-1322,Plano Executivo Premium,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Emergência,2,7,6,46015.67,30034.51,14,False,11.31,153.21,Alto Risco (LACE 10+),5204.37,True
-PAC-1323,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,2,8,6,32679.23,9497.12,11,False,9.28,344.1,Alto Risco (LACE 10+),3032.63,True
-PAC-1324,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Oncológica,1,8,3,22060.16,9711.13,9,False,5.77,227.16,Médio Risco (LACE 5-9),1272.87,False
-PAC-1325,Plano Básico Individual,18-35 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,10,3,41220.52,12104.25,13,True,26.0,340.55,Alto Risco (LACE 10+),10717.34,True
-PAC-1326,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,3,2,0,15123.44,12643.82,8,False,18.18,119.61,Médio Risco (LACE 5-9),2749.44,False
-PAC-1327,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Cirúrgica Emergência,1,16,5,50905.3,8869.82,12,False,22.26,573.92,Alto Risco (LACE 10+),11331.52,True
-PAC-1328,Plano Executivo Premium,51-65 anos,Rede D'Or Barra,Cirúrgica Eletiva,2,7,0,19905.27,35954.69,11,False,4.62,55.36,Alto Risco (LACE 10+),919.62,False
-PAC-1329,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Clínica Geral,0,7,1,17052.8,12432.98,10,True,4.56,137.16,Alto Risco (LACE 10+),777.61,False
-PAC-1330,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Cirúrgica Eletiva,3,8,0,14818.19,8467.8,13,False,10.33,174.99,Alto Risco (LACE 10+),1530.72,False
-PAC-1331,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Cardiológica,3,7,3,22963.51,15300.09,16,False,22.58,150.09,Alto Risco (LACE 10+),5185.16,False
-PAC-1332,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,0,8,2,18959.43,8099.86,8,True,12.24,234.07,Médio Risco (LACE 5-9),2320.63,False
-PAC-1333,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Clínica Geral,1,1,0,6607.55,19744.55,4,False,13.28,33.47,Baixo Risco (LACE 0-4),877.48,False
-PAC-1334,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Clínica Geral,2,8,1,18095.25,9053.82,12,True,23.27,199.86,Alto Risco (LACE 10+),4210.76,False
-PAC-1335,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Clínica Geral,1,4,0,7916.81,20936.09,7,False,4.33,37.81,Médio Risco (LACE 5-9),342.8,False
-PAC-1336,Plano Básico Individual,18-35 anos,Clínica Vida & Saúde,Cardiológica,2,7,2,21338.67,9793.71,15,False,11.79,217.88,Alto Risco (LACE 10+),2515.83,False
-PAC-1337,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Emergência,0,9,4,42239.37,12004.09,10,False,17.62,351.87,Alto Risco (LACE 10+),7442.58,True
-PAC-1338,Plano Executivo Premium,18-35 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,8,1,19320.76,29567.24,10,False,22.71,65.35,Alto Risco (LACE 10+),4387.74,False
-PAC-1339,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Clínica Geral,3,4,2,16402.79,11157.72,11,True,20.59,147.01,Alto Risco (LACE 10+),3377.33,False
-PAC-1340,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Cirúrgica Eletiva,2,1,0,14717.08,17574.99,8,False,5.72,83.74,Médio Risco (LACE 5-9),841.82,False
-PAC-1341,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,2,2,0,21000.39,11552.11,6,False,8.33,181.79,Médio Risco (LACE 5-9),1749.33,False
-PAC-1342,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Clínica Geral,0,4,2,16116.43,9427.02,4,False,11.3,170.96,Baixo Risco (LACE 0-4),1821.16,False
-PAC-1343,Plano Executivo Premium,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,6,2,27749.66,26945.45,10,False,10.16,102.98,Alto Risco (LACE 10+),2819.37,True
-PAC-1344,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,0,5,1,27372.27,8393.13,5,False,3.72,326.13,Médio Risco (LACE 5-9),1018.25,True
-PAC-1345,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Cirúrgica Emergência,2,5,2,27506.33,19477.8,12,False,8.92,141.22,Alto Risco (LACE 10+),2453.56,True
-PAC-1346,Plano Executivo Premium,18-35 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,1,7,3,25251.65,24235.82,12,True,14.64,104.19,Alto Risco (LACE 10+),3696.84,True
-PAC-1347,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,1,5,3,21993.37,15172.87,8,False,22.26,144.95,Médio Risco (LACE 5-9),4895.72,False
-PAC-1348,Plano Executivo Premium,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Eletiva,0,12,2,34257.33,27707.01,9,False,9.97,123.64,Médio Risco (LACE 5-9),3415.46,True
-PAC-1349,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,2,17,4,52004.21,10032.31,14,True,30.0,518.37,Alto Risco (LACE 10+),15601.26,True
-PAC-1350,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,3,1,12421.19,12682.47,6,False,7.19,97.94,Médio Risco (LACE 5-9),893.08,False
-PAC-1351,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cardiológica,4,12,6,41139.75,9445.75,17,False,5.3,435.54,Alto Risco (LACE 10+),2180.41,True
-PAC-1352,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Cirúrgica Emergência,3,10,5,31800.46,21682.93,15,True,11.21,146.66,Alto Risco (LACE 10+),3564.83,True
-PAC-1353,Plano Executivo Premium,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,0,10,5,34968.42,24159.37,9,True,17.5,144.74,Médio Risco (LACE 5-9),6119.47,True
-PAC-1354,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Clínica Geral,2,1,0,7904.0,10516.1,5,False,16.04,75.16,Médio Risco (LACE 5-9),1267.8,False
-PAC-1355,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Cirúrgica Emergência,1,9,5,34193.58,20979.16,12,True,4.66,162.99,Alto Risco (LACE 10+),1593.42,True
-PAC-1356,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Clínica Geral,2,1,0,4022.16,11134.16,6,False,6.3,36.12,Médio Risco (LACE 5-9),253.4,False
-PAC-1357,Plano Especial Corporativo,18-35 anos,Hospital Samaritano Central,Cirúrgica Eletiva,2,5,3,27180.15,17639.66,9,False,30.0,154.09,Médio Risco (LACE 5-9),8154.04,True
-PAC-1358,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Oncológica,1,7,3,21218.11,17343.87,9,False,7.34,122.34,Médio Risco (LACE 5-9),1557.41,False
-PAC-1359,Plano Executivo Premium,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,12,5,35870.56,31477.65,9,False,8.57,113.96,Médio Risco (LACE 5-9),3074.11,True
-PAC-1360,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,2,6,1,17534.93,19709.28,10,False,30.0,88.97,Alto Risco (LACE 10+),5260.48,False
-PAC-1361,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,1,11,4,32883.05,11501.74,12,False,20.82,285.9,Alto Risco (LACE 10+),6846.25,True
-PAC-1362,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Cirúrgica Eletiva,1,2,1,24284.79,10567.59,4,False,8.13,229.8,Baixo Risco (LACE 0-4),1974.35,False
-PAC-1363,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,3,1,18541.94,10359.51,5,False,3.99,178.98,Médio Risco (LACE 5-9),739.82,False
-PAC-1364,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Oncológica,0,16,4,36419.65,10459.64,8,False,12.73,348.19,Médio Risco (LACE 5-9),4636.22,True
-PAC-1365,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Cirúrgica Eletiva,2,1,0,10212.19,8534.1,5,False,8.23,119.66,Médio Risco (LACE 5-9),840.46,False
-PAC-1366,Plano Executivo Premium,51-65 anos,Hospital Samaritano Central,Oncológica,2,6,2,16074.59,27877.74,10,False,10.49,57.66,Alto Risco (LACE 10+),1686.22,False
-PAC-1367,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Oncológica,1,23,4,48854.09,17018.79,12,False,10.53,287.06,Alto Risco (LACE 10+),5144.34,True
-PAC-1368,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,0,2,1,8746.75,19674.37,2,False,8.67,44.46,Baixo Risco (LACE 0-4),758.34,False
-PAC-1369,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Clínica Geral,0,3,0,8696.9,9024.9,4,False,17.97,96.37,Baixo Risco (LACE 0-4),1562.83,False
-PAC-1370,Plano Executivo Premium,51-65 anos,Rede D'Or Barra,Clínica Geral,0,2,0,8623.88,27830.7,2,False,8.04,30.99,Baixo Risco (LACE 0-4),693.36,False
-PAC-1371,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,4,9,3,27376.18,21811.92,12,False,7.44,125.51,Alto Risco (LACE 10+),2036.79,True
-PAC-1372,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,1,13,4,34672.93,11294.51,10,False,10.99,306.99,Alto Risco (LACE 10+),3810.56,True
-PAC-1373,Plano Especial Corporativo,36-50 anos,Rede D'Or Barra,Cirúrgica Emergência,1,8,0,29149.5,20418.19,12,True,10.7,142.76,Alto Risco (LACE 10+),3119.0,True
-PAC-1374,Plano Especial Corporativo,18-35 anos,Rede D'Or Barra,Clínica Geral,1,3,0,7976.23,17007.77,6,False,6.9,46.9,Médio Risco (LACE 5-9),550.36,False
-PAC-1375,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Clínica Geral,2,4,0,8272.65,10052.49,8,False,6.94,82.29,Médio Risco (LACE 5-9),574.12,False
-PAC-1376,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Cardiológica,3,10,4,29616.31,14867.2,17,False,30.0,199.21,Alto Risco (LACE 10+),8884.89,True
-PAC-1377,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Clínica Geral,1,4,0,9791.53,19000.73,6,False,11.43,51.53,Médio Risco (LACE 5-9),1119.17,False
-PAC-1378,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Cardiológica,2,10,2,21473.82,8936.73,14,True,1.2,240.29,Alto Risco (LACE 10+),257.69,False
-PAC-1379,Plano Executivo Premium,51-65 anos,Rede D'Or Barra,Clínica Geral,1,2,0,6432.33,26987.72,4,False,4.85,23.83,Baixo Risco (LACE 0-4),311.97,False
-PAC-1380,Plano Especial Corporativo,36-50 anos,Hospital Santa Cruz,Clínica Geral,1,1,0,8345.95,14447.41,4,True,14.67,57.77,Baixo Risco (LACE 0-4),1224.35,False
-PAC-1381,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,4,7,3,30292.49,18492.76,17,True,14.38,163.81,Alto Risco (LACE 10+),4356.06,True
-PAC-1382,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,8,4,29464.53,14930.65,12,False,11.23,197.34,Alto Risco (LACE 10+),3308.87,True
-PAC-1383,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Cardiológica,1,12,3,27602.82,11487.16,13,False,6.98,240.29,Alto Risco (LACE 10+),1926.68,True
-PAC-1384,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Emergência,1,16,5,41937.29,15947.54,12,False,17.97,262.97,Alto Risco (LACE 10+),7536.13,True
-PAC-1385,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Cardiológica,0,8,4,27393.12,21360.32,10,False,6.84,128.24,Alto Risco (LACE 10+),1873.69,True
-PAC-1386,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Clínica Geral,0,2,0,6555.24,10011.3,2,False,13.15,65.48,Baixo Risco (LACE 0-4),862.01,False
-PAC-1387,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Clínica Geral,0,3,0,7460.73,20182.72,4,False,16.96,36.97,Baixo Risco (LACE 0-4),1265.34,False
-PAC-1388,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Cardiológica,3,8,3,22738.49,20387.63,15,False,30.0,111.53,Alto Risco (LACE 10+),6821.55,False
-PAC-1389,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Cardiológica,0,6,1,16308.02,14970.98,9,True,30.0,108.93,Médio Risco (LACE 5-9),4892.41,False
-PAC-1390,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Oncológica,0,17,5,39362.98,9893.52,7,False,30.0,397.87,Médio Risco (LACE 5-9),11808.89,True
-PAC-1391,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,0,4,1,26304.23,21358.34,6,False,15.98,123.16,Médio Risco (LACE 5-9),4203.42,True
-PAC-1392,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,3,1,19747.85,8833.94,7,False,10.62,223.55,Médio Risco (LACE 5-9),2097.22,False
-PAC-1393,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Cardiológica,1,13,4,32357.53,9687.39,12,False,8.52,334.02,Alto Risco (LACE 10+),2756.86,True
-PAC-1394,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Clínica Geral,0,3,1,12551.4,12181.46,3,False,11.7,103.04,Baixo Risco (LACE 0-4),1468.51,False
-PAC-1395,Plano Básico Individual,18-35 anos,Hospital Sírio Metropolitano,Oncológica,2,8,2,23458.6,12212.69,12,False,10.98,192.08,Alto Risco (LACE 10+),2575.75,False
-PAC-1396,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Cardiológica,0,11,4,32019.05,16800.05,10,False,24.48,190.59,Alto Risco (LACE 10+),7838.26,True
-PAC-1397,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,10,0,21812.8,20749.44,9,False,18.79,105.12,Médio Risco (LACE 5-9),4098.63,False
-PAC-1398,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Cardiológica,0,12,6,40028.24,9037.56,11,False,20.26,442.91,Alto Risco (LACE 10+),8109.72,True
-PAC-1399,Plano Executivo Premium,51-65 anos,Clínica Vida & Saúde,Cardiológica,3,15,7,45830.77,25713.43,15,False,4.83,178.24,Alto Risco (LACE 10+),2213.63,True
-PAC-1400,Plano Executivo Premium,36-50 anos,Hospital Santa Cruz,Clínica Geral,1,4,1,14931.29,28202.24,7,False,15.93,52.94,Médio Risco (LACE 5-9),2378.55,False
-PAC-1401,Plano Executivo Premium,51-65 anos,Hospital Samaritano Central,Oncológica,2,10,6,36237.12,29823.2,12,False,13.76,121.51,Alto Risco (LACE 10+),4986.23,True
-PAC-1402,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,1,7,3,28200.93,10629.73,11,False,11.44,265.3,Alto Risco (LACE 10+),3226.19,True
-PAC-1403,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Cardiológica,3,7,4,25757.43,16220.18,15,True,13.04,158.8,Alto Risco (LACE 10+),3358.77,True
-PAC-1404,Plano Executivo Premium,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,1,10,5,31064.74,31417.24,9,False,5.68,98.88,Médio Risco (LACE 5-9),1764.48,True
-PAC-1405,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Cardiológica,1,32,2,48556.0,21605.96,12,False,11.34,224.73,Alto Risco (LACE 10+),5506.25,True
-PAC-1406,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,2,0,16413.08,10690.47,4,False,5.7,153.53,Baixo Risco (LACE 0-4),935.55,False
-PAC-1407,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,2,4,1,11409.77,10303.56,8,True,8.46,110.74,Médio Risco (LACE 5-9),965.27,False
-PAC-1408,Plano Especial Corporativo,36-50 anos,Hospital Sírio Metropolitano,Oncológica,1,6,3,23355.37,17341.67,9,False,12.81,134.68,Médio Risco (LACE 5-9),2991.82,False
-PAC-1409,Plano Executivo Premium,51-65 anos,Rede D'Or Barra,Clínica Geral,0,3,0,9459.97,24088.29,3,False,11.49,39.27,Baixo Risco (LACE 0-4),1086.95,False
-PAC-1410,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Clínica Geral,1,2,1,13044.53,18324.42,4,False,16.41,71.19,Baixo Risco (LACE 0-4),2140.61,False
-PAC-1411,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Oncológica,2,13,2,26896.73,15921.96,11,True,10.25,168.93,Alto Risco (LACE 10+),2756.91,True
-PAC-1412,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Oncológica,1,3,1,9383.89,10518.6,7,False,5.04,89.21,Médio Risco (LACE 5-9),472.95,False
-PAC-1413,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Cirúrgica Eletiva,0,4,2,29890.78,15674.79,5,False,2.21,190.69,Médio Risco (LACE 5-9),660.59,True
-PAC-1414,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,4,10,2,26407.1,17676.92,16,True,18.14,149.39,Alto Risco (LACE 10+),4790.25,True
-PAC-1415,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,14,4,43362.15,8440.71,11,False,30.0,513.73,Alto Risco (LACE 10+),13008.64,True
-PAC-1416,Plano Especial Corporativo,36-50 anos,Hospital Santa Cruz,Clínica Geral,2,7,3,21836.86,17985.51,13,False,5.67,121.41,Alto Risco (LACE 10+),1238.15,False
-PAC-1417,Plano Executivo Premium,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,3,2,0,8526.19,26442.13,9,False,21.89,32.24,Médio Risco (LACE 5-9),1866.38,False
-PAC-1418,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Emergência,3,8,4,41647.26,8238.91,16,True,12.81,505.49,Alto Risco (LACE 10+),5335.01,True
-PAC-1419,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Cardiológica,0,14,3,31053.11,17084.42,10,True,21.66,181.76,Alto Risco (LACE 10+),6726.1,True
-PAC-1420,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Cardiológica,2,10,8,43210.13,8291.19,15,True,8.63,521.16,Alto Risco (LACE 10+),3729.03,True
-PAC-1421,Plano Especial Corporativo,36-50 anos,Rede D'Or Barra,Cardiológica,1,8,6,35037.3,16146.3,14,False,26.34,217.0,Alto Risco (LACE 10+),9228.82,True
-PAC-1422,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,1,19,6,47839.51,20197.22,10,False,6.47,236.86,Alto Risco (LACE 10+),3095.22,True
-PAC-1423,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,2,20,3,46694.33,16150.89,11,True,8.52,289.11,Alto Risco (LACE 10+),3978.36,True
-PAC-1424,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,2,10,7,39748.27,14508.81,11,False,5.0,273.96,Alto Risco (LACE 10+),1987.41,True
-PAC-1425,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Cirúrgica Eletiva,0,3,0,21787.28,10028.57,5,False,11.07,217.25,Médio Risco (LACE 5-9),2411.85,False
-PAC-1426,Plano Executivo Premium,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,5,2,20468.9,27216.57,7,False,22.39,75.21,Médio Risco (LACE 5-9),4582.99,False
-PAC-1427,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Cardiológica,0,10,2,23980.68,20591.17,12,True,7.99,116.46,Alto Risco (LACE 10+),1916.06,False
-PAC-1428,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Cirúrgica Eletiva,1,6,2,28736.33,8585.32,8,False,3.68,334.71,Médio Risco (LACE 5-9),1057.5,True
-PAC-1429,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,3,14,3,33016.62,14080.38,12,False,13.44,234.49,Alto Risco (LACE 10+),4437.43,True
-PAC-1430,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Clínica Geral,0,2,0,9149.17,19717.57,3,False,5.33,46.4,Baixo Risco (LACE 0-4),487.65,False
-PAC-1431,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Cardiológica,2,4,1,12406.18,8129.19,14,False,2.3,152.61,Alto Risco (LACE 10+),285.34,False
-PAC-1432,Plano Executivo Premium,36-50 anos,Rede D'Or Barra,Cirúrgica Emergência,3,6,4,27098.62,24119.63,15,False,18.11,112.35,Alto Risco (LACE 10+),4907.56,True
-PAC-1433,Plano Executivo Premium,18-35 anos,Clínica Vida & Saúde,Clínica Geral,4,2,1,11876.84,33394.18,7,False,22.51,35.57,Médio Risco (LACE 5-9),2673.48,False
-PAC-1434,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Clínica Geral,1,3,1,12077.16,11635.81,7,False,15.58,103.79,Médio Risco (LACE 5-9),1881.62,False
-PAC-1435,Plano Executivo Premium,51-65 anos,Hospital Santa Cruz,Cirúrgica Emergência,3,8,2,23563.48,26242.89,15,False,8.48,89.79,Alto Risco (LACE 10+),1998.18,False
-PAC-1436,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Clínica Geral,0,2,2,11259.09,12208.08,2,True,10.03,92.23,Baixo Risco (LACE 0-4),1129.29,False
-PAC-1437,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cardiológica,4,15,7,48535.43,12441.36,15,True,15.86,390.11,Alto Risco (LACE 10+),7697.72,True
-PAC-1438,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Cirúrgica Emergência,3,5,3,22400.3,8430.58,14,True,25.92,265.7,Alto Risco (LACE 10+),5806.16,False
-PAC-1439,Plano Executivo Premium,36-50 anos,Hospital Santa Cruz,Clínica Geral,2,1,0,3478.73,30261.97,6,False,6.98,11.5,Médio Risco (LACE 5-9),242.82,False
-PAC-1440,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Clínica Geral,0,2,0,8304.66,14423.49,2,False,30.0,57.58,Baixo Risco (LACE 0-4),2491.4,False
-PAC-1441,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Oncológica,1,17,7,46651.97,10884.68,10,False,15.2,428.6,Alto Risco (LACE 10+),7091.1,True
-PAC-1442,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,0,2,0,16228.03,10101.25,3,False,12.8,160.65,Baixo Risco (LACE 0-4),2077.19,False
-PAC-1443,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,2,6,0,12140.18,16165.47,10,False,4.65,75.1,Alto Risco (LACE 10+),564.52,False
-PAC-1444,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Cardiológica,0,10,5,35486.66,10051.52,11,False,14.85,353.05,Alto Risco (LACE 10+),5269.77,True
-PAC-1445,Plano Executivo Premium,51-65 anos,Hospital Santa Cruz,Oncológica,0,7,1,14902.31,27619.95,7,False,30.0,53.95,Médio Risco (LACE 5-9),4470.69,False
-PAC-1446,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Oncológica,2,18,6,47360.43,16015.99,12,True,6.12,295.71,Alto Risco (LACE 10+),2898.46,True
-PAC-1447,Plano Especial Corporativo,18-35 anos,Rede D'Or Barra,Cardiológica,2,8,4,27190.43,20456.86,17,True,14.97,132.92,Alto Risco (LACE 10+),4070.41,True
-PAC-1448,Plano Executivo Premium,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,16,3,34954.78,27700.23,10,False,5.88,126.19,Alto Risco (LACE 10+),2055.34,True
-PAC-1449,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Clínica Geral,2,3,1,10150.89,9856.35,9,False,6.01,102.99,Médio Risco (LACE 5-9),610.07,False
-PAC-1450,Plano Executivo Premium,Acima de 65 anos,Rede D'Or Barra,Cardiológica,1,13,5,34826.4,30489.92,13,False,7.21,114.22,Alto Risco (LACE 10+),2510.98,True
-PAC-1451,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,4,1,22603.14,17296.14,6,False,2.21,130.68,Médio Risco (LACE 5-9),499.53,False
-PAC-1452,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,11,5,38260.21,21254.93,10,False,5.16,180.01,Alto Risco (LACE 10+),1974.23,True
-PAC-1453,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Oncológica,4,6,4,26896.63,10472.99,11,False,7.41,256.82,Alto Risco (LACE 10+),1993.04,True
-PAC-1454,Plano Executivo Premium,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,0,8,5,33264.65,32228.55,9,False,8.6,103.21,Médio Risco (LACE 5-9),2860.76,True
-PAC-1455,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Cirúrgica Eletiva,2,2,0,12913.8,9255.96,6,False,16.4,139.52,Médio Risco (LACE 5-9),2117.86,False
-PAC-1456,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,0,6,3,21537.29,9733.59,6,False,23.65,221.27,Médio Risco (LACE 5-9),5093.57,False
-PAC-1457,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,4,0,20326.62,8759.9,7,False,2.6,232.04,Médio Risco (LACE 5-9),528.49,False
-PAC-1458,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Clínica Geral,1,2,0,4681.41,15053.68,5,False,4.08,31.1,Médio Risco (LACE 5-9),191.0,False
-PAC-1459,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Clínica Geral,1,4,1,13530.66,19243.49,7,False,20.42,70.31,Médio Risco (LACE 5-9),2762.96,False
-PAC-1460,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,1,12,5,33133.11,16981.26,11,True,13.05,195.12,Alto Risco (LACE 10+),4323.87,True
-PAC-1461,Plano Executivo Premium,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Emergência,3,12,6,40352.64,32124.45,16,True,12.51,125.61,Alto Risco (LACE 10+),5048.12,True
-PAC-1462,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Emergência,3,11,5,39431.41,12044.29,16,True,30.0,327.39,Alto Risco (LACE 10+),11829.42,True
-PAC-1463,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,4,0,12454.31,17674.77,6,False,7.24,70.46,Médio Risco (LACE 5-9),901.69,False
-PAC-1464,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Oncológica,0,22,2,36731.71,11544.5,8,False,3.22,318.17,Médio Risco (LACE 5-9),1182.76,True
-PAC-1465,Plano Executivo Premium,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Eletiva,2,11,2,30407.53,26768.82,14,True,5.04,113.59,Alto Risco (LACE 10+),1532.54,True
-PAC-1466,Plano Especial Corporativo,36-50 anos,Hospital Sírio Metropolitano,Clínica Geral,3,5,1,13525.14,18768.51,10,False,20.59,72.06,Alto Risco (LACE 10+),2784.83,False
-PAC-1467,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Cardiológica,0,8,6,35635.19,17677.06,10,False,26.8,201.59,Alto Risco (LACE 10+),9550.23,True
-PAC-1468,Plano Especial Corporativo,36-50 anos,Rede D'Or Barra,Clínica Geral,1,2,1,7839.41,15905.0,4,False,20.5,49.29,Baixo Risco (LACE 0-4),1607.08,False
-PAC-1469,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Oncológica,0,10,4,32285.62,11395.86,7,False,12.58,283.31,Médio Risco (LACE 5-9),4061.53,True
-PAC-1470,Plano Especial Corporativo,36-50 anos,Rede D'Or Barra,Clínica Geral,2,1,0,3670.66,14011.43,5,False,21.13,26.2,Médio Risco (LACE 5-9),775.61,False
-PAC-1471,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Oncológica,1,16,9,52618.24,16243.64,11,False,3.14,323.93,Alto Risco (LACE 10+),1652.21,True
-PAC-1472,Plano Especial Corporativo,18-35 anos,Hospital Samaritano Central,Clínica Geral,0,2,1,12589.59,21800.7,3,False,11.85,57.75,Baixo Risco (LACE 0-4),1491.87,False
-PAC-1473,Plano Básico Individual,18-35 anos,Hospital Sírio Metropolitano,Cardiológica,0,12,3,31001.94,11180.53,10,False,2.47,277.29,Alto Risco (LACE 10+),765.75,True
-PAC-1474,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,3,8,4,33073.08,21914.24,13,True,23.25,150.92,Alto Risco (LACE 10+),7689.49,True
-PAC-1475,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Oncológica,3,9,4,27748.08,19833.92,12,False,23.68,139.9,Alto Risco (LACE 10+),6570.75,True
-PAC-1476,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Clínica Geral,4,4,1,12120.23,9992.39,9,False,13.75,121.29,Médio Risco (LACE 5-9),1666.53,False
-PAC-1477,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,2,2,1,13422.24,8490.22,7,False,8.05,158.09,Médio Risco (LACE 5-9),1080.49,False
-PAC-1478,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Oncológica,0,7,2,19731.33,17466.01,7,False,29.36,112.97,Médio Risco (LACE 5-9),5793.12,False
-PAC-1479,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,3,13,4,37685.2,20191.96,12,True,22.41,186.63,Alto Risco (LACE 10+),8445.25,True
-PAC-1480,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,1,9,3,39696.79,12297.51,15,False,16.83,322.8,Alto Risco (LACE 10+),6680.97,True
-PAC-1481,Plano Básico Individual,18-35 anos,Hospital Santa Cruz,Cirúrgica Emergência,4,9,7,53593.69,9076.35,15,True,18.74,590.48,Alto Risco (LACE 10+),10043.46,True
-PAC-1482,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,0,2,0,12595.54,12657.72,4,False,8.1,99.51,Baixo Risco (LACE 0-4),1020.24,False
-PAC-1483,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Emergência,2,10,7,40750.75,9833.19,15,True,6.5,414.42,Alto Risco (LACE 10+),2648.8,True
-PAC-1484,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,2,6,4,26722.04,14969.24,11,False,7.81,178.51,Alto Risco (LACE 10+),2086.99,True
-PAC-1485,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Oncológica,2,8,4,24953.17,15814.07,12,False,15.76,157.79,Alto Risco (LACE 10+),3932.62,False
-PAC-1486,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Clínica Geral,1,6,2,18805.64,14575.25,8,True,14.0,129.02,Médio Risco (LACE 5-9),2632.79,False
-PAC-1487,Plano Especial Corporativo,18-35 anos,Hospital Samaritano Central,Clínica Geral,0,3,0,6509.2,18624.58,3,False,8.55,34.95,Baixo Risco (LACE 0-4),556.54,False
-PAC-1488,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Oncológica,2,9,4,28306.15,12279.63,11,True,11.02,230.51,Alto Risco (LACE 10+),3119.34,True
-PAC-1489,Plano Especial Corporativo,36-50 anos,Rede D'Or Barra,Cardiológica,2,5,3,19467.56,20137.87,13,False,10.87,96.67,Alto Risco (LACE 10+),2116.12,False
-PAC-1490,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,7,5,42889.27,15654.98,9,False,9.61,273.97,Médio Risco (LACE 5-9),4121.66,True
-PAC-1491,Plano Executivo Premium,51-65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,0,6,3,34853.68,35160.06,10,False,8.5,99.13,Alto Risco (LACE 10+),2962.56,True
-PAC-1492,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Clínica Geral,4,3,1,8256.52,16560.48,10,False,16.52,49.86,Alto Risco (LACE 10+),1363.98,False
-PAC-1493,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,3,1,0,6676.88,9312.55,6,False,7.83,71.7,Médio Risco (LACE 5-9),522.8,False
-PAC-1494,Plano Especial Corporativo,36-50 anos,Rede D'Or Barra,Cirúrgica Eletiva,0,4,0,24089.47,15604.52,4,False,22.44,154.37,Baixo Risco (LACE 0-4),5405.68,False
-PAC-1495,Plano Básico Individual,18-35 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,2,0,20091.73,11076.74,4,False,8.86,181.39,Baixo Risco (LACE 0-4),1780.13,False
-PAC-1496,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Cirúrgica Eletiva,3,5,0,18499.05,18924.42,10,False,16.21,97.75,Alto Risco (LACE 10+),2998.7,False
-PAC-1497,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Clínica Geral,0,3,1,12325.42,9602.82,5,True,8.44,128.35,Médio Risco (LACE 5-9),1040.27,False
-PAC-1498,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Oncológica,0,9,6,35026.52,9586.3,7,True,2.22,365.38,Médio Risco (LACE 5-9),777.59,True
-PAC-1499,Plano Executivo Premium,36-50 anos,Hospital Santa Cruz,Oncológica,1,9,5,34744.12,32076.1,10,False,1.62,108.32,Alto Risco (LACE 10+),562.85,True
-PAC-1500,Plano Básico Individual,18-35 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,4,10,3,28823.87,12412.48,17,True,5.19,232.22,Alto Risco (LACE 10+),1495.96,True
-PAC-1501,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,2,3,2,18940.99,18326.13,9,True,8.78,103.36,Médio Risco (LACE 5-9),1663.02,False
-PAC-1502,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,1,16,5,40493.0,12768.52,10,False,8.32,317.13,Alto Risco (LACE 10+),3369.02,True
-PAC-1503,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Cardiológica,2,5,3,20470.25,19283.76,13,False,9.8,106.15,Alto Risco (LACE 10+),2006.08,False
-PAC-1504,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,4,5,1,19358.76,18372.92,13,True,11.16,105.37,Alto Risco (LACE 10+),2160.44,False
-PAC-1505,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Clínica Geral,0,7,1,14039.16,15553.03,7,False,9.78,90.27,Médio Risco (LACE 5-9),1373.03,False
-PAC-1506,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Oncológica,1,13,6,39301.45,10147.24,9,False,13.51,387.31,Médio Risco (LACE 5-9),5309.63,True
-PAC-1507,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Cardiológica,4,5,4,22710.01,9199.74,15,False,14.18,246.85,Alto Risco (LACE 10+),3220.28,False
-PAC-1508,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Oncológica,1,20,4,43075.4,8194.0,9,False,22.54,525.69,Médio Risco (LACE 5-9),9709.2,True
-PAC-1509,Plano Básico Individual,18-35 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,0,12,4,36961.93,10667.77,10,False,13.65,346.48,Alto Risco (LACE 10+),5045.3,True
-PAC-1510,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Emergência,0,7,2,21251.83,18034.11,10,False,7.4,117.84,Alto Risco (LACE 10+),1572.64,False
-PAC-1511,Plano Executivo Premium,36-50 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,2,0,18079.12,30608.29,4,False,7.7,59.07,Baixo Risco (LACE 0-4),1392.09,False
-PAC-1512,Plano Executivo Premium,36-50 anos,Hospital Sírio Metropolitano,Oncológica,0,12,2,28938.85,28601.77,7,False,9.26,101.18,Médio Risco (LACE 5-9),2679.74,True
-PAC-1513,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Cardiológica,0,12,5,35883.61,17565.84,12,False,18.55,204.28,Alto Risco (LACE 10+),6656.41,True
-PAC-1514,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Clínica Geral,0,2,0,8442.66,20271.77,2,False,8.27,41.65,Baixo Risco (LACE 0-4),698.21,False
-PAC-1515,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Clínica Geral,4,8,2,20019.3,19836.17,12,False,3.86,100.92,Alto Risco (LACE 10+),772.74,False
-PAC-1516,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Cirúrgica Eletiva,2,6,2,25026.34,10452.25,11,False,14.6,239.43,Alto Risco (LACE 10+),3653.85,True
-PAC-1517,Plano Executivo Premium,Acima de 65 anos,Hospital Santa Cruz,Cardiológica,0,10,7,42030.79,35319.72,11,False,7.68,119.0,Alto Risco (LACE 10+),3227.96,True
-PAC-1518,Plano Especial Corporativo,36-50 anos,Rede D'Or Barra,Oncológica,0,22,3,41817.19,14274.38,9,False,14.91,292.95,Médio Risco (LACE 5-9),6234.94,True
-PAC-1519,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Clínica Geral,1,1,0,5745.24,18985.38,5,True,9.75,30.26,Médio Risco (LACE 5-9),560.16,False
-PAC-1520,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,9,4,37377.35,10783.55,10,True,14.05,346.61,Alto Risco (LACE 10+),5251.52,True
-PAC-1521,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,0,6,2,25533.74,11240.51,8,False,30.0,227.16,Médio Risco (LACE 5-9),7660.12,True
-PAC-1522,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Oncológica,1,4,0,12280.0,19514.23,6,True,1.49,62.93,Médio Risco (LACE 5-9),182.97,False
-PAC-1523,Plano Executivo Premium,Acima de 65 anos,Clínica Vida & Saúde,Cardiológica,2,8,5,28273.24,26839.6,14,False,1.95,105.34,Alto Risco (LACE 10+),551.33,True
-PAC-1524,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Cardiológica,0,5,0,9847.42,21051.89,8,False,1.1,46.78,Médio Risco (LACE 5-9),108.32,False
-PAC-1525,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,8,0,15913.17,10585.59,9,False,11.88,150.33,Médio Risco (LACE 5-9),1890.48,False
-PAC-1526,Plano Executivo Premium,18-35 anos,Hospital Santa Cruz,Cirúrgica Eletiva,2,3,1,12193.95,30408.43,8,False,3.9,40.1,Médio Risco (LACE 5-9),475.56,False
-PAC-1527,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Clínica Geral,2,3,0,7734.39,9622.53,10,False,30.0,80.38,Alto Risco (LACE 10+),2320.32,False
-PAC-1528,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Clínica Geral,1,3,1,10112.87,10432.21,6,False,1.09,96.94,Médio Risco (LACE 5-9),110.23,False
-PAC-1529,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Cardiológica,1,12,5,34015.91,12728.88,13,True,21.29,267.23,Alto Risco (LACE 10+),7241.99,True
-PAC-1530,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Cardiológica,1,11,7,42155.76,20030.51,13,True,8.24,210.46,Alto Risco (LACE 10+),3473.63,True
-PAC-1531,Plano Executivo Premium,51-65 anos,Hospital Santa Cruz,Oncológica,1,8,5,28355.79,35548.38,11,False,1.21,79.77,Alto Risco (LACE 10+),343.11,True
-PAC-1532,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Oncológica,1,8,4,27718.54,9572.17,9,False,6.34,289.57,Médio Risco (LACE 5-9),1757.36,True
-PAC-1533,Plano Executivo Premium,36-50 anos,Hospital Samaritano Central,Cirúrgica Eletiva,3,8,1,27814.29,32533.46,12,False,17.78,85.49,Alto Risco (LACE 10+),4945.38,True
-PAC-1534,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cardiológica,2,4,2,18193.32,9891.74,12,True,3.39,183.92,Alto Risco (LACE 10+),616.75,False
-PAC-1535,Plano Executivo Premium,18-35 anos,Rede D'Or Barra,Oncológica,4,8,7,39103.13,26526.34,13,False,16.49,147.41,Alto Risco (LACE 10+),6448.11,True
-PAC-1536,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Cardiológica,2,4,3,21013.8,15824.8,13,False,30.0,132.79,Alto Risco (LACE 10+),6304.14,False
-PAC-1537,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Clínica Geral,2,3,0,9344.55,18479.12,9,False,19.34,50.57,Médio Risco (LACE 5-9),1807.24,False
-PAC-1538,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Cirúrgica Eletiva,2,6,1,21252.62,8655.4,10,False,5.24,245.54,Alto Risco (LACE 10+),1113.64,False
-PAC-1539,Plano Executivo Premium,51-65 anos,Hospital Santa Cruz,Clínica Geral,2,3,0,6689.03,35207.85,7,False,19.06,19.0,Médio Risco (LACE 5-9),1274.93,False
-PAC-1540,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Oncológica,0,7,3,24437.06,17650.53,9,False,10.79,138.45,Médio Risco (LACE 5-9),2636.76,False
-PAC-1541,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,7,2,27983.52,10828.74,13,False,12.06,258.42,Alto Risco (LACE 10+),3374.81,True
-PAC-1542,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Clínica Geral,2,4,2,15028.52,15052.52,8,False,13.25,99.84,Médio Risco (LACE 5-9),1991.28,False
-PAC-1543,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Cirúrgica Emergência,1,13,6,40534.33,12737.14,12,False,25.7,318.24,Alto Risco (LACE 10+),10417.32,True
-PAC-1544,Plano Executivo Premium,36-50 anos,Rede D'Or Barra,Cirúrgica Emergência,1,9,2,29591.91,28062.65,12,False,9.37,105.45,Alto Risco (LACE 10+),2772.76,True
-PAC-1545,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,25,5,56723.96,12097.14,11,False,3.07,468.9,Alto Risco (LACE 10+),1741.43,True
-PAC-1546,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,1,4,2,18293.3,15303.22,7,True,8.88,119.54,Médio Risco (LACE 5-9),1624.45,False
-PAC-1547,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Cirúrgica Emergência,1,11,3,41191.17,16565.3,12,False,6.18,248.66,Alto Risco (LACE 10+),2545.61,True
-PAC-1548,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,0,7,4,32240.9,9281.46,7,False,4.94,347.37,Médio Risco (LACE 5-9),1592.7,True
-PAC-1549,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cardiológica,1,12,6,36498.6,8957.45,12,False,4.2,407.47,Alto Risco (LACE 10+),1532.94,True
-PAC-1550,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,3,2,0,20360.63,11207.9,7,False,19.76,181.66,Médio Risco (LACE 5-9),4023.26,False
-PAC-1551,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Cardiológica,2,9,3,23338.66,20067.08,14,False,14.81,116.3,Alto Risco (LACE 10+),3456.46,False
-PAC-1552,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,0,6,0,21440.78,9039.12,7,False,3.15,237.2,Médio Risco (LACE 5-9),675.38,False
-PAC-1553,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,3,15,2,41691.51,19778.99,12,False,19.26,210.79,Alto Risco (LACE 10+),8029.78,True
-PAC-1554,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Cardiológica,1,5,1,14124.24,9820.61,11,False,4.35,143.82,Alto Risco (LACE 10+),614.4,False
-PAC-1555,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,0,6,2,31639.7,8202.93,8,False,15.32,385.71,Médio Risco (LACE 5-9),4847.2,True
-PAC-1556,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Clínica Geral,1,5,2,17367.76,16426.25,7,False,3.83,105.73,Médio Risco (LACE 5-9),665.19,False
-PAC-1557,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,1,7,1,17331.16,10213.68,9,False,15.68,169.69,Médio Risco (LACE 5-9),2717.53,False
-PAC-1558,Plano Executivo Premium,Acima de 65 anos,Hospital Samaritano Central,Cardiológica,4,4,0,9241.1,26574.78,13,False,1.38,34.77,Alto Risco (LACE 10+),127.53,False
-PAC-1559,Plano Executivo Premium,18-35 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,6,2,31326.5,35306.23,12,True,12.42,88.73,Alto Risco (LACE 10+),3890.75,True
-PAC-1560,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Emergência,0,3,0,11505.41,19233.89,6,True,7.13,59.82,Médio Risco (LACE 5-9),820.34,False
-PAC-1561,Plano Especial Corporativo,18-35 anos,Rede D'Or Barra,Clínica Geral,2,5,1,14165.03,18100.61,9,False,4.99,78.26,Médio Risco (LACE 5-9),706.83,False
-PAC-1562,Plano Executivo Premium,36-50 anos,Hospital Samaritano Central,Clínica Geral,1,2,0,8911.9,27951.86,4,False,29.58,31.88,Baixo Risco (LACE 0-4),2636.14,False
-PAC-1563,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,0,9,3,26716.91,12924.65,9,True,16.04,206.71,Médio Risco (LACE 5-9),4285.39,True
-PAC-1564,Plano Básico Individual,18-35 anos,Hospital Santa Cruz,Cirúrgica Eletiva,2,4,1,25471.75,10400.67,8,True,20.75,244.9,Médio Risco (LACE 5-9),5285.39,True
-PAC-1565,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,1,9,3,37679.25,11370.93,9,False,2.55,331.36,Médio Risco (LACE 5-9),960.82,True
-PAC-1566,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,6,1,15363.12,18218.49,8,True,6.08,84.33,Médio Risco (LACE 5-9),934.08,False
-PAC-1567,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,3,7,0,14014.33,12935.5,12,False,9.83,108.34,Alto Risco (LACE 10+),1377.61,False
-PAC-1568,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Oncológica,1,21,2,39413.89,16290.07,10,False,15.76,241.95,Alto Risco (LACE 10+),6211.63,True
-PAC-1569,Plano Executivo Premium,36-50 anos,Hospital Samaritano Central,Clínica Geral,0,9,1,18811.7,27338.61,7,False,21.06,68.81,Médio Risco (LACE 5-9),3961.74,False
-PAC-1570,Plano Executivo Premium,51-65 anos,Rede D'Or Barra,Cirúrgica Eletiva,0,4,0,19616.26,30868.89,6,False,9.26,63.55,Médio Risco (LACE 5-9),1816.47,False
-PAC-1571,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Cardiológica,1,4,2,18266.35,15405.72,9,False,11.77,118.57,Médio Risco (LACE 5-9),2149.95,False
-PAC-1572,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Cirúrgica Eletiva,3,1,0,18648.5,10426.28,6,False,18.72,178.86,Médio Risco (LACE 5-9),3491.0,False
-PAC-1573,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Cirúrgica Emergência,0,4,0,19892.1,15569.87,8,False,12.78,127.76,Médio Risco (LACE 5-9),2542.21,False
-PAC-1574,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Cardiológica,0,6,3,21941.01,14804.96,9,False,4.29,148.2,Médio Risco (LACE 5-9),941.27,False
-PAC-1575,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Oncológica,1,15,4,35389.17,8967.24,11,False,8.9,394.65,Alto Risco (LACE 10+),3149.64,True
-PAC-1576,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,1,9,3,23749.55,11196.31,9,False,30.0,212.12,Médio Risco (LACE 5-9),7124.86,False
-PAC-1577,Plano Executivo Premium,18-35 anos,Hospital Samaritano Central,Oncológica,0,5,2,16722.43,31809.94,7,False,3.26,52.57,Médio Risco (LACE 5-9),545.15,False
-PAC-1578,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,10,4,37957.83,20970.67,11,False,14.71,181.0,Alto Risco (LACE 10+),5583.6,True
-PAC-1579,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Clínica Geral,0,1,0,5216.91,21310.52,1,False,8.09,24.48,Baixo Risco (LACE 0-4),422.05,False
-PAC-1580,Plano Executivo Premium,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,5,3,29233.74,31370.03,9,False,12.42,93.19,Médio Risco (LACE 5-9),3630.83,True
-PAC-1581,Plano Especial Corporativo,36-50 anos,Hospital Sírio Metropolitano,Oncológica,1,15,6,42552.93,17186.0,9,False,19.31,247.6,Médio Risco (LACE 5-9),8216.97,True
-PAC-1582,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,0,10,2,29233.68,16743.73,7,False,9.47,174.59,Médio Risco (LACE 5-9),2768.43,True
-PAC-1583,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,2,9,4,29389.84,10104.48,11,True,10.86,290.86,Alto Risco (LACE 10+),3191.74,True
-PAC-1584,Plano Básico Individual,18-35 anos,Hospital Santa Cruz,Cirúrgica Emergência,1,10,3,31944.49,9684.24,13,True,22.45,329.86,Alto Risco (LACE 10+),7171.54,True
-PAC-1585,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,1,15,2,31405.44,9064.25,9,True,10.69,346.48,Médio Risco (LACE 5-9),3357.24,True
-PAC-1586,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,3,4,0,8571.23,18454.55,10,False,5.99,46.45,Alto Risco (LACE 10+),513.42,False
-PAC-1587,Plano Especial Corporativo,18-35 anos,Hospital Sírio Metropolitano,Clínica Geral,0,3,0,10981.36,20695.42,4,False,28.75,53.06,Baixo Risco (LACE 0-4),3157.14,False
-PAC-1588,Plano Executivo Premium,36-50 anos,Hospital Santa Cruz,Clínica Geral,0,4,0,7985.0,33443.71,5,False,5.0,23.88,Médio Risco (LACE 5-9),399.25,False
-PAC-1589,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Clínica Geral,3,3,0,9474.37,9774.23,9,False,2.46,96.93,Médio Risco (LACE 5-9),233.07,False
-PAC-1590,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Clínica Geral,1,7,1,16065.8,14677.19,11,False,23.35,109.46,Alto Risco (LACE 10+),3751.36,False
-PAC-1591,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Cirúrgica Emergência,3,8,5,40659.19,20312.32,15,True,12.86,200.17,Alto Risco (LACE 10+),5228.77,True
-PAC-1592,Plano Especial Corporativo,36-50 anos,Hospital Santa Cruz,Clínica Geral,2,1,0,3131.46,18727.33,5,False,1.99,16.72,Médio Risco (LACE 5-9),62.32,False
-PAC-1593,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Clínica Geral,4,5,2,16815.35,19295.76,12,False,13.16,87.15,Alto Risco (LACE 10+),2212.9,False
-PAC-1594,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Cardiológica,2,24,3,43403.33,10642.92,16,False,10.59,407.81,Alto Risco (LACE 10+),4596.41,True
-PAC-1595,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Eletiva,4,12,3,39647.94,18002.44,13,False,15.15,220.24,Alto Risco (LACE 10+),6006.66,True
-PAC-1596,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,9,2,32689.71,8041.77,12,False,29.1,406.5,Alto Risco (LACE 10+),9512.71,True
-PAC-1597,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,1,11,7,41787.95,11358.9,12,True,14.9,367.89,Alto Risco (LACE 10+),6226.4,True
-PAC-1598,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,3,10,4,30884.98,18174.9,13,False,9.02,169.93,Alto Risco (LACE 10+),2785.83,True
-PAC-1599,Plano Especial Corporativo,18-35 anos,Hospital Sírio Metropolitano,Clínica Geral,2,4,0,12550.65,15675.25,8,False,22.88,80.07,Médio Risco (LACE 5-9),2871.59,False
+PAC-1000,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Cardiológica,1,21,4,45100.36,14458.7,12,False,9.74,311.93,Alto Risco (LACE 10+),4392.78,True
+PAC-1001,Plano Executivo Premium,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,4,4,0,17995.71,30688.63,11,False,6.08,58.64,Alto Risco (LACE 10+),1094.14,False
+PAC-1002,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cardiológica,2,8,3,24147.22,8538.75,15,False,12.73,282.8,Alto Risco (LACE 10+),3073.94,False
+PAC-1003,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,2,5,3,30900.93,12767.31,12,False,30.0,242.03,Alto Risco (LACE 10+),9270.28,True
+PAC-1004,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,1,7,3,21148.81,15966.1,9,True,10.79,132.46,Médio Risco (LACE 5-9),2281.96,False
+PAC-1005,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Oncológica,1,8,2,17948.21,20486.12,9,False,21.42,87.61,Médio Risco (LACE 5-9),3844.51,False
+PAC-1006,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Cardiológica,0,22,5,47023.06,14605.49,12,False,2.74,321.95,Alto Risco (LACE 10+),1288.43,True
+PAC-1007,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Cardiológica,0,10,4,30360.91,19058.49,11,False,11.24,159.3,Alto Risco (LACE 10+),3412.57,True
+PAC-1008,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,0,15,1,25197.71,10518.61,7,True,12.18,239.55,Médio Risco (LACE 5-9),3069.08,True
+PAC-1009,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,1,0,12522.56,19235.58,3,False,26.07,65.1,Baixo Risco (LACE 0-4),3264.63,False
+PAC-1010,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,1,0,13369.1,12436.93,3,False,9.65,107.5,Baixo Risco (LACE 0-4),1290.12,False
+PAC-1011,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Oncológica,1,4,1,12144.87,8947.19,7,False,6.81,135.74,Médio Risco (LACE 5-9),827.07,False
+PAC-1012,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,22,5,62182.11,14417.54,12,True,13.26,431.29,Alto Risco (LACE 10+),8245.35,True
+PAC-1013,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Cardiológica,0,18,3,34251.0,18440.66,10,True,18.3,185.74,Alto Risco (LACE 10+),6267.93,True
+PAC-1014,Plano Executivo Premium,36-50 anos,Rede D'Or Barra,Cirúrgica Eletiva,0,2,0,17374.31,24379.8,4,False,15.36,71.27,Baixo Risco (LACE 0-4),2668.69,False
+PAC-1015,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,0,8,3,23309.21,11661.84,7,False,18.26,199.88,Médio Risco (LACE 5-9),4256.26,False
+PAC-1016,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,4,10,5,40008.01,9340.64,13,False,3.81,428.32,Alto Risco (LACE 10+),1524.31,True
+PAC-1017,Plano Executivo Premium,36-50 anos,Rede D'Or Barra,Clínica Geral,1,5,2,18330.75,31501.32,7,False,4.98,58.19,Médio Risco (LACE 5-9),912.87,False
+PAC-1018,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Cardiológica,4,12,4,29896.72,12365.19,15,False,2.77,241.78,Alto Risco (LACE 10+),828.14,True
+PAC-1019,Plano Básico Individual,18-35 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,2,17,2,38937.56,11048.06,15,True,11.44,352.44,Alto Risco (LACE 10+),4454.46,True
+PAC-1020,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Cardiológica,0,18,5,40727.95,9063.42,10,False,2.46,449.37,Alto Risco (LACE 10+),1001.91,True
+PAC-1021,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,2,2,0,16250.86,20597.88,6,False,7.52,78.9,Médio Risco (LACE 5-9),1222.06,False
+PAC-1022,Plano Executivo Premium,Acima de 65 anos,Hospital Samaritano Central,Oncológica,1,15,7,47151.15,31162.66,12,True,8.75,151.31,Alto Risco (LACE 10+),4125.73,True
+PAC-1023,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Cardiológica,4,5,1,13328.43,20833.01,15,True,6.93,63.98,Alto Risco (LACE 10+),923.66,False
+PAC-1024,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Cardiológica,1,3,2,13269.61,16608.8,9,True,2.0,79.9,Médio Risco (LACE 5-9),265.39,False
+PAC-1025,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,0,5,1,16079.06,9741.09,5,False,9.19,165.06,Médio Risco (LACE 5-9),1477.67,False
+PAC-1026,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,7,2,33179.14,9215.53,9,True,7.93,360.04,Médio Risco (LACE 5-9),2631.11,True
+PAC-1027,Plano Especial Corporativo,18-35 anos,Rede D'Or Barra,Clínica Geral,1,3,2,16909.3,15095.88,5,False,5.89,112.01,Médio Risco (LACE 5-9),995.96,False
+PAC-1028,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Clínica Geral,1,4,1,14462.19,12742.91,8,False,9.05,113.49,Médio Risco (LACE 5-9),1308.83,False
+PAC-1029,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Emergência,2,13,5,41937.22,8594.08,16,True,8.9,487.98,Alto Risco (LACE 10+),3732.41,True
+PAC-1030,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Emergência,1,10,6,46506.31,9524.07,13,False,19.43,488.3,Alto Risco (LACE 10+),9036.18,True
+PAC-1031,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Oncológica,1,5,2,16277.81,10357.39,10,False,11.21,157.16,Alto Risco (LACE 10+),1824.74,False
+PAC-1032,Plano Especial Corporativo,18-35 anos,Hospital Samaritano Central,Clínica Geral,0,8,1,17120.38,17946.44,7,False,30.0,95.4,Médio Risco (LACE 5-9),5136.11,False
+PAC-1033,Plano Especial Corporativo,36-50 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,2,0,11859.36,17877.83,5,False,21.65,66.34,Médio Risco (LACE 5-9),2567.55,False
+PAC-1034,Plano Básico Individual,18-35 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,2,2,0,10772.65,8495.49,6,False,6.56,126.8,Médio Risco (LACE 5-9),706.69,False
+PAC-1035,Plano Especial Corporativo,18-35 anos,Hospital Sírio Metropolitano,Clínica Geral,4,1,1,10774.44,16767.34,6,False,4.03,64.26,Médio Risco (LACE 5-9),434.21,False
+PAC-1036,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Clínica Geral,1,3,1,12275.43,19816.99,7,True,27.92,61.94,Médio Risco (LACE 5-9),3427.3,False
+PAC-1037,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,2,6,1,24621.46,18327.55,12,False,9.75,134.34,Alto Risco (LACE 10+),2400.59,False
+PAC-1038,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,1,10,3,28147.3,18234.45,9,False,12.41,154.36,Médio Risco (LACE 5-9),3493.08,True
+PAC-1039,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Emergência,2,9,5,35816.55,11846.94,14,False,24.41,302.33,Alto Risco (LACE 10+),8742.82,True
+PAC-1040,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Eletiva,2,12,7,50086.46,19522.9,12,True,22.9,256.55,Alto Risco (LACE 10+),11469.8,True
+PAC-1041,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Cardiológica,1,12,7,41721.17,10443.52,12,True,9.37,399.49,Alto Risco (LACE 10+),3909.27,True
+PAC-1042,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Cirúrgica Emergência,1,7,3,34977.99,11508.31,13,False,10.32,303.94,Alto Risco (LACE 10+),3609.73,True
+PAC-1043,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Clínica Geral,2,1,0,7071.29,10842.13,6,False,17.86,65.22,Médio Risco (LACE 5-9),1262.93,False
+PAC-1044,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Cardiológica,1,12,5,34530.17,18054.39,12,False,1.91,191.26,Alto Risco (LACE 10+),659.53,True
+PAC-1045,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Cardiológica,2,9,5,33637.95,9027.79,14,True,11.95,372.6,Alto Risco (LACE 10+),4019.74,True
+PAC-1046,Plano Básico Individual,18-35 anos,Hospital Santa Cruz,Cirúrgica Eletiva,0,2,0,16763.44,9290.54,2,False,10.84,180.44,Baixo Risco (LACE 0-4),1817.16,False
+PAC-1047,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Clínica Geral,3,4,0,8530.47,16931.25,11,True,20.89,50.38,Alto Risco (LACE 10+),1782.02,False
+PAC-1048,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Cirúrgica Emergência,1,6,3,26736.05,8046.42,11,True,12.95,332.27,Alto Risco (LACE 10+),3462.32,True
+PAC-1049,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Clínica Geral,0,2,0,8200.73,10086.82,3,True,15.3,81.3,Baixo Risco (LACE 0-4),1254.71,False
+PAC-1050,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Clínica Geral,3,5,0,10340.57,8013.84,10,False,11.68,129.03,Alto Risco (LACE 10+),1207.78,False
+PAC-1051,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,1,19,3,37185.9,10825.08,10,False,6.08,343.52,Alto Risco (LACE 10+),2260.9,True
+PAC-1052,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Cardiológica,0,17,2,30970.54,11520.14,10,False,5.83,268.84,Alto Risco (LACE 10+),1805.58,True
+PAC-1053,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,1,12,4,37396.47,10810.74,12,False,20.02,345.92,Alto Risco (LACE 10+),7486.77,True
+PAC-1054,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,14,5,45050.85,11467.6,13,False,30.0,392.85,Alto Risco (LACE 10+),13515.26,True
+PAC-1055,Plano Especial Corporativo,36-50 anos,Hospital Sírio Metropolitano,Cardiológica,0,14,6,40695.33,14568.02,11,False,8.44,279.35,Alto Risco (LACE 10+),3434.69,True
+PAC-1056,Plano Executivo Premium,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,10,6,37711.92,32533.32,9,False,4.04,115.92,Médio Risco (LACE 5-9),1523.56,True
+PAC-1057,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,3,0,17581.34,19795.77,5,False,13.21,88.81,Médio Risco (LACE 5-9),2322.5,False
+PAC-1058,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,3,10,1,18291.52,15343.59,15,False,5.37,119.21,Alto Risco (LACE 10+),982.25,False
+PAC-1059,Plano Executivo Premium,36-50 anos,Hospital Samaritano Central,Clínica Geral,1,2,0,7701.02,35913.96,4,True,12.67,21.44,Baixo Risco (LACE 0-4),975.72,False
+PAC-1060,Plano Executivo Premium,36-50 anos,Rede D'Or Barra,Cirúrgica Emergência,1,6,0,21476.6,34903.43,11,False,14.72,61.53,Alto Risco (LACE 10+),3161.36,False
+PAC-1061,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Eletiva,0,7,4,34320.99,19945.41,7,True,17.75,172.07,Médio Risco (LACE 5-9),6091.98,True
+PAC-1062,Plano Executivo Premium,36-50 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,3,2,26228.59,32673.96,5,True,5.06,80.27,Médio Risco (LACE 5-9),1327.17,True
+PAC-1063,Plano Executivo Premium,18-35 anos,Hospital Sírio Metropolitano,Cardiológica,1,14,2,27518.95,30288.11,13,False,9.83,90.86,Alto Risco (LACE 10+),2705.11,True
+PAC-1064,Plano Especial Corporativo,36-50 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,1,9,3,34814.32,15797.9,13,False,30.0,220.37,Alto Risco (LACE 10+),10444.3,True
+PAC-1065,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,5,2,27109.45,16887.12,8,True,27.01,160.53,Médio Risco (LACE 5-9),7322.26,True
+PAC-1066,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Eletiva,2,13,6,43637.32,8316.36,12,True,4.78,524.72,Alto Risco (LACE 10+),2085.86,True
+PAC-1067,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,4,5,4,24079.65,9805.6,10,False,14.09,245.57,Alto Risco (LACE 10+),3392.82,False
+PAC-1068,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Clínica Geral,0,4,1,13269.19,20312.2,5,True,30.0,65.33,Médio Risco (LACE 5-9),3980.76,False
+PAC-1069,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Cirúrgica Eletiva,3,8,0,16022.6,21749.56,12,True,25.18,73.67,Alto Risco (LACE 10+),4034.49,False
+PAC-1070,Plano Básico Individual,18-35 anos,Clínica Vida & Saúde,Clínica Geral,0,3,0,7189.79,9673.54,3,False,15.26,74.32,Baixo Risco (LACE 0-4),1097.16,False
+PAC-1071,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,2,0,8780.55,16573.49,5,False,10.82,52.98,Médio Risco (LACE 5-9),950.06,False
+PAC-1072,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Cardiológica,3,11,6,40799.33,19158.41,15,False,10.97,212.96,Alto Risco (LACE 10+),4475.69,True
+PAC-1073,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Clínica Geral,3,4,2,14607.29,14194.86,9,False,1.39,102.91,Médio Risco (LACE 5-9),203.04,False
+PAC-1074,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Clínica Geral,1,6,1,17139.91,12104.21,8,False,3.71,141.6,Médio Risco (LACE 5-9),635.89,False
+PAC-1075,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Clínica Geral,1,2,0,4919.78,8885.67,5,False,16.21,55.37,Médio Risco (LACE 5-9),797.5,False
+PAC-1076,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,2,5,4,25413.57,18883.55,9,False,7.66,134.58,Médio Risco (LACE 5-9),1946.68,True
+PAC-1077,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Cirúrgica Emergência,0,23,3,56860.54,16363.15,11,False,12.18,347.49,Alto Risco (LACE 10+),6925.61,True
+PAC-1078,Plano Executivo Premium,18-35 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,9,1,22628.83,25331.2,10,False,5.12,89.33,Alto Risco (LACE 10+),1158.6,False
+PAC-1079,Plano Executivo Premium,36-50 anos,Hospital Samaritano Central,Cardiológica,0,22,4,45428.15,25671.72,11,True,3.29,176.96,Alto Risco (LACE 10+),1494.59,True
+PAC-1080,Plano Executivo Premium,18-35 anos,Hospital Santa Cruz,Cirúrgica Emergência,0,10,3,28647.52,28378.04,10,True,7.68,100.95,Alto Risco (LACE 10+),2200.13,True
+PAC-1081,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,2,1,0,10712.98,9688.27,7,True,10.94,110.58,Médio Risco (LACE 5-9),1172.0,False
+PAC-1082,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Cardiológica,2,17,8,52173.4,9568.12,14,True,13.31,545.28,Alto Risco (LACE 10+),6944.28,True
+PAC-1083,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Clínica Geral,1,6,0,11136.78,11927.78,10,True,2.35,93.37,Alto Risco (LACE 10+),261.71,False
+PAC-1084,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Clínica Geral,1,4,0,8285.32,17429.18,7,False,7.9,47.54,Médio Risco (LACE 5-9),654.54,False
+PAC-1085,Plano Executivo Premium,36-50 anos,Rede D'Or Barra,Clínica Geral,1,1,0,7330.33,28904.18,3,False,9.69,25.36,Baixo Risco (LACE 0-4),710.31,False
+PAC-1086,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Cirúrgica Emergência,0,17,3,41677.28,8187.58,11,False,10.21,509.03,Alto Risco (LACE 10+),4255.25,True
+PAC-1087,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,4,18,4,51923.27,17661.48,13,False,11.09,293.99,Alto Risco (LACE 10+),5758.29,True
+PAC-1088,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,1,14,4,36384.94,11951.05,9,False,19.71,304.45,Médio Risco (LACE 5-9),7171.47,True
+PAC-1089,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,2,1,13438.7,12910.81,4,False,13.52,104.09,Baixo Risco (LACE 0-4),1816.91,False
+PAC-1090,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Clínica Geral,3,5,0,8822.85,12550.8,11,False,8.74,70.3,Alto Risco (LACE 10+),771.12,False
+PAC-1091,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Emergência,1,6,6,44209.7,9579.06,12,True,15.52,461.52,Alto Risco (LACE 10+),6861.35,True
+PAC-1092,Plano Executivo Premium,36-50 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,4,1,19108.02,34034.62,8,False,23.44,56.14,Médio Risco (LACE 5-9),4478.92,False
+PAC-1093,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Cirúrgica Eletiva,0,3,0,22730.49,9532.77,3,True,11.12,238.45,Baixo Risco (LACE 0-4),2527.63,False
+PAC-1094,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,3,14,4,35027.11,17405.06,13,True,11.17,201.25,Alto Risco (LACE 10+),3912.53,True
+PAC-1095,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Cirúrgica Emergência,0,7,1,17896.55,14384.74,11,True,12.1,124.41,Alto Risco (LACE 10+),2165.48,False
+PAC-1096,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,8,3,36111.67,9879.44,10,False,4.1,365.52,Alto Risco (LACE 10+),1480.58,True
+PAC-1097,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Clínica Geral,2,3,0,9631.2,12570.34,7,True,0.87,76.62,Médio Risco (LACE 5-9),83.79,False
+PAC-1098,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Clínica Geral,0,3,1,11776.61,16887.81,3,False,8.1,69.73,Baixo Risco (LACE 0-4),953.91,False
+PAC-1099,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Oncológica,2,22,5,49500.04,12832.07,12,False,8.41,385.75,Alto Risco (LACE 10+),4162.95,True
+PAC-1100,Plano Executivo Premium,36-50 anos,Hospital Santa Cruz,Oncológica,2,6,4,25511.63,29738.03,10,False,9.47,85.79,Alto Risco (LACE 10+),2415.95,True
+PAC-1101,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Cirúrgica Emergência,3,13,3,39298.63,9216.69,15,True,6.69,426.39,Alto Risco (LACE 10+),2629.08,True
+PAC-1102,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Clínica Geral,1,2,0,5977.64,14608.41,5,False,5.2,40.92,Médio Risco (LACE 5-9),310.84,False
+PAC-1103,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Oncológica,0,9,1,20580.89,19925.69,7,False,13.05,103.29,Médio Risco (LACE 5-9),2685.81,False
+PAC-1104,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Cardiológica,0,5,1,12853.22,10365.65,8,False,9.55,124.0,Médio Risco (LACE 5-9),1227.48,False
+PAC-1105,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Cirúrgica Emergência,1,17,5,54632.36,9457.36,12,True,18.99,577.67,Alto Risco (LACE 10+),10374.69,True
+PAC-1106,Plano Executivo Premium,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,5,3,30865.27,32106.73,8,False,30.0,96.13,Médio Risco (LACE 5-9),9259.58,True
+PAC-1107,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,2,19,6,48863.98,9116.22,14,False,8.58,536.01,Alto Risco (LACE 10+),4192.53,True
+PAC-1108,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,0,1,0,6065.31,11482.59,1,False,7.39,52.82,Baixo Risco (LACE 0-4),448.23,False
+PAC-1109,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Oncológica,0,4,2,14003.47,12258.84,4,False,10.46,114.23,Baixo Risco (LACE 0-4),1464.76,False
+PAC-1110,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,8,2,28428.64,11018.49,11,True,10.45,258.01,Alto Risco (LACE 10+),2970.79,True
+PAC-1111,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Clínica Geral,1,6,2,18751.77,18274.98,8,True,12.13,102.61,Médio Risco (LACE 5-9),2274.59,False
+PAC-1112,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,2,11,4,32595.21,17216.62,14,True,8.47,189.32,Alto Risco (LACE 10+),2760.81,True
+PAC-1113,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,1,13,6,39877.09,8671.73,10,True,23.56,459.85,Alto Risco (LACE 10+),9395.04,True
+PAC-1114,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,1,11,4,29324.86,18725.07,9,True,9.29,156.61,Médio Risco (LACE 5-9),2724.28,True
+PAC-1115,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Cardiológica,3,21,3,37886.4,10345.66,15,False,30.0,366.21,Alto Risco (LACE 10+),11365.92,True
+PAC-1116,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Cardiológica,1,9,3,25924.73,8231.6,12,False,9.05,314.94,Alto Risco (LACE 10+),2346.19,True
+PAC-1117,Plano Especial Corporativo,18-35 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,1,11,3,32591.38,17248.24,13,False,9.76,188.95,Alto Risco (LACE 10+),3180.92,True
+PAC-1118,Plano Executivo Premium,51-65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,9,0,28252.75,29600.54,9,False,4.75,95.45,Médio Risco (LACE 5-9),1342.01,True
+PAC-1119,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,4,0,23177.54,12220.91,11,False,17.15,189.65,Alto Risco (LACE 10+),3974.95,False
+PAC-1120,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,1,0,6138.13,10190.94,4,False,5.96,60.23,Baixo Risco (LACE 0-4),365.83,False
+PAC-1121,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Cirúrgica Emergência,2,10,3,29476.5,16319.25,16,False,18.97,180.62,Alto Risco (LACE 10+),5591.69,True
+PAC-1122,Plano Especial Corporativo,18-35 anos,Rede D'Or Barra,Clínica Geral,2,1,0,6770.5,15127.13,7,False,4.36,44.76,Médio Risco (LACE 5-9),295.19,False
+PAC-1123,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,0,4,2,26886.66,8925.68,4,False,2.83,301.23,Baixo Risco (LACE 0-4),760.89,True
+PAC-1124,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Clínica Geral,0,2,0,7673.58,12451.67,3,False,2.83,61.63,Baixo Risco (LACE 0-4),217.16,False
+PAC-1125,Plano Especial Corporativo,18-35 anos,Rede D'Or Barra,Cirúrgica Eletiva,0,2,1,19582.35,20905.66,4,False,18.97,93.67,Baixo Risco (LACE 0-4),3714.77,False
+PAC-1126,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Clínica Geral,2,10,0,19631.47,10495.1,11,True,2.98,187.05,Alto Risco (LACE 10+),585.02,False
+PAC-1127,Plano Básico Individual,18-35 anos,Clínica Vida & Saúde,Clínica Geral,1,1,0,8594.45,8628.93,3,False,17.49,99.6,Baixo Risco (LACE 0-4),1503.17,False
+PAC-1128,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Clínica Geral,2,1,0,5082.8,9526.08,5,True,10.84,53.36,Médio Risco (LACE 5-9),550.98,False
+PAC-1129,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,0,1,1,9288.2,11770.76,1,True,16.36,78.91,Baixo Risco (LACE 0-4),1519.55,False
+PAC-1130,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Clínica Geral,2,5,1,13163.42,19886.57,11,True,21.95,66.19,Alto Risco (LACE 10+),2889.37,False
+PAC-1131,Plano Executivo Premium,18-35 anos,Clínica Vida & Saúde,Oncológica,0,17,2,32912.15,26671.48,7,True,5.56,123.4,Médio Risco (LACE 5-9),1829.92,True
+PAC-1132,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,0,2,0,21109.47,18397.67,3,False,12.38,114.74,Baixo Risco (LACE 0-4),2613.35,False
+PAC-1133,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Clínica Geral,3,2,0,6906.8,17062.33,10,False,12.77,40.48,Alto Risco (LACE 10+),882.0,False
+PAC-1134,Plano Executivo Premium,18-35 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,2,4,2,27256.1,29539.49,8,True,21.74,92.27,Médio Risco (LACE 5-9),5925.48,True
+PAC-1135,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Clínica Geral,1,3,1,10645.53,10120.07,6,False,1.3,105.19,Médio Risco (LACE 5-9),138.39,False
+PAC-1136,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Oncológica,2,5,2,18311.59,10915.49,9,False,4.43,167.76,Médio Risco (LACE 5-9),811.2,False
+PAC-1137,Plano Executivo Premium,36-50 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,2,4,0,11483.26,35641.39,8,False,5.39,32.22,Médio Risco (LACE 5-9),618.95,False
+PAC-1138,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Cardiológica,1,6,1,15507.78,9224.99,11,False,9.97,168.11,Alto Risco (LACE 10+),1546.13,False
+PAC-1139,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,0,2,0,10062.34,14922.28,2,False,26.17,67.43,Baixo Risco (LACE 0-4),2633.31,False
+PAC-1140,Plano Especial Corporativo,18-35 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,4,2,27995.67,21823.16,6,False,17.02,128.28,Médio Risco (LACE 5-9),4764.86,True
+PAC-1141,Plano Básico Individual,18-35 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,4,1,13982.67,10745.54,6,False,6.93,130.13,Médio Risco (LACE 5-9),969.0,False
+PAC-1142,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Oncológica,0,13,7,43236.58,16456.2,7,False,13.06,262.74,Médio Risco (LACE 5-9),5646.7,True
+PAC-1143,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,10,0,30892.73,11025.04,9,False,13.97,280.21,Médio Risco (LACE 5-9),4315.71,True
+PAC-1144,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,2,5,0,20463.73,10539.45,10,False,10.79,194.16,Alto Risco (LACE 10+),2208.04,False
+PAC-1145,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Clínica Geral,4,2,0,4978.39,21393.14,7,True,15.71,23.27,Médio Risco (LACE 5-9),782.11,False
+PAC-1146,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Clínica Geral,1,2,0,9478.28,11516.05,6,False,8.09,82.3,Médio Risco (LACE 5-9),766.79,False
+PAC-1147,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,4,4,1,21713.39,18900.93,11,False,20.15,114.88,Alto Risco (LACE 10+),4375.25,False
+PAC-1148,Plano Executivo Premium,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,2,14,5,44545.78,35811.06,12,True,3.1,124.39,Alto Risco (LACE 10+),1380.92,True
+PAC-1149,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,0,17,3,35603.45,17233.84,8,False,8.73,206.59,Médio Risco (LACE 5-9),3108.18,True
+PAC-1150,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Cardiológica,2,13,6,42841.42,10862.23,15,False,23.01,394.41,Alto Risco (LACE 10+),9857.81,True
+PAC-1151,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Cardiológica,0,11,6,38871.82,12995.27,11,True,23.08,299.12,Alto Risco (LACE 10+),8971.62,True
+PAC-1152,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Clínica Geral,1,3,0,10306.03,11561.63,7,False,15.46,89.14,Médio Risco (LACE 5-9),1593.31,False
+PAC-1153,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,3,1,0,12146.83,12242.95,9,False,16.27,99.21,Médio Risco (LACE 5-9),1976.29,False
+PAC-1154,Plano Executivo Premium,51-65 anos,Clínica Vida & Saúde,Clínica Geral,3,6,0,12152.41,25863.3,11,False,22.77,46.99,Alto Risco (LACE 10+),2767.1,False
+PAC-1155,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Cirúrgica Emergência,0,18,3,47844.36,10544.57,11,False,28.84,453.73,Alto Risco (LACE 10+),13798.31,True
+PAC-1156,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Clínica Geral,1,5,1,14044.05,12871.34,9,False,10.29,109.11,Médio Risco (LACE 5-9),1445.13,False
+PAC-1157,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,2,7,3,28116.47,14063.6,14,False,10.51,199.92,Alto Risco (LACE 10+),2955.04,True
+PAC-1158,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Cirúrgica Emergência,1,13,2,31371.45,12036.45,13,False,11.29,260.64,Alto Risco (LACE 10+),3541.84,True
+PAC-1159,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cardiológica,3,8,3,22582.09,10629.95,16,True,19.8,212.44,Alto Risco (LACE 10+),4471.25,False
+PAC-1160,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,1,5,0,10807.61,9119.81,8,False,3.36,118.51,Médio Risco (LACE 5-9),363.14,False
+PAC-1161,Plano Especial Corporativo,18-35 anos,Rede D'Or Barra,Oncológica,3,17,7,50018.76,16969.92,12,True,16.43,294.75,Alto Risco (LACE 10+),8218.08,True
+PAC-1162,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Clínica Geral,0,3,1,13639.63,18846.66,3,False,19.74,72.37,Baixo Risco (LACE 0-4),2692.46,False
+PAC-1163,Plano Básico Individual,18-35 anos,Hospital Sírio Metropolitano,Clínica Geral,0,3,1,14479.84,8015.13,3,False,6.65,180.66,Baixo Risco (LACE 0-4),962.91,False
+PAC-1164,Plano Executivo Premium,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,0,7,3,35901.73,27086.37,8,True,4.24,132.55,Médio Risco (LACE 5-9),1522.23,True
+PAC-1165,Plano Executivo Premium,18-35 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,2,3,1,24959.65,31322.51,9,False,15.93,79.69,Médio Risco (LACE 5-9),3976.07,False
+PAC-1166,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Cardiológica,0,11,6,40940.95,18857.42,12,False,3.14,217.11,Alto Risco (LACE 10+),1285.55,True
+PAC-1167,Plano Básico Individual,18-35 anos,Hospital Santa Cruz,Cardiológica,0,8,0,14337.89,12442.98,10,False,11.99,115.23,Alto Risco (LACE 10+),1719.11,False
+PAC-1168,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Clínica Geral,2,6,0,13167.19,9939.27,10,False,14.21,132.48,Alto Risco (LACE 10+),1871.06,False
+PAC-1169,Plano Executivo Premium,51-65 anos,Clínica Vida & Saúde,Oncológica,2,9,4,28292.82,32810.26,12,True,10.33,86.23,Alto Risco (LACE 10+),2922.65,True
+PAC-1170,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Clínica Geral,2,4,0,10588.93,10778.07,9,True,15.67,98.25,Médio Risco (LACE 5-9),1659.29,False
+PAC-1171,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,0,2,0,21053.76,15409.78,3,False,19.87,136.63,Baixo Risco (LACE 0-4),4183.38,False
+PAC-1172,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Clínica Geral,3,4,0,11270.76,14615.75,9,True,5.05,77.11,Médio Risco (LACE 5-9),569.17,False
+PAC-1173,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Oncológica,0,11,4,29925.18,12656.39,7,True,16.79,236.44,Médio Risco (LACE 5-9),5024.44,True
+PAC-1174,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Clínica Geral,2,2,0,5574.39,14194.14,7,False,7.02,39.27,Médio Risco (LACE 5-9),391.32,False
+PAC-1175,Plano Executivo Premium,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,3,6,0,11885.18,31503.01,12,True,13.65,37.73,Alto Risco (LACE 10+),1622.33,False
+PAC-1176,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Cirúrgica Eletiva,0,3,1,14518.69,18977.67,3,False,4.93,76.5,Baixo Risco (LACE 0-4),715.77,False
+PAC-1177,Plano Básico Individual,18-35 anos,Hospital Sírio Metropolitano,Oncológica,4,11,3,29348.59,11582.81,14,False,10.43,253.38,Alto Risco (LACE 10+),3061.06,True
+PAC-1178,Plano Executivo Premium,Acima de 65 anos,Clínica Vida & Saúde,Cardiológica,1,6,2,17164.13,29225.15,12,False,7.21,58.73,Alto Risco (LACE 10+),1237.53,False
+PAC-1179,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,0,8,4,41368.45,17069.98,12,True,18.13,242.35,Alto Risco (LACE 10+),7500.1,True
+PAC-1180,Plano Especial Corporativo,36-50 anos,Rede D'Or Barra,Cardiológica,0,20,5,44059.2,18609.58,10,False,9.08,236.76,Alto Risco (LACE 10+),4000.58,True
+PAC-1181,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Cardiológica,1,7,2,18840.43,19147.09,12,False,10.62,98.4,Alto Risco (LACE 10+),2000.85,False
+PAC-1182,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Cirúrgica Eletiva,0,1,0,11434.95,20427.86,3,False,14.99,55.98,Baixo Risco (LACE 0-4),1714.1,False
+PAC-1183,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Clínica Geral,1,1,1,8355.63,12189.96,6,False,21.96,68.55,Médio Risco (LACE 5-9),1834.9,False
+PAC-1184,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Cardiológica,0,13,7,42583.17,10723.56,13,False,15.78,397.1,Alto Risco (LACE 10+),6719.62,True
+PAC-1185,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,1,6,2,25073.56,10823.25,13,False,15.11,231.66,Alto Risco (LACE 10+),3788.61,True
+PAC-1186,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Eletiva,2,9,3,25692.88,20704.2,11,True,9.03,124.1,Alto Risco (LACE 10+),2320.07,True
+PAC-1187,Plano Especial Corporativo,36-50 anos,Rede D'Or Barra,Clínica Geral,4,2,0,8540.11,15065.97,7,False,2.28,56.68,Médio Risco (LACE 5-9),194.71,False
+PAC-1188,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,11,3,35800.6,21653.44,12,True,11.41,165.33,Alto Risco (LACE 10+),4084.85,True
+PAC-1189,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Clínica Geral,3,2,0,6573.54,10461.21,9,False,21.35,62.84,Médio Risco (LACE 5-9),1403.45,False
+PAC-1190,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Oncológica,0,10,2,23986.94,16567.42,7,False,20.9,144.78,Médio Risco (LACE 5-9),5013.27,False
+PAC-1191,Plano Executivo Premium,51-65 anos,Rede D'Or Barra,Clínica Geral,2,3,0,8336.61,35668.22,8,True,15.41,23.37,Médio Risco (LACE 5-9),1284.67,False
+PAC-1192,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Clínica Geral,1,2,0,7077.4,10358.18,6,False,3.36,68.33,Médio Risco (LACE 5-9),237.8,False
+PAC-1193,Plano Especial Corporativo,18-35 anos,Hospital Samaritano Central,Cardiológica,1,8,4,26782.75,17507.34,15,True,3.89,152.98,Alto Risco (LACE 10+),1041.85,True
+PAC-1194,Plano Especial Corporativo,18-35 anos,Rede D'Or Barra,Clínica Geral,1,1,0,7708.79,19996.53,5,False,6.01,38.55,Médio Risco (LACE 5-9),463.3,False
+PAC-1195,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Clínica Geral,1,2,0,6966.9,18196.8,5,False,30.0,38.29,Médio Risco (LACE 5-9),2090.07,False
+PAC-1196,Plano Básico Individual,18-35 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,2,5,1,16691.58,11370.72,9,False,2.6,146.79,Médio Risco (LACE 5-9),433.98,False
+PAC-1197,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Cardiológica,2,14,5,39731.81,15957.5,17,False,17.47,248.99,Alto Risco (LACE 10+),6941.15,True
+PAC-1198,Plano Executivo Premium,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,0,9,5,33102.85,27904.43,7,False,9.3,118.63,Médio Risco (LACE 5-9),3078.57,True
+PAC-1199,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Clínica Geral,1,2,0,7759.0,14301.52,4,False,9.11,54.25,Baixo Risco (LACE 0-4),706.84,False
+PAC-1200,Plano Executivo Premium,Acima de 65 anos,Clínica Vida & Saúde,Cardiológica,0,14,4,37246.3,32143.75,13,False,13.21,115.87,Alto Risco (LACE 10+),4920.24,True
+PAC-1201,Plano Executivo Premium,36-50 anos,Rede D'Or Barra,Oncológica,3,11,4,28497.37,30939.7,13,True,3.44,92.11,Alto Risco (LACE 10+),980.31,True
+PAC-1202,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,1,6,2,24820.44,8385.59,9,True,5.66,295.99,Médio Risco (LACE 5-9),1404.84,False
+PAC-1203,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,0,1,0,6069.84,18248.04,1,False,12.37,33.26,Baixo Risco (LACE 0-4),750.84,False
+PAC-1204,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Clínica Geral,0,3,1,10198.22,16000.65,4,False,9.9,63.74,Baixo Risco (LACE 0-4),1009.62,False
+PAC-1205,Plano Executivo Premium,18-35 anos,Hospital Santa Cruz,Clínica Geral,2,1,1,8852.3,25495.29,7,False,17.82,34.72,Médio Risco (LACE 5-9),1577.48,False
+PAC-1206,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,3,5,0,9678.43,10490.22,11,False,7.54,92.26,Alto Risco (LACE 10+),729.75,False
+PAC-1207,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Cirúrgica Emergência,3,5,4,33231.52,12936.98,13,False,30.0,256.87,Alto Risco (LACE 10+),9969.46,True
+PAC-1208,Plano Executivo Premium,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,1,1,0,3908.41,26054.22,4,False,9.27,15.0,Baixo Risco (LACE 0-4),362.31,False
+PAC-1209,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,10,5,44202.1,8097.76,11,False,13.36,545.86,Alto Risco (LACE 10+),5905.4,True
+PAC-1210,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Cirúrgica Emergência,0,9,3,38903.19,19773.1,12,True,8.73,196.75,Alto Risco (LACE 10+),3396.25,True
+PAC-1211,Plano Básico Individual,18-35 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,0,2,0,18868.21,9222.51,2,False,6.39,204.59,Baixo Risco (LACE 0-4),1205.68,False
+PAC-1212,Plano Executivo Premium,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,1,12,6,37431.05,34831.3,10,False,17.72,107.46,Alto Risco (LACE 10+),6632.78,True
+PAC-1213,Plano Executivo Premium,51-65 anos,Hospital Sírio Metropolitano,Cardiológica,0,5,3,22428.38,35970.52,8,True,9.85,62.35,Médio Risco (LACE 5-9),2209.2,False
+PAC-1214,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Cirúrgica Emergência,1,10,5,34483.52,10827.44,12,True,16.12,318.48,Alto Risco (LACE 10+),5558.74,True
+PAC-1215,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Emergência,3,5,2,28426.01,19259.91,13,True,30.0,147.59,Alto Risco (LACE 10+),8527.8,True
+PAC-1216,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,2,8,3,22371.21,10608.71,12,False,10.85,210.88,Alto Risco (LACE 10+),2427.28,False
+PAC-1217,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Clínica Geral,3,6,0,9331.96,20516.21,12,False,7.86,45.49,Alto Risco (LACE 10+),733.49,False
+PAC-1218,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Oncológica,2,5,4,24993.04,15448.3,9,False,23.33,161.79,Médio Risco (LACE 5-9),5830.88,False
+PAC-1219,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,0,3,0,20356.83,18134.17,3,False,12.82,112.26,Baixo Risco (LACE 0-4),2609.75,False
+PAC-1220,Plano Básico Individual,18-35 anos,Clínica Vida & Saúde,Clínica Geral,0,3,0,8680.68,8108.98,3,False,16.88,107.05,Baixo Risco (LACE 0-4),1465.3,False
+PAC-1221,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,1,1,21718.25,12085.06,3,False,8.07,179.71,Baixo Risco (LACE 0-4),1752.66,False
+PAC-1222,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Cirúrgica Emergência,1,7,3,30506.56,18135.42,13,False,12.09,168.22,Alto Risco (LACE 10+),3688.24,True
+PAC-1223,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Oncológica,4,5,5,29845.48,19107.56,10,False,3.25,156.2,Alto Risco (LACE 10+),969.98,True
+PAC-1224,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,1,8,4,28745.38,15715.6,9,False,6.82,182.91,Médio Risco (LACE 5-9),1960.43,True
+PAC-1225,Plano Básico Individual,18-35 anos,Hospital Sírio Metropolitano,Oncológica,4,11,4,33495.29,11007.46,15,True,14.98,304.3,Alto Risco (LACE 10+),5017.59,True
+PAC-1226,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Clínica Geral,2,2,0,9407.17,8715.9,6,True,23.25,107.93,Médio Risco (LACE 5-9),2187.17,False
+PAC-1227,Plano Executivo Premium,36-50 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,9,1,23977.66,31909.1,11,True,21.67,75.14,Alto Risco (LACE 10+),5195.96,False
+PAC-1228,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Emergência,1,16,2,34216.87,11416.03,13,False,5.29,299.73,Alto Risco (LACE 10+),1810.07,True
+PAC-1229,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Clínica Geral,0,4,0,11721.67,12667.76,5,False,2.75,92.53,Médio Risco (LACE 5-9),322.35,False
+PAC-1230,Plano Executivo Premium,51-65 anos,Clínica Vida & Saúde,Clínica Geral,3,5,1,17002.76,30242.14,11,False,2.25,56.22,Alto Risco (LACE 10+),382.56,False
+PAC-1231,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,1,2,0,6589.27,10839.07,4,False,15.9,60.79,Baixo Risco (LACE 0-4),1047.69,False
+PAC-1232,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Oncológica,0,5,1,15510.11,15532.69,7,False,13.55,99.85,Médio Risco (LACE 5-9),2101.62,False
+PAC-1233,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,5,1,25567.12,10202.89,9,False,9.75,250.59,Médio Risco (LACE 5-9),2492.79,True
+PAC-1234,Plano Executivo Premium,Acima de 65 anos,Hospital Samaritano Central,Oncológica,4,11,5,36987.56,30784.74,12,True,6.45,120.15,Alto Risco (LACE 10+),2385.7,True
+PAC-1235,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Cardiológica,4,13,3,33351.44,16293.95,16,True,8.52,204.69,Alto Risco (LACE 10+),2841.54,True
+PAC-1236,Plano Executivo Premium,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Eletiva,4,8,4,27030.75,27523.3,13,False,8.05,98.21,Alto Risco (LACE 10+),2175.98,True
+PAC-1237,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cardiológica,1,26,5,54988.97,12024.73,14,True,3.72,457.3,Alto Risco (LACE 10+),2045.59,True
+PAC-1238,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Clínica Geral,0,4,0,9874.11,14388.61,6,False,30.0,68.62,Médio Risco (LACE 5-9),2962.23,False
+PAC-1239,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Clínica Geral,2,6,0,14113.25,18860.33,10,True,9.6,74.83,Alto Risco (LACE 10+),1354.87,False
+PAC-1240,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Cardiológica,0,26,3,43798.18,10529.79,12,True,4.34,415.95,Alto Risco (LACE 10+),1900.84,True
+PAC-1241,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Cardiológica,3,5,2,18928.97,10923.64,16,False,7.89,173.28,Alto Risco (LACE 10+),1493.5,False
+PAC-1242,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Clínica Geral,2,6,1,13282.02,9049.63,11,True,14.61,146.77,Alto Risco (LACE 10+),1940.5,False
+PAC-1243,Plano Executivo Premium,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,3,0,21317.42,34119.05,5,True,15.5,62.48,Médio Risco (LACE 5-9),3304.2,False
+PAC-1244,Plano Especial Corporativo,18-35 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,2,11,6,42469.91,19522.31,16,False,9.32,217.55,Alto Risco (LACE 10+),3958.2,True
+PAC-1245,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Cardiológica,3,8,2,21190.97,14453.2,16,False,8.1,146.62,Alto Risco (LACE 10+),1716.47,False
+PAC-1246,Plano Especial Corporativo,36-50 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,2,13,4,47840.29,17526.13,14,True,28.7,272.97,Alto Risco (LACE 10+),13730.16,True
+PAC-1247,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,1,3,0,19717.65,20142.05,7,True,11.03,97.89,Médio Risco (LACE 5-9),2174.86,False
+PAC-1248,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,8,0,21506.3,16487.15,10,True,14.01,130.44,Alto Risco (LACE 10+),3013.03,False
+PAC-1249,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,7,3,26339.98,8115.35,11,False,6.98,324.57,Alto Risco (LACE 10+),1838.53,True
+PAC-1250,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Cirúrgica Emergência,2,13,5,40583.79,19036.83,15,True,7.27,213.19,Alto Risco (LACE 10+),2950.44,True
+PAC-1251,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Cardiológica,3,15,3,30587.85,10591.25,15,False,10.07,288.8,Alto Risco (LACE 10+),3080.2,True
+PAC-1252,Plano Executivo Premium,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,10,3,34145.15,24076.34,12,False,13.18,141.82,Alto Risco (LACE 10+),4500.33,True
+PAC-1253,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,2,12,5,37149.92,15395.85,12,True,13.22,241.3,Alto Risco (LACE 10+),4911.22,True
+PAC-1254,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Clínica Geral,1,4,1,13280.54,10357.42,7,False,7.89,128.22,Médio Risco (LACE 5-9),1047.83,False
+PAC-1255,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,3,8,3,31544.34,14042.58,15,True,5.67,224.63,Alto Risco (LACE 10+),1788.56,True
+PAC-1256,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Cardiológica,0,10,2,25671.96,8089.21,10,False,11.73,317.36,Alto Risco (LACE 10+),3011.32,True
+PAC-1257,Plano Executivo Premium,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,0,16,6,44322.02,25946.21,8,True,18.22,170.82,Médio Risco (LACE 5-9),8075.47,True
+PAC-1258,Plano Executivo Premium,36-50 anos,Hospital Santa Cruz,Clínica Geral,2,2,0,10038.63,35732.51,6,False,3.6,28.09,Médio Risco (LACE 5-9),361.39,False
+PAC-1259,Plano Executivo Premium,51-65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,4,0,20372.33,27933.76,8,False,10.37,72.93,Médio Risco (LACE 5-9),2112.61,False
+PAC-1260,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,1,7,3,23810.43,10119.04,12,False,27.84,235.3,Alto Risco (LACE 10+),6628.82,False
+PAC-1261,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cardiológica,2,9,4,27813.48,9320.3,15,False,25.19,298.42,Alto Risco (LACE 10+),7006.22,True
+PAC-1262,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,2,10,3,24473.89,11082.89,11,False,28.04,220.83,Alto Risco (LACE 10+),6862.48,False
+PAC-1263,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,1,1,0,4631.6,10428.46,4,False,12.06,44.41,Baixo Risco (LACE 0-4),558.57,False
+PAC-1264,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Oncológica,0,7,3,24946.96,8557.25,7,True,12.96,291.53,Médio Risco (LACE 5-9),3233.13,False
+PAC-1265,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,2,17,5,42820.05,11923.7,13,False,30.0,359.12,Alto Risco (LACE 10+),12846.02,True
+PAC-1266,Plano Executivo Premium,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,2,12,3,28730.68,33380.12,11,True,23.86,86.07,Alto Risco (LACE 10+),6855.14,True
+PAC-1267,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,1,8,3,25222.35,11054.17,11,False,10.19,228.17,Alto Risco (LACE 10+),2570.16,True
+PAC-1268,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Clínica Geral,1,5,1,12730.68,8019.71,7,False,6.87,158.74,Médio Risco (LACE 5-9),874.6,False
+PAC-1269,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Clínica Geral,1,2,1,9221.26,15795.77,4,False,3.4,58.38,Baixo Risco (LACE 0-4),313.52,False
+PAC-1270,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,2,4,2,18719.49,19679.21,11,True,15.11,95.12,Alto Risco (LACE 10+),2828.51,False
+PAC-1271,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Clínica Geral,0,3,0,8525.68,19686.16,4,False,8.94,43.31,Baixo Risco (LACE 0-4),762.2,False
+PAC-1272,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,1,7,3,21852.25,20796.42,11,False,12.88,105.08,Alto Risco (LACE 10+),2814.57,False
+PAC-1273,Plano Executivo Premium,36-50 anos,Hospital Samaritano Central,Cirúrgica Eletiva,2,2,0,9100.08,27661.48,8,False,22.23,32.9,Médio Risco (LACE 5-9),2022.95,False
+PAC-1274,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,0,13,4,48200.97,15363.16,11,False,9.99,313.74,Alto Risco (LACE 10+),4815.28,True
+PAC-1275,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,0,11,4,32534.19,17768.37,7,False,10.55,183.1,Médio Risco (LACE 5-9),3432.36,True
+PAC-1276,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Clínica Geral,1,5,1,17292.37,20804.32,8,False,1.56,83.12,Médio Risco (LACE 5-9),269.76,False
+PAC-1277,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,0,2,1,24543.74,10105.0,4,False,12.64,242.89,Baixo Risco (LACE 0-4),3102.33,False
+PAC-1278,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cardiológica,2,5,4,24605.73,9520.02,15,False,12.54,258.46,Alto Risco (LACE 10+),3085.56,False
+PAC-1279,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Cardiológica,4,16,4,36682.92,15697.07,15,True,11.0,233.69,Alto Risco (LACE 10+),4035.12,True
+PAC-1280,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Clínica Geral,2,1,0,6155.33,12946.7,6,False,26.44,47.54,Médio Risco (LACE 5-9),1627.47,False
+PAC-1281,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Clínica Geral,1,2,1,9591.32,19115.55,4,False,6.15,50.18,Baixo Risco (LACE 0-4),589.87,False
+PAC-1282,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,3,12,4,30029.44,10723.9,13,False,18.21,280.02,Alto Risco (LACE 10+),5468.36,True
+PAC-1283,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Clínica Geral,1,4,0,11943.95,8179.59,8,True,5.97,146.02,Médio Risco (LACE 5-9),713.05,False
+PAC-1284,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,2,3,0,8831.99,12239.22,9,False,13.74,72.16,Médio Risco (LACE 5-9),1213.52,False
+PAC-1285,Plano Especial Corporativo,36-50 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,2,3,1,15680.34,17118.56,7,False,1.93,91.6,Médio Risco (LACE 5-9),302.63,False
+PAC-1286,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Clínica Geral,1,1,1,7625.0,8234.86,3,False,19.03,92.59,Baixo Risco (LACE 0-4),1451.04,False
+PAC-1287,Plano Especial Corporativo,18-35 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,0,4,2,29526.04,14289.12,4,False,30.0,206.63,Baixo Risco (LACE 0-4),8857.81,True
+PAC-1288,Plano Executivo Premium,18-35 anos,Hospital Santa Cruz,Cirúrgica Eletiva,0,4,1,25286.1,26900.17,4,False,6.71,94.0,Baixo Risco (LACE 0-4),1696.7,True
+PAC-1289,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Clínica Geral,0,5,3,20869.78,12476.44,5,False,7.79,167.27,Médio Risco (LACE 5-9),1625.76,False
+PAC-1290,Plano Especial Corporativo,36-50 anos,Hospital Santa Cruz,Cardiológica,1,11,2,27054.69,16883.13,14,False,3.54,160.25,Alto Risco (LACE 10+),957.74,True
+PAC-1291,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,0,13,6,40185.97,8988.16,7,False,17.77,447.1,Médio Risco (LACE 5-9),7141.05,True
+PAC-1292,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Oncológica,3,10,3,29325.51,9860.4,12,True,13.55,297.41,Alto Risco (LACE 10+),3973.61,True
+PAC-1293,Plano Especial Corporativo,18-35 anos,Hospital Sírio Metropolitano,Clínica Geral,2,1,0,4895.41,14760.43,6,False,10.11,33.17,Médio Risco (LACE 5-9),494.93,False
+PAC-1294,Plano Executivo Premium,Acima de 65 anos,Clínica Vida & Saúde,Cardiológica,4,8,6,35977.52,30471.2,15,True,18.39,118.07,Alto Risco (LACE 10+),6616.27,True
+PAC-1295,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Oncológica,1,10,7,42776.82,8872.46,9,False,9.84,482.13,Médio Risco (LACE 5-9),4209.24,True
+PAC-1296,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Oncológica,3,5,3,20526.92,18148.17,12,True,19.89,113.11,Alto Risco (LACE 10+),4082.8,False
+PAC-1297,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Cardiológica,1,6,2,20503.28,11129.68,11,False,9.84,184.22,Alto Risco (LACE 10+),2017.52,False
+PAC-1298,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Cardiológica,0,7,4,26371.04,15225.09,10,False,30.0,173.21,Alto Risco (LACE 10+),7911.31,True
+PAC-1299,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Cirúrgica Emergência,1,9,3,29022.86,18004.83,13,True,7.99,161.19,Alto Risco (LACE 10+),2318.93,True
+PAC-1300,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Cardiológica,0,5,2,19214.3,14479.5,8,False,10.41,132.7,Médio Risco (LACE 5-9),2000.21,False
+PAC-1301,Plano Especial Corporativo,36-50 anos,Hospital Santa Cruz,Clínica Geral,0,4,0,10957.81,21406.87,4,False,15.91,51.19,Baixo Risco (LACE 0-4),1743.39,False
+PAC-1302,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Cirúrgica Eletiva,0,1,0,19881.8,9254.32,1,False,21.94,214.84,Baixo Risco (LACE 0-4),4362.07,False
+PAC-1303,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,2,4,0,17047.75,17388.24,8,False,7.36,98.04,Médio Risco (LACE 5-9),1254.71,False
+PAC-1304,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Cardiológica,0,7,4,27198.48,14004.57,12,False,13.94,194.21,Alto Risco (LACE 10+),3791.47,True
+PAC-1305,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,3,0,19785.44,20289.2,5,False,6.76,97.52,Médio Risco (LACE 5-9),1337.5,False
+PAC-1306,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,2,2,0,7269.69,10339.74,6,False,21.3,70.31,Médio Risco (LACE 5-9),1548.44,False
+PAC-1307,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Cirúrgica Emergência,1,6,2,27904.32,9275.99,11,False,12.1,300.82,Alto Risco (LACE 10+),3376.42,True
+PAC-1308,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Clínica Geral,0,9,0,16247.49,9179.11,10,False,13.81,177.01,Alto Risco (LACE 10+),2243.78,False
+PAC-1309,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Clínica Geral,4,3,1,10470.24,10866.31,8,False,7.99,96.36,Médio Risco (LACE 5-9),836.57,False
+PAC-1310,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,2,14,2,26977.34,11836.73,13,False,7.9,227.91,Alto Risco (LACE 10+),2131.21,True
+PAC-1311,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,11,5,47598.58,12174.77,9,False,12.1,390.96,Médio Risco (LACE 5-9),5759.43,True
+PAC-1312,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,3,12,4,35070.67,15619.36,15,True,26.67,224.53,Alto Risco (LACE 10+),9353.35,True
+PAC-1313,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,14,6,40398.08,8334.02,9,True,16.49,484.74,Médio Risco (LACE 5-9),6661.64,True
+PAC-1314,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,0,12,2,27589.32,20627.22,7,False,12.12,133.75,Médio Risco (LACE 5-9),3343.83,True
+PAC-1315,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,2,11,6,36980.0,20895.65,12,False,10.84,176.97,Alto Risco (LACE 10+),4008.63,True
+PAC-1316,Plano Especial Corporativo,18-35 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,0,4,1,24107.18,15402.28,4,False,4.63,156.52,Baixo Risco (LACE 0-4),1116.16,False
+PAC-1317,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Cirúrgica Emergência,0,10,2,31893.69,16827.58,11,False,7.42,189.53,Alto Risco (LACE 10+),2366.51,True
+PAC-1318,Plano Especial Corporativo,36-50 anos,Hospital Sírio Metropolitano,Clínica Geral,1,8,1,17568.45,15899.93,10,False,6.78,110.49,Alto Risco (LACE 10+),1191.14,False
+PAC-1319,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Oncológica,0,9,3,25569.91,14981.14,8,False,20.31,170.68,Médio Risco (LACE 5-9),5193.25,True
+PAC-1320,Plano Executivo Premium,18-35 anos,Hospital Santa Cruz,Oncológica,2,8,4,26399.99,29716.83,11,False,5.62,88.84,Alto Risco (LACE 10+),1483.68,True
+PAC-1321,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,2,9,1,25574.65,16766.97,12,False,9.76,152.53,Alto Risco (LACE 10+),2496.09,True
+PAC-1322,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Clínica Geral,3,4,0,12302.47,15803.07,9,False,13.67,77.85,Médio Risco (LACE 5-9),1681.75,False
+PAC-1323,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Cirúrgica Eletiva,2,4,0,15988.82,20927.98,11,False,14.54,76.4,Alto Risco (LACE 10+),2324.77,False
+PAC-1324,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Cardiológica,1,8,2,18627.16,19986.54,13,True,16.05,93.2,Alto Risco (LACE 10+),2989.66,False
+PAC-1325,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Cirúrgica Emergência,0,15,5,43210.93,8347.03,11,True,12.8,517.68,Alto Risco (LACE 10+),5531.0,True
+PAC-1326,Plano Especial Corporativo,18-35 anos,Hospital Samaritano Central,Cardiológica,1,10,6,38673.01,14313.57,14,False,11.57,270.18,Alto Risco (LACE 10+),4474.47,True
+PAC-1327,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,15,2,42645.28,21321.04,10,False,7.16,200.02,Alto Risco (LACE 10+),3053.4,True
+PAC-1328,Plano Executivo Premium,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,1,6,4,31855.77,28862.89,12,True,14.27,110.37,Alto Risco (LACE 10+),4545.82,True
+PAC-1329,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,2,8,3,25037.73,18030.42,11,False,6.69,138.86,Alto Risco (LACE 10+),1675.02,True
+PAC-1330,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,24,4,54379.73,14084.68,13,True,18.24,386.09,Alto Risco (LACE 10+),9918.86,True
+PAC-1331,Plano Executivo Premium,36-50 anos,Hospital Sírio Metropolitano,Clínica Geral,0,2,1,11458.69,24989.47,2,False,15.07,45.85,Baixo Risco (LACE 0-4),1726.82,False
+PAC-1332,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,12,6,42431.37,18351.12,12,True,19.7,231.22,Alto Risco (LACE 10+),8358.98,True
+PAC-1333,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Cardiológica,1,12,5,37967.94,12344.05,14,False,4.35,307.58,Alto Risco (LACE 10+),1651.61,True
+PAC-1334,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,0,12,5,38038.73,9720.78,7,False,10.29,391.31,Médio Risco (LACE 5-9),3914.19,True
+PAC-1335,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Cirúrgica Emergência,0,12,7,41172.74,11480.05,11,False,10.9,358.65,Alto Risco (LACE 10+),4487.83,True
+PAC-1336,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,1,6,2,18238.43,11302.49,8,False,5.84,161.37,Médio Risco (LACE 5-9),1065.12,False
+PAC-1337,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Cirúrgica Emergência,1,8,5,29219.61,11856.06,12,False,9.49,246.45,Alto Risco (LACE 10+),2772.94,True
+PAC-1338,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,0,3,2,14373.84,15803.87,5,False,14.89,90.95,Médio Risco (LACE 5-9),2140.26,False
+PAC-1339,Plano Especial Corporativo,18-35 anos,Rede D'Or Barra,Oncológica,1,18,7,48160.11,15616.8,9,False,18.52,308.39,Médio Risco (LACE 5-9),8919.25,True
+PAC-1340,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Clínica Geral,0,2,0,6258.94,8855.2,3,False,5.65,70.68,Baixo Risco (LACE 0-4),353.63,False
+PAC-1341,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Oncológica,0,7,6,35923.86,18011.16,8,False,6.67,199.45,Médio Risco (LACE 5-9),2396.12,True
+PAC-1342,Plano Básico Individual,18-35 anos,Hospital Sírio Metropolitano,Cardiológica,4,6,1,12866.72,11875.5,16,True,23.73,108.35,Alto Risco (LACE 10+),3053.27,False
+PAC-1343,Plano Executivo Premium,51-65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,5,0,21302.69,29584.77,7,False,2.77,72.01,Médio Risco (LACE 5-9),590.08,False
+PAC-1344,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Cardiológica,2,7,4,24696.61,10918.41,15,False,6.15,226.19,Alto Risco (LACE 10+),1518.84,False
+PAC-1345,Plano Especial Corporativo,36-50 anos,Hospital Sírio Metropolitano,Cardiológica,1,7,4,27454.26,20301.55,12,True,10.77,135.23,Alto Risco (LACE 10+),2956.82,True
+PAC-1346,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Oncológica,2,6,2,19046.2,8086.44,10,False,10.68,235.53,Alto Risco (LACE 10+),2034.13,False
+PAC-1347,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,1,13,7,46166.18,20871.92,9,False,30.0,221.19,Médio Risco (LACE 5-9),13849.85,True
+PAC-1348,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,3,15,3,39438.71,10746.88,12,False,8.3,366.98,Alto Risco (LACE 10+),3273.41,True
+PAC-1349,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Clínica Geral,2,3,0,6918.23,19072.03,8,True,8.44,36.27,Médio Risco (LACE 5-9),583.9,False
+PAC-1350,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Cirúrgica Emergência,0,15,5,40710.2,8813.94,10,True,18.8,461.88,Alto Risco (LACE 10+),7653.52,True
+PAC-1351,Plano Executivo Premium,36-50 anos,Hospital Samaritano Central,Clínica Geral,0,1,0,6694.47,30856.28,1,False,12.09,21.7,Baixo Risco (LACE 0-4),809.36,False
+PAC-1352,Plano Especial Corporativo,36-50 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,5,1,20869.76,16614.68,8,False,1.8,125.61,Médio Risco (LACE 5-9),375.66,False
+PAC-1353,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Cirúrgica Eletiva,2,2,1,20988.97,16443.53,6,False,8.23,127.64,Médio Risco (LACE 5-9),1727.39,False
+PAC-1354,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,0,6,3,35914.46,18514.11,6,False,11.37,193.98,Médio Risco (LACE 5-9),4083.47,True
+PAC-1355,Plano Executivo Premium,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,9,6,47084.63,28043.02,9,False,24.05,167.9,Médio Risco (LACE 5-9),11323.85,True
+PAC-1356,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Cardiológica,2,9,3,26109.53,10972.68,14,False,6.31,237.95,Alto Risco (LACE 10+),1647.51,True
+PAC-1357,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Cardiológica,2,8,4,28104.04,12760.15,15,False,7.66,220.25,Alto Risco (LACE 10+),2152.77,True
+PAC-1358,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Cirúrgica Eletiva,0,4,1,20781.85,12532.34,6,True,17.98,165.83,Médio Risco (LACE 5-9),3736.58,False
+PAC-1359,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,3,6,1,22574.79,11747.15,12,False,3.62,192.17,Alto Risco (LACE 10+),817.21,False
+PAC-1360,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Oncológica,1,4,3,21793.7,18758.44,7,False,11.62,116.18,Médio Risco (LACE 5-9),2532.43,False
+PAC-1361,Plano Executivo Premium,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,0,4,1,13937.67,32138.29,4,False,4.5,43.37,Baixo Risco (LACE 0-4),627.2,False
+PAC-1362,Plano Executivo Premium,18-35 anos,Rede D'Or Barra,Clínica Geral,0,3,1,10230.37,29637.68,6,True,16.13,34.52,Médio Risco (LACE 5-9),1650.16,False
+PAC-1363,Plano Especial Corporativo,18-35 anos,Hospital Samaritano Central,Clínica Geral,1,3,1,13314.92,21773.52,5,True,4.12,61.15,Médio Risco (LACE 5-9),548.57,False
+PAC-1364,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Emergência,1,17,5,53531.88,19316.1,12,False,16.94,277.14,Alto Risco (LACE 10+),9068.3,True
+PAC-1365,Plano Executivo Premium,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,1,0,15460.3,24713.38,3,False,2.64,62.56,Baixo Risco (LACE 0-4),408.15,False
+PAC-1366,Plano Executivo Premium,Acima de 65 anos,Rede D'Or Barra,Cardiológica,3,5,2,17003.58,24616.56,13,False,2.82,69.07,Alto Risco (LACE 10+),479.5,False
+PAC-1367,Plano Básico Individual,18-35 anos,Clínica Vida & Saúde,Cirúrgica Emergência,0,5,3,19876.8,10546.36,9,True,26.89,188.47,Médio Risco (LACE 5-9),5344.87,False
+PAC-1368,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,1,3,1,10941.03,14601.6,5,False,4.68,74.93,Médio Risco (LACE 5-9),512.04,False
+PAC-1369,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Cardiológica,2,6,2,18742.3,19446.02,13,False,10.69,96.38,Alto Risco (LACE 10+),2003.55,False
+PAC-1370,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Cardiológica,0,12,6,40191.67,9723.25,10,False,13.21,413.36,Alto Risco (LACE 10+),5309.32,True
+PAC-1371,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Clínica Geral,0,3,0,6739.32,11585.41,6,True,12.79,58.17,Médio Risco (LACE 5-9),861.96,False
+PAC-1372,Plano Executivo Premium,18-35 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,3,0,10749.68,31880.17,6,False,8.54,33.72,Médio Risco (LACE 5-9),918.02,False
+PAC-1373,Plano Executivo Premium,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,2,7,2,19022.41,33939.31,13,False,8.65,56.05,Alto Risco (LACE 10+),1645.44,False
+PAC-1374,Plano Executivo Premium,36-50 anos,Hospital Sírio Metropolitano,Clínica Geral,1,9,0,15259.47,29048.79,11,False,21.87,52.53,Alto Risco (LACE 10+),3337.25,False
+PAC-1375,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Clínica Geral,1,8,2,23122.44,16182.19,11,False,27.51,142.89,Alto Risco (LACE 10+),6360.98,False
+PAC-1376,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Oncológica,1,10,4,30587.78,10592.56,9,False,9.85,288.77,Médio Risco (LACE 5-9),3012.9,True
+PAC-1377,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,0,4,2,17880.29,12784.29,4,False,5.84,139.86,Baixo Risco (LACE 0-4),1044.21,False
+PAC-1378,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Cirúrgica Eletiva,2,2,0,7933.06,21225.17,6,False,11.9,37.38,Médio Risco (LACE 5-9),944.03,False
+PAC-1379,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Cirúrgica Emergência,4,8,6,34586.63,15834.71,15,True,7.84,218.42,Alto Risco (LACE 10+),2711.59,True
+PAC-1380,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Eletiva,3,23,5,53976.26,20290.92,13,False,9.15,266.01,Alto Risco (LACE 10+),4938.83,True
+PAC-1381,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Oncológica,0,14,4,36663.68,18584.36,7,True,21.14,197.28,Médio Risco (LACE 5-9),7750.7,True
+PAC-1382,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cardiológica,1,6,4,24083.86,9215.7,11,False,7.91,261.34,Alto Risco (LACE 10+),1905.03,False
+PAC-1383,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,0,4,1,26754.13,14283.63,5,False,29.35,187.31,Médio Risco (LACE 5-9),7852.34,True
+PAC-1384,Plano Básico Individual,18-35 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,0,6,2,25550.28,10935.72,6,False,13.08,233.64,Médio Risco (LACE 5-9),3341.98,True
+PAC-1385,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Oncológica,1,11,4,29741.25,9970.47,9,True,19.56,298.29,Médio Risco (LACE 5-9),5817.39,True
+PAC-1386,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Cirúrgica Emergência,3,3,0,9652.53,10781.92,11,False,18.33,89.53,Alto Risco (LACE 10+),1769.31,False
+PAC-1387,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Oncológica,2,23,5,48203.58,10664.04,12,False,12.25,452.02,Alto Risco (LACE 10+),5904.94,True
+PAC-1388,Plano Executivo Premium,36-50 anos,Hospital Samaritano Central,Clínica Geral,1,2,0,6511.83,33320.33,4,False,2.29,19.54,Baixo Risco (LACE 0-4),149.12,False
+PAC-1389,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Cardiológica,1,14,7,43200.65,9071.82,12,True,9.68,476.21,Alto Risco (LACE 10+),4181.82,True
+PAC-1390,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,2,8,5,39870.29,12640.79,14,False,18.06,315.41,Alto Risco (LACE 10+),7200.57,True
+PAC-1391,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,1,11,4,30836.82,17891.77,10,False,25.61,172.35,Alto Risco (LACE 10+),7897.31,True
+PAC-1392,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,2,9,3,33607.47,19442.73,11,False,6.54,172.85,Alto Risco (LACE 10+),2197.93,True
+PAC-1393,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,0,10,5,36577.19,12598.34,10,False,16.75,290.33,Alto Risco (LACE 10+),6126.68,True
+PAC-1394,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,1,16,7,45736.27,9970.26,11,False,20.44,458.73,Alto Risco (LACE 10+),9348.49,True
+PAC-1395,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,3,3,1,12146.75,8365.34,10,False,10.89,145.2,Alto Risco (LACE 10+),1322.78,False
+PAC-1396,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Cardiológica,2,19,4,42635.57,17570.81,14,True,27.03,242.65,Alto Risco (LACE 10+),11524.39,True
+PAC-1397,Plano Básico Individual,18-35 anos,Hospital Sírio Metropolitano,Clínica Geral,1,1,1,8011.51,12214.32,3,False,7.06,65.59,Baixo Risco (LACE 0-4),565.61,False
+PAC-1398,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,2,7,4,39330.1,9681.29,11,False,2.69,406.25,Alto Risco (LACE 10+),1057.98,True
+PAC-1399,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Cirúrgica Eletiva,1,2,1,20038.96,10592.97,5,False,11.71,189.17,Médio Risco (LACE 5-9),2346.56,False
+PAC-1400,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Clínica Geral,0,7,0,13563.32,15144.75,7,True,6.44,89.56,Médio Risco (LACE 5-9),873.48,False
+PAC-1401,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Oncológica,1,16,4,39682.4,8960.21,11,True,5.33,442.87,Alto Risco (LACE 10+),2115.07,True
+PAC-1402,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Cardiológica,1,6,2,19887.46,14123.94,13,False,9.02,140.81,Alto Risco (LACE 10+),1793.85,False
+PAC-1403,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Clínica Geral,1,5,1,16248.89,10153.15,8,True,9.39,160.04,Médio Risco (LACE 5-9),1525.77,False
+PAC-1404,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Oncológica,1,10,4,31890.06,16987.53,9,False,21.43,187.73,Médio Risco (LACE 5-9),6834.04,True
+PAC-1405,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Cardiológica,3,9,6,34382.68,12157.2,17,False,5.09,282.82,Alto Risco (LACE 10+),1750.08,True
+PAC-1406,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,0,10,5,32002.33,9623.4,8,True,5.18,332.55,Médio Risco (LACE 5-9),1657.72,True
+PAC-1407,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Cardiológica,1,5,2,16495.47,12672.13,11,True,27.35,130.17,Alto Risco (LACE 10+),4511.51,False
+PAC-1408,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,3,6,2,18539.69,19782.18,11,False,3.57,93.72,Alto Risco (LACE 10+),661.87,False
+PAC-1409,Plano Executivo Premium,51-65 anos,Hospital Samaritano Central,Oncológica,4,10,5,34116.96,25010.14,13,False,14.94,136.41,Alto Risco (LACE 10+),5097.07,True
+PAC-1410,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,1,10,5,33745.14,10116.53,14,True,8.04,333.56,Alto Risco (LACE 10+),2713.11,True
+PAC-1411,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Cirúrgica Emergência,3,7,2,25624.91,10003.35,18,False,20.11,256.16,Alto Risco (LACE 10+),5153.17,True
+PAC-1412,Plano Executivo Premium,51-65 anos,Hospital Samaritano Central,Clínica Geral,1,4,0,8599.84,30883.81,7,False,7.7,27.85,Médio Risco (LACE 5-9),662.19,False
+PAC-1413,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Cardiológica,0,12,4,33036.33,14885.76,11,True,8.03,221.93,Alto Risco (LACE 10+),2652.82,True
+PAC-1414,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Clínica Geral,1,5,1,15227.92,11868.45,7,True,7.83,128.31,Médio Risco (LACE 5-9),1192.35,False
+PAC-1415,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Clínica Geral,1,6,0,14588.37,10105.42,9,False,12.48,144.36,Médio Risco (LACE 5-9),1820.63,False
+PAC-1416,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Clínica Geral,2,1,0,4165.81,14842.28,7,False,3.1,28.07,Médio Risco (LACE 5-9),129.14,False
+PAC-1417,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Cardiológica,1,11,5,33756.48,15006.91,13,False,6.43,224.94,Alto Risco (LACE 10+),2170.54,True
+PAC-1418,Plano Especial Corporativo,18-35 anos,Hospital Samaritano Central,Clínica Geral,2,3,1,13790.31,16248.38,7,True,2.53,84.87,Médio Risco (LACE 5-9),348.89,False
+PAC-1419,Plano Executivo Premium,51-65 anos,Hospital Santa Cruz,Oncológica,4,7,1,17770.07,29026.51,12,False,4.31,61.22,Alto Risco (LACE 10+),765.89,False
+PAC-1420,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,2,6,5,27623.5,21888.41,14,False,10.09,126.2,Alto Risco (LACE 10+),2787.21,True
+PAC-1421,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,0,16,5,40401.53,10346.72,9,False,8.21,390.48,Médio Risco (LACE 5-9),3316.97,True
+PAC-1422,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,0,5,2,14547.48,18860.72,5,False,29.81,77.13,Médio Risco (LACE 5-9),4336.6,False
+PAC-1423,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Clínica Geral,3,4,0,11913.15,11419.5,9,True,3.57,104.32,Médio Risco (LACE 5-9),425.3,False
+PAC-1424,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Cirúrgica Emergência,0,11,4,43622.53,11043.67,12,False,30.0,395.0,Alto Risco (LACE 10+),13086.76,True
+PAC-1425,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Cardiológica,2,13,6,40685.36,12860.27,15,True,13.63,316.36,Alto Risco (LACE 10+),5545.41,True
+PAC-1426,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,4,8,3,25261.21,8694.52,12,False,19.2,290.54,Alto Risco (LACE 10+),4850.15,True
+PAC-1427,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Cardiológica,0,17,4,38607.33,16678.91,10,True,10.68,231.47,Alto Risco (LACE 10+),4123.26,True
+PAC-1428,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,1,14,5,36201.89,8316.2,9,False,22.7,435.32,Médio Risco (LACE 5-9),8217.83,True
+PAC-1429,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Cardiológica,0,8,5,32447.04,12039.59,10,False,18.49,269.5,Alto Risco (LACE 10+),5999.46,True
+PAC-1430,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Oncológica,1,7,4,26154.16,16956.07,10,False,7.72,154.25,Alto Risco (LACE 10+),2019.1,True
+PAC-1431,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Cardiológica,4,9,5,29299.23,15120.03,16,True,1.5,193.78,Alto Risco (LACE 10+),439.49,True
+PAC-1432,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Cirúrgica Emergência,1,8,2,28525.97,16847.58,13,False,6.1,169.32,Alto Risco (LACE 10+),1740.08,True
+PAC-1433,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Cardiológica,2,6,4,28020.06,17573.98,14,False,9.93,159.44,Alto Risco (LACE 10+),2782.39,True
+PAC-1434,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Clínica Geral,2,3,0,8084.12,16474.78,7,False,7.89,49.07,Médio Risco (LACE 5-9),637.84,False
+PAC-1435,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,1,5,0,10162.76,10362.5,7,False,12.32,98.07,Médio Risco (LACE 5-9),1252.05,False
+PAC-1436,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Clínica Geral,1,9,0,16626.61,16987.28,9,True,30.0,97.88,Médio Risco (LACE 5-9),4987.98,False
+PAC-1437,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,2,0,12032.63,17847.26,4,False,17.61,67.42,Baixo Risco (LACE 0-4),2118.95,False
+PAC-1438,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Cirúrgica Emergência,1,7,2,24136.86,11654.79,13,False,9.51,207.1,Alto Risco (LACE 10+),2295.42,False
+PAC-1439,Plano Básico Individual,18-35 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,9,5,44962.1,11801.58,12,False,10.41,380.98,Alto Risco (LACE 10+),4680.55,True
+PAC-1440,Plano Básico Individual,18-35 anos,Hospital Sírio Metropolitano,Cardiológica,0,11,4,29323.98,12372.47,11,False,11.24,237.01,Alto Risco (LACE 10+),3296.02,True
+PAC-1441,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Clínica Geral,1,2,0,9426.75,14293.24,4,False,23.13,65.95,Baixo Risco (LACE 0-4),2180.41,False
+PAC-1442,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Cirúrgica Emergência,4,11,5,43002.59,10159.26,15,False,15.55,423.28,Alto Risco (LACE 10+),6686.9,True
+PAC-1443,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,0,2,1,10629.68,8593.18,2,False,24.42,123.7,Baixo Risco (LACE 0-4),2595.77,False
+PAC-1444,Plano Especial Corporativo,18-35 anos,Hospital Sírio Metropolitano,Clínica Geral,3,1,0,6757.62,17166.31,7,False,3.01,39.37,Médio Risco (LACE 5-9),203.4,False
+PAC-1445,Plano Executivo Premium,36-50 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,2,12,3,39275.35,25519.94,15,False,12.33,153.9,Alto Risco (LACE 10+),4842.65,True
+PAC-1446,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Oncológica,0,6,3,21789.06,12745.45,8,True,24.31,170.96,Médio Risco (LACE 5-9),5296.92,False
+PAC-1447,Plano Executivo Premium,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Emergência,1,7,4,34586.24,31751.98,12,False,11.33,108.93,Alto Risco (LACE 10+),3918.62,True
+PAC-1448,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,4,4,1,10674.98,9022.15,10,False,11.78,118.32,Alto Risco (LACE 10+),1257.51,False
+PAC-1449,Plano Executivo Premium,36-50 anos,Rede D'Or Barra,Cirúrgica Emergência,0,6,2,33382.85,28275.88,10,False,27.06,118.06,Alto Risco (LACE 10+),9033.4,True
+PAC-1450,Plano Executivo Premium,51-65 anos,Hospital Samaritano Central,Clínica Geral,0,2,0,5825.15,26960.67,2,False,5.48,21.61,Baixo Risco (LACE 0-4),319.22,False
+PAC-1451,Plano Básico Individual,18-35 anos,Rede D'Or Barra,Cardiológica,1,12,5,36260.4,8709.58,12,False,9.48,416.33,Alto Risco (LACE 10+),3437.49,True
+PAC-1452,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Cirúrgica Emergência,0,21,3,53421.91,21482.0,10,False,9.01,248.68,Alto Risco (LACE 10+),4813.31,True
+PAC-1453,Plano Executivo Premium,18-35 anos,Hospital Samaritano Central,Clínica Geral,0,5,1,13086.13,30732.59,5,False,11.42,42.58,Médio Risco (LACE 5-9),1494.44,False
+PAC-1454,Plano Executivo Premium,36-50 anos,Hospital Santa Cruz,Clínica Geral,1,2,1,10790.24,28819.84,6,False,7.03,37.44,Médio Risco (LACE 5-9),758.55,False
+PAC-1455,Plano Executivo Premium,51-65 anos,Hospital Samaritano Central,Clínica Geral,0,3,0,7106.58,32841.9,3,False,17.75,21.64,Baixo Risco (LACE 0-4),1261.42,False
+PAC-1456,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Oncológica,4,10,5,33976.33,16123.51,13,True,12.09,210.73,Alto Risco (LACE 10+),4107.74,True
+PAC-1457,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Cirúrgica Eletiva,3,3,0,21064.92,11888.17,9,False,7.99,177.19,Médio Risco (LACE 5-9),1683.09,False
+PAC-1458,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Cardiológica,0,9,1,19504.07,15359.16,10,False,7.41,126.99,Alto Risco (LACE 10+),1445.25,False
+PAC-1459,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,0,7,4,36774.39,16278.0,11,True,7.54,225.91,Alto Risco (LACE 10+),2772.79,True
+PAC-1460,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,4,6,2,27786.44,16494.58,11,False,17.75,168.46,Alto Risco (LACE 10+),4932.09,True
+PAC-1461,Plano Básico Individual,51-65 anos,Clínica Vida & Saúde,Clínica Geral,0,2,0,7708.81,10890.54,2,False,11.18,70.78,Baixo Risco (LACE 0-4),861.84,False
+PAC-1462,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Oncológica,2,9,4,27571.18,15716.58,11,False,8.52,175.43,Alto Risco (LACE 10+),2349.06,True
+PAC-1463,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Clínica Geral,2,3,2,12695.81,11414.18,7,False,12.92,111.23,Médio Risco (LACE 5-9),1640.3,False
+PAC-1464,Plano Especial Corporativo,36-50 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,4,0,12947.33,21405.53,6,False,5.75,60.49,Médio Risco (LACE 5-9),744.47,False
+PAC-1465,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Emergência,0,14,3,39745.63,8318.68,11,True,14.5,477.79,Alto Risco (LACE 10+),5763.12,True
+PAC-1466,Plano Especial Corporativo,36-50 anos,Rede D'Or Barra,Cirúrgica Emergência,0,8,5,41242.2,21034.24,11,True,21.24,196.07,Alto Risco (LACE 10+),8759.84,True
+PAC-1467,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Oncológica,2,11,5,36229.35,19203.65,12,True,11.38,188.66,Alto Risco (LACE 10+),4122.9,True
+PAC-1468,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Clínica Geral,1,5,3,20230.45,18614.89,7,True,7.25,108.68,Médio Risco (LACE 5-9),1466.71,False
+PAC-1469,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Cirúrgica Eletiva,0,4,2,27293.85,20010.71,7,False,11.61,136.4,Médio Risco (LACE 5-9),3168.82,True
+PAC-1470,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Cirúrgica Eletiva,3,12,5,36028.76,12949.67,12,False,16.97,278.22,Alto Risco (LACE 10+),6114.08,True
+PAC-1471,Plano Executivo Premium,51-65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,4,0,10835.48,29454.2,8,False,6.01,36.79,Médio Risco (LACE 5-9),651.21,False
+PAC-1472,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Clínica Geral,0,2,0,5652.8,21995.73,3,False,8.71,25.7,Baixo Risco (LACE 0-4),492.36,False
+PAC-1473,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,4,5,0,9322.22,8360.82,11,False,10.84,111.5,Alto Risco (LACE 10+),1010.53,False
+PAC-1474,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,0,14,3,32401.11,12844.96,7,False,1.65,252.25,Médio Risco (LACE 5-9),534.62,True
+PAC-1475,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Clínica Geral,0,2,0,5072.93,12463.91,3,False,7.68,40.7,Baixo Risco (LACE 0-4),389.6,False
+PAC-1476,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,0,7,1,15908.7,18182.33,8,False,19.31,87.5,Médio Risco (LACE 5-9),3071.97,False
+PAC-1477,Plano Executivo Premium,51-65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,0,22,3,53773.18,26130.56,10,True,6.22,205.79,Alto Risco (LACE 10+),3344.69,True
+PAC-1478,Plano Especial Corporativo,51-65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,2,12,4,39314.39,14119.5,15,False,9.93,278.44,Alto Risco (LACE 10+),3903.92,True
+PAC-1479,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,1,1,0,16530.0,12166.87,3,False,5.82,135.86,Baixo Risco (LACE 0-4),962.05,False
+PAC-1480,Plano Executivo Premium,36-50 anos,Hospital Samaritano Central,Cirúrgica Eletiva,2,6,0,24591.41,32466.2,11,False,5.68,75.74,Alto Risco (LACE 10+),1396.79,False
+PAC-1481,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,1,4,3,20580.0,12885.24,7,False,4.87,159.72,Médio Risco (LACE 5-9),1002.25,False
+PAC-1482,Plano Executivo Premium,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,10,5,33600.37,32530.48,11,False,7.72,103.29,Alto Risco (LACE 10+),2593.95,True
+PAC-1483,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,2,6,2,16763.3,9606.13,10,False,24.45,174.51,Alto Risco (LACE 10+),4098.63,False
+PAC-1484,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,2,5,2,19798.71,19090.48,9,False,2.97,103.71,Médio Risco (LACE 5-9),588.02,False
+PAC-1485,Plano Executivo Premium,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,2,10,4,44152.31,30319.15,11,False,3.59,145.63,Alto Risco (LACE 10+),1585.07,True
+PAC-1486,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,0,6,4,33162.25,9326.71,6,True,6.08,355.56,Médio Risco (LACE 5-9),2016.26,True
+PAC-1487,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,1,9,4,27943.28,19643.54,10,True,24.97,142.25,Alto Risco (LACE 10+),6977.44,True
+PAC-1488,Plano Executivo Premium,51-65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,0,3,1,11246.88,35306.18,3,False,12.01,31.86,Baixo Risco (LACE 0-4),1350.75,False
+PAC-1489,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,0,5,0,24832.33,10222.14,6,False,11.49,242.93,Médio Risco (LACE 5-9),2853.23,False
+PAC-1490,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Cirúrgica Emergência,2,7,4,30100.99,12082.85,14,True,24.05,249.12,Alto Risco (LACE 10+),7239.29,True
+PAC-1491,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,2,9,5,41342.35,17301.16,14,False,10.74,238.96,Alto Risco (LACE 10+),4440.17,True
+PAC-1492,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Cirúrgica Emergência,2,18,3,46307.52,9678.48,14,True,12.64,478.46,Alto Risco (LACE 10+),5853.27,True
+PAC-1493,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Clínica Geral,1,8,2,19239.7,9340.5,9,False,1.8,205.98,Médio Risco (LACE 5-9),346.31,False
+PAC-1494,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Cardiológica,4,9,5,30351.92,14110.62,15,True,8.73,215.1,Alto Risco (LACE 10+),2649.72,True
+PAC-1495,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,3,0,13482.48,17104.66,5,False,9.18,78.82,Médio Risco (LACE 5-9),1237.69,False
+PAC-1496,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Cirúrgica Eletiva,0,3,0,11991.54,10280.01,3,False,22.16,116.65,Baixo Risco (LACE 0-4),2657.33,False
+PAC-1497,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Emergência,1,16,6,53596.56,10390.15,12,False,9.79,515.84,Alto Risco (LACE 10+),5247.1,True
+PAC-1498,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,1,5,2,29176.47,21069.23,8,False,27.04,138.48,Médio Risco (LACE 5-9),7889.32,True
+PAC-1499,Plano Especial Corporativo,18-35 anos,Rede D'Or Barra,Cirúrgica Eletiva,0,2,0,10047.03,17872.6,4,False,30.0,56.21,Baixo Risco (LACE 0-4),3014.11,False
+PAC-1500,Plano Especial Corporativo,18-35 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,0,10,4,37163.72,20502.54,11,False,12.85,181.26,Alto Risco (LACE 10+),4775.54,True
+PAC-1501,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Cardiológica,1,9,3,26839.22,11889.61,12,False,2.08,225.74,Alto Risco (LACE 10+),558.26,True
+PAC-1502,Plano Executivo Premium,Acima de 65 anos,Clínica Vida & Saúde,Oncológica,1,9,5,32698.29,35708.13,9,False,9.68,91.57,Médio Risco (LACE 5-9),3165.19,True
+PAC-1503,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,0,12,6,49943.88,21394.39,7,False,14.86,233.44,Médio Risco (LACE 5-9),7421.66,True
+PAC-1504,Plano Básico Individual,18-35 anos,Hospital Santa Cruz,Cirúrgica Eletiva,0,5,2,28342.6,9474.78,6,False,26.9,299.14,Médio Risco (LACE 5-9),7624.16,True
+PAC-1505,Plano Executivo Premium,Acima de 65 anos,Clínica Vida & Saúde,Cardiológica,2,14,5,36272.48,31450.5,15,False,17.33,115.33,Alto Risco (LACE 10+),6286.02,True
+PAC-1506,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Clínica Geral,4,4,1,14603.56,15765.48,9,True,23.95,92.63,Médio Risco (LACE 5-9),3497.55,False
+PAC-1507,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Cardiológica,2,6,3,22624.27,8512.97,13,True,4.43,265.76,Alto Risco (LACE 10+),1002.26,False
+PAC-1508,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,3,1,17016.08,8979.66,5,True,2.88,189.5,Médio Risco (LACE 5-9),490.06,False
+PAC-1509,Plano Especial Corporativo,36-50 anos,Rede D'Or Barra,Clínica Geral,1,1,0,4051.62,21257.97,3,False,5.03,19.06,Baixo Risco (LACE 0-4),203.8,False
+PAC-1510,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Clínica Geral,1,3,0,10278.3,9464.16,8,False,17.55,108.6,Médio Risco (LACE 5-9),1803.84,False
+PAC-1511,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Cardiológica,0,10,4,32627.16,11785.2,10,True,21.04,276.85,Alto Risco (LACE 10+),6864.75,True
+PAC-1512,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,2,4,0,10804.67,12744.31,8,False,22.0,84.78,Médio Risco (LACE 5-9),2377.03,False
+PAC-1513,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Clínica Geral,0,8,5,32373.3,10871.37,7,False,18.43,297.78,Médio Risco (LACE 5-9),5966.4,True
+PAC-1514,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,1,11,3,30161.18,10427.04,9,False,14.56,289.26,Médio Risco (LACE 5-9),4391.47,True
+PAC-1515,Plano Especial Corporativo,18-35 anos,Hospital Sírio Metropolitano,Clínica Geral,2,6,2,17319.13,15400.14,10,True,21.74,112.46,Alto Risco (LACE 10+),3765.18,False
+PAC-1516,Plano Básico Individual,18-35 anos,Hospital Santa Cruz,Clínica Geral,3,1,0,7138.12,8485.45,6,True,7.73,84.12,Médio Risco (LACE 5-9),551.78,False
+PAC-1517,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Emergência,1,10,6,43501.72,10141.06,12,False,29.65,428.97,Alto Risco (LACE 10+),12898.26,True
+PAC-1518,Plano Especial Corporativo,36-50 anos,Clínica Vida & Saúde,Clínica Geral,2,4,1,13235.37,18123.48,8,False,9.43,73.03,Médio Risco (LACE 5-9),1248.1,False
+PAC-1519,Plano Básico Individual,Acima de 65 anos,Rede D'Or Barra,Cardiológica,2,7,3,21448.59,12155.26,15,False,17.38,176.46,Alto Risco (LACE 10+),3727.76,False
+PAC-1520,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Cardiológica,0,12,8,48772.02,15058.35,11,False,13.06,323.89,Alto Risco (LACE 10+),6369.63,True
+PAC-1521,Plano Básico Individual,18-35 anos,Hospital Santa Cruz,Cirúrgica Eletiva,0,1,0,11575.93,12241.33,1,False,9.37,94.56,Baixo Risco (LACE 0-4),1084.66,False
+PAC-1522,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,1,6,1,14140.5,11489.36,10,False,7.0,123.07,Alto Risco (LACE 10+),989.84,False
+PAC-1523,Plano Básico Individual,18-35 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,4,7,1,23578.41,10652.78,15,False,15.7,221.34,Alto Risco (LACE 10+),3701.81,False
+PAC-1524,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,0,3,0,6956.78,19575.76,6,False,12.41,35.54,Médio Risco (LACE 5-9),863.34,False
+PAC-1525,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,5,3,34687.92,12366.41,9,True,10.94,280.5,Médio Risco (LACE 5-9),3794.86,True
+PAC-1526,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Oncológica,0,7,2,21572.32,15299.93,7,False,5.55,141.0,Médio Risco (LACE 5-9),1197.26,False
+PAC-1527,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Oncológica,1,11,4,30459.98,12928.31,9,True,9.05,235.61,Médio Risco (LACE 5-9),2756.63,True
+PAC-1528,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Cardiológica,2,9,5,32118.15,19337.0,16,False,5.11,166.1,Alto Risco (LACE 10+),1641.24,True
+PAC-1529,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,2,10,4,30863.02,14827.12,11,True,1.82,208.15,Alto Risco (LACE 10+),561.71,True
+PAC-1530,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Cirúrgica Emergência,2,7,5,36185.64,8346.44,14,False,16.16,433.55,Alto Risco (LACE 10+),5847.6,True
+PAC-1531,Plano Especial Corporativo,51-65 anos,Hospital Santa Cruz,Cirúrgica Emergência,2,6,3,34201.23,19071.86,14,False,30.0,179.33,Alto Risco (LACE 10+),10260.37,True
+PAC-1532,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Cirúrgica Eletiva,0,3,1,11693.04,11881.99,3,True,12.07,98.41,Baixo Risco (LACE 0-4),1411.35,False
+PAC-1533,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,1,6,4,37343.45,8555.77,13,True,10.71,436.47,Alto Risco (LACE 10+),3999.48,True
+PAC-1534,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Clínica Geral,2,6,2,17661.64,10349.0,11,False,6.16,170.66,Alto Risco (LACE 10+),1087.96,False
+PAC-1535,Plano Especial Corporativo,36-50 anos,Rede D'Or Barra,Clínica Geral,1,2,0,9232.85,21763.46,6,False,24.93,42.42,Médio Risco (LACE 5-9),2301.75,False
+PAC-1536,Plano Executivo Premium,51-65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,1,7,0,17735.64,35723.43,10,False,9.9,49.65,Alto Risco (LACE 10+),1755.83,False
+PAC-1537,Plano Básico Individual,51-65 anos,Hospital Santa Cruz,Clínica Geral,0,4,0,8635.77,12235.57,5,False,11.83,70.58,Médio Risco (LACE 5-9),1021.61,False
+PAC-1538,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Clínica Geral,3,8,1,18683.98,21799.74,13,True,6.52,85.71,Alto Risco (LACE 10+),1218.2,False
+PAC-1539,Plano Especial Corporativo,51-65 anos,Hospital Samaritano Central,Cardiológica,2,14,5,40416.29,20168.26,17,True,3.48,200.4,Alto Risco (LACE 10+),1406.49,True
+PAC-1540,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Oncológica,0,19,6,47223.03,8711.25,10,False,22.51,542.09,Alto Risco (LACE 10+),10629.9,True
+PAC-1541,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,0,6,1,17417.41,20452.96,8,False,5.83,85.16,Médio Risco (LACE 5-9),1015.44,False
+PAC-1542,Plano Especial Corporativo,Acima de 65 anos,Hospital Santa Cruz,Cardiológica,1,12,6,40402.94,19213.88,13,True,3.6,210.28,Alto Risco (LACE 10+),1454.51,True
+PAC-1543,Plano Executivo Premium,Acima de 65 anos,Hospital Samaritano Central,Oncológica,1,9,1,18814.84,31506.46,10,False,8.93,59.72,Alto Risco (LACE 10+),1680.17,False
+PAC-1544,Plano Executivo Premium,51-65 anos,Clínica Vida & Saúde,Clínica Geral,2,4,0,11069.58,30844.86,8,False,11.91,35.89,Médio Risco (LACE 5-9),1318.39,False
+PAC-1545,Plano Básico Individual,36-50 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,2,0,19051.62,10751.55,6,False,12.25,177.2,Médio Risco (LACE 5-9),2333.82,False
+PAC-1546,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,2,9,4,29763.17,11227.78,11,False,12.93,265.09,Alto Risco (LACE 10+),3848.38,True
+PAC-1547,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,1,4,2,14945.78,16875.92,6,False,8.85,88.56,Médio Risco (LACE 5-9),1322.7,False
+PAC-1548,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cardiológica,1,13,7,44109.57,12151.94,12,False,13.66,362.98,Alto Risco (LACE 10+),6025.37,True
+PAC-1549,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,2,11,4,37866.33,10174.9,12,False,5.75,372.15,Alto Risco (LACE 10+),2177.31,True
+PAC-1550,Plano Executivo Premium,18-35 anos,Hospital Samaritano Central,Cirúrgica Eletiva,1,1,0,13544.42,27003.44,4,False,19.08,50.16,Baixo Risco (LACE 0-4),2584.28,False
+PAC-1551,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Clínica Geral,1,5,4,24393.79,8879.86,7,True,23.71,274.71,Médio Risco (LACE 5-9),5783.77,False
+PAC-1552,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Clínica Geral,0,6,0,13171.36,14084.05,6,False,10.81,93.52,Médio Risco (LACE 5-9),1423.82,False
+PAC-1553,Plano Especial Corporativo,18-35 anos,Hospital Sírio Metropolitano,Oncológica,3,18,2,30930.37,17488.42,12,False,18.44,176.86,Alto Risco (LACE 10+),5703.56,True
+PAC-1554,Plano Básico Individual,51-65 anos,Rede D'Or Barra,Clínica Geral,3,3,1,12710.7,10538.12,8,False,11.52,120.62,Médio Risco (LACE 5-9),1464.27,False
+PAC-1555,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Clínica Geral,3,3,0,9599.32,18341.09,8,False,11.96,52.34,Médio Risco (LACE 5-9),1148.08,False
+PAC-1556,Plano Executivo Premium,18-35 anos,Hospital Samaritano Central,Clínica Geral,1,1,0,5236.79,27661.84,4,False,18.49,18.93,Baixo Risco (LACE 0-4),968.28,False
+PAC-1557,Plano Especial Corporativo,18-35 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,2,6,0,21144.73,16498.96,10,False,3.12,128.16,Alto Risco (LACE 10+),659.72,False
+PAC-1558,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,2,1,1,14418.99,8867.23,5,False,24.73,162.61,Médio Risco (LACE 5-9),3565.82,False
+PAC-1559,Plano Básico Individual,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,0,11,3,38840.78,9396.92,7,False,13.28,413.34,Médio Risco (LACE 5-9),5158.06,True
+PAC-1560,Plano Executivo Premium,18-35 anos,Clínica Vida & Saúde,Clínica Geral,2,2,0,5332.66,24381.4,7,False,3.86,21.87,Médio Risco (LACE 5-9),205.84,False
+PAC-1561,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,4,4,1,12039.56,8847.31,11,False,4.63,136.08,Alto Risco (LACE 10+),557.43,False
+PAC-1562,Plano Especial Corporativo,Acima de 65 anos,Clínica Vida & Saúde,Cardiológica,1,8,2,19268.61,15308.13,12,True,9.12,125.87,Alto Risco (LACE 10+),1757.3,False
+PAC-1563,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Cirúrgica Emergência,0,10,4,29919.02,12992.61,10,True,12.7,230.28,Alto Risco (LACE 10+),3799.72,True
+PAC-1564,Plano Básico Individual,18-35 anos,Hospital Santa Cruz,Cirúrgica Emergência,1,15,5,46404.62,11599.24,13,True,23.38,400.07,Alto Risco (LACE 10+),10849.4,True
+PAC-1565,Plano Executivo Premium,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Emergência,1,7,4,38962.08,24994.15,12,False,17.4,155.88,Alto Risco (LACE 10+),6779.4,True
+PAC-1566,Plano Especial Corporativo,Acima de 65 anos,Rede D'Or Barra,Cardiológica,1,20,3,38351.75,14990.55,14,False,10.83,255.84,Alto Risco (LACE 10+),4153.49,True
+PAC-1567,Plano Executivo Premium,51-65 anos,Rede D'Or Barra,Clínica Geral,2,2,0,6951.11,27147.81,9,False,4.0,25.6,Médio Risco (LACE 5-9),278.04,False
+PAC-1568,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,3,13,7,44738.51,10596.53,13,False,3.11,422.2,Alto Risco (LACE 10+),1391.37,True
+PAC-1569,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Cirúrgica Eletiva,1,6,0,25431.55,14852.54,11,False,6.1,171.23,Alto Risco (LACE 10+),1551.32,True
+PAC-1570,Plano Executivo Premium,36-50 anos,Hospital Santa Cruz,Clínica Geral,1,2,1,8484.42,35547.65,4,False,5.89,23.87,Baixo Risco (LACE 0-4),499.73,False
+PAC-1571,Plano Básico Individual,Acima de 65 anos,Hospital Samaritano Central,Cardiológica,4,12,3,31351.2,12923.01,15,False,5.3,242.6,Alto Risco (LACE 10+),1661.61,True
+PAC-1572,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,4,0,22388.29,9290.26,6,False,12.2,240.99,Médio Risco (LACE 5-9),2731.37,False
+PAC-1573,Plano Executivo Premium,Acima de 65 anos,Clínica Vida & Saúde,Cardiológica,0,13,9,48994.7,28258.29,10,False,9.37,173.38,Alto Risco (LACE 10+),4590.8,True
+PAC-1574,Plano Básico Individual,51-65 anos,Hospital Samaritano Central,Cardiológica,1,6,2,20261.09,9806.37,11,False,26.19,206.61,Alto Risco (LACE 10+),5306.38,False
+PAC-1575,Plano Especial Corporativo,Acima de 65 anos,Hospital Sírio Metropolitano,Cirúrgica Eletiva,1,9,1,21590.25,19450.73,9,False,1.0,111.0,Médio Risco (LACE 5-9),215.9,False
+PAC-1576,Plano Executivo Premium,51-65 anos,Hospital Sírio Metropolitano,Oncológica,1,11,5,36294.45,32489.76,10,True,1.3,111.71,Alto Risco (LACE 10+),471.83,True
+PAC-1577,Plano Básico Individual,36-50 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,0,3,0,9058.23,9892.02,3,False,3.93,91.57,Baixo Risco (LACE 0-4),355.99,False
+PAC-1578,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Cardiológica,0,6,2,17363.75,12705.42,10,False,4.79,136.66,Alto Risco (LACE 10+),831.72,False
+PAC-1579,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Clínica Geral,2,3,1,12518.01,11948.29,7,False,26.19,104.77,Médio Risco (LACE 5-9),3278.47,False
+PAC-1580,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Eletiva,2,8,4,31762.64,8138.24,11,True,13.28,390.29,Alto Risco (LACE 10+),4218.08,True
+PAC-1581,Plano Básico Individual,18-35 anos,Hospital Samaritano Central,Cirúrgica Eletiva,3,3,0,10896.27,12092.74,8,False,8.57,90.11,Médio Risco (LACE 5-9),933.81,False
+PAC-1582,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Clínica Geral,0,6,0,10505.67,18148.41,7,False,10.86,57.89,Médio Risco (LACE 5-9),1140.92,False
+PAC-1583,Plano Básico Individual,18-35 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,4,2,0,11899.49,10582.47,8,False,17.91,112.45,Médio Risco (LACE 5-9),2131.2,False
+PAC-1584,Plano Especial Corporativo,18-35 anos,Hospital Santa Cruz,Oncológica,3,4,1,15022.0,14067.85,10,True,9.53,106.78,Alto Risco (LACE 10+),1431.6,False
+PAC-1585,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Emergência,1,9,4,35141.56,12177.63,12,False,23.02,288.57,Alto Risco (LACE 10+),8089.59,True
+PAC-1586,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Clínica Geral,2,4,1,12258.73,10123.93,8,False,9.14,121.09,Médio Risco (LACE 5-9),1120.45,False
+PAC-1587,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,2,8,5,32435.73,8797.31,14,True,11.26,368.7,Alto Risco (LACE 10+),3652.26,True
+PAC-1588,Plano Especial Corporativo,18-35 anos,Clínica Vida & Saúde,Clínica Geral,2,6,0,10524.13,17808.8,10,False,15.67,59.1,Alto Risco (LACE 10+),1649.13,False
+PAC-1589,Plano Especial Corporativo,51-65 anos,Hospital Sírio Metropolitano,Clínica Geral,1,2,0,7649.16,21180.39,4,False,10.21,36.11,Baixo Risco (LACE 0-4),780.98,False
+PAC-1590,Plano Básico Individual,51-65 anos,Hospital Sírio Metropolitano,Oncológica,4,11,7,41482.92,11405.3,12,True,1.6,363.72,Alto Risco (LACE 10+),663.73,True
+PAC-1591,Plano Executivo Premium,36-50 anos,Hospital Santa Cruz,Cirúrgica Eletiva,3,10,0,29552.98,25237.06,12,False,8.64,117.1,Alto Risco (LACE 10+),2553.38,True
+PAC-1592,Plano Especial Corporativo,Acima de 65 anos,Hospital Samaritano Central,Clínica Geral,3,10,3,28213.92,16810.78,12,False,4.91,167.83,Alto Risco (LACE 10+),1385.3,True
+PAC-1593,Plano Básico Individual,Acima de 65 anos,Clínica Vida & Saúde,Cirúrgica Eletiva,2,12,6,46168.91,10329.83,11,False,5.36,446.95,Alto Risco (LACE 10+),2474.65,True
+PAC-1594,Plano Executivo Premium,Acima de 65 anos,Hospital Santa Cruz,Clínica Geral,2,10,2,24723.59,28360.37,12,False,6.86,87.18,Alto Risco (LACE 10+),1696.04,False
+PAC-1595,Plano Básico Individual,36-50 anos,Hospital Santa Cruz,Clínica Geral,3,2,1,8879.62,10424.99,9,True,9.29,85.18,Médio Risco (LACE 5-9),824.92,False
+PAC-1596,Plano Básico Individual,36-50 anos,Rede D'Or Barra,Cirúrgica Emergência,2,8,4,30893.3,12649.02,14,False,20.43,244.23,Alto Risco (LACE 10+),6311.5,True
+PAC-1597,Plano Especial Corporativo,51-65 anos,Rede D'Or Barra,Cirúrgica Emergência,0,22,4,55213.46,19955.87,10,True,8.19,276.68,Alto Risco (LACE 10+),4521.98,True
+PAC-1598,Plano Básico Individual,36-50 anos,Hospital Sírio Metropolitano,Oncológica,3,7,5,31170.84,8926.44,14,False,14.01,349.2,Alto Risco (LACE 10+),4367.03,True
+PAC-1599,Plano Básico Individual,Acima de 65 anos,Hospital Santa Cruz,Cirúrgica Emergência,2,19,3,40474.54,11430.83,14,True,16.06,354.08,Alto Risco (LACE 10+),6500.21,True
